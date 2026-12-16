@@ -1,0 +1,158 @@
+{
+  "Araçlar": {
+    "en": "Vehicles",
+    "az": "Nəqliyyat",
+    "es": "Vehículos",
+    "ru": "Транспорт"
+  },
+  "Bilim Dünyası": {
+    "en": "World of Science",
+    "az": "Elm dünyası",
+    "es": "Mundo de la ciencia",
+    "ru": "Мир науки"
+  },
+  "Bilim dünyası: doğa olayları, yaşam döngüleri ve basit deneyler.": {
+    "en": "World of science: natural phenomena, life cycles and simple experiments.",
+    "az": "Elm dünyası: təbiət hadisələri, həyat dövrləri və sadə təcrübələr.",
+    "es": "Mundo de la ciencia: fenómenos naturales, ciclos de vida y experimentos sencillos.",
+    "ru": "Мир науки: явления природы, жизненные циклы и простые опыты."
+  },
+  "Bilim, mühendislik ve teknoloji sahneleri.": {
+    "en": "Science, engineering, and technology scenes.",
+    "az": "Elm, mühəndislik və texnologiya səhnələri.",
+    "es": "Escenas de ciencia, ingeniería y tecnología.",
+    "ru": "Сцены науки, инженерии и технологий."
+  },
+  "Dünya Mutfağı": {
+    "en": "World Cuisine",
+    "az": "Dünya mətbəxi",
+    "es": "Cocina del mundo",
+    "ru": "Кухни мира"
+  },
+  "Dünya mutfağı: kahvaltı, sokak lezzetleri, yöresel yemekler ve tatlılar.": {
+    "en": "World cuisine: breakfast, street food, regional dishes and desserts.",
+    "az": "Dünya mətbəxi: səhər yeməyi, küçə yeməkləri, yerli yeməklər və şirniyyatlar.",
+    "es": "Cocina del mundo: desayuno, comida callejera, platos regionales y postres.",
+    "ru": "Кухни мира: завтрак, уличная еда, региональные блюда и сладости."
+  },
+  "Dünyanın doğal ve mimari harikaları.": {
+    "en": "Natural and architectural wonders of the world.",
+    "az": "Dünyanın təbii və memarlıq möcüzələri.",
+    "es": "Maravillas naturales y arquitectónicas del mundo.",
+    "ru": "Природные и архитектурные чудеса мира."
+  },
+  "Geleneksel Türk motifleri ve süslemeleri.": {
+    "en": "Traditional Turkish motifs and ornaments.",
+    "az": "Ənənəvi türk motivləri və bəzəkləri.",
+    "es": "Motivos y ornamentos tradicionales turcos.",
+    "ru": "Традиционные турецкие мотивы и орнаменты."
+  },
+  "Harikalar": {
+    "en": "Wonders",
+    "az": "Möcüzələr",
+    "es": "Maravillas",
+    "ru": "Чудеса света"
+  },
+  "Keşif ve kaşiflik sahneleri.": {
+    "en": "Scenes of discovery and exploration.",
+    "az": "Kəşf və səyahət səhnələri.",
+    "es": "Escenas de descubrimiento y exploración.",
+    "ru": "Сцены открытий и исследований."
+  },
+  "Keşifler": {
+    "en": "Discoveries",
+    "az": "Kəşflər",
+    "es": "Descubrimientos",
+    "ru": "Открытия"
+  },
+  "Klasik ve modern araçlar.": {
+    "en": "Classic and modern vehicles.",
+    "az": "Klassik və müasir nəqliyyat vasitələri.",
+    "es": "Vehículos clásicos y modernos.",
+    "ru": "Классический и современный транспорт."
+  },
+  "Masallar ve Efsaneler": {
+    "en": "Tales & Legends",
+    "az": "Nağıllar və əfsanələr",
+    "es": "Cuentos y leyendas",
+    "ru": "Сказки и легенды"
+  },
+  "Masallar ve efsane sahneleri.": {
+    "en": "Folk tales and legendary scenes.",
+    "az": "Xalq nağılları və əfsanə səhnələri.",
+    "es": "Escenas de cuentos populares y leyendas.",
+    "ru": "Сцены народных сказок и легенд."
+  },
+  "Mitoloji": {
+    "en": "Mythology",
+    "az": "Mifologiya",
+    "es": "Mitología",
+    "ru": "Мифология"
+  },
+  "Mitoloji sahneleri.": {
+    "en": "Mythology scenes.",
+    "az": "Mifologiya səhnələri.",
+    "es": "Escenas de mitología.",
+    "ru": "Мифологические сцены."
+  },
+  "Spor": {
+    "en": "Sports",
+    "az": "İdman",
+    "es": "Deportes",
+    "ru": "Спорт"
+  },
+  "Spor dalları ve yarış sahneleri.": {
+    "en": "Sports disciplines and competition scenes.",
+    "az": "İdman növləri və yarış səhnələri.",
+    "es": "Disciplinas deportivas y escenas de competición.",
+    "ru": "Виды спорта и соревновательные сцены."
+  },
+  "Tarih ve Uygarlıklar": {
+    "en": "History & Civilizations",
+    "az": "Tarix və sivilizasiyalar",
+    "es": "Historia y civilizaciones",
+    "ru": "История и цивилизации"
+  },
+  "Tarih ve uygarlıkların sahneleri.": {
+    "en": "Scenes from history and civilizations.",
+    "az": "Tarix və sivilizasiya səhnələri.",
+    "es": "Escenas de historia y civilizaciones.",
+    "ru": "Сцены истории и цивилизаций."
+  },
+  "Teknoloji": {
+    "en": "Technology",
+    "az": "Texnologiya",
+    "es": "Tecnología",
+    "ru": "Технологии"
+  },
+  "TÜRK MOTİFLERİ": {
+    "en": "TURKISH MOTIFS",
+    "az": "TÜRK MOTİVLƏRİ",
+    "es": "MOTIVOS TURCOS",
+    "ru": "ТУРЕЦКИЕ МОТИВЫ"
+  },
+  "TÜRKİYE": {
+    "en": "TÜRKİYE",
+    "az": "TÜRKİYƏ",
+    "es": "TURQUÍA",
+    "ru": "ТУРЦИЯ"
+  },
+  "Türkiye’nin şehirleri, doğası ve kültürü.": {
+    "en": "Cities, nature, and culture of Türkiye.",
+    "az": "Türkiyənin şəhərləri, təbiəti və mədəniyyəti.",
+    "es": "Ciudades, naturaleza y cultura de Türkiye.",
+    "ru": "Города, природа и культура Турции."
+  },
+  "Uzay": {
+    "en": "Space",
+    "az": "Kosmos",
+    "es": "Espacio",
+    "ru": "Космос"
+  },
+  "Uzay, gezegenler ve keşif sahneleri.": {
+    "en": "Space, planets, and exploration scenes.",
+    "az": "Kosmos, planetlər və kəşfiyyat səhnələri.",
+    "es": "Espacio, planetas y escenas de exploración.",
+    "ru": "Космос, планеты и сцены исследований."
+  }
+}
