@@ -1,0 +1,93 @@
+name: Stage Spor v4
+on:
+  push:
+    branches: [stage/spor-v4]
+    paths: [.github/workflows/stage-spor.yml]
+permissions:
+  contents: write
+jobs:
+  stage:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      PYTHONPATH: client/src
+      SERIAL: "4"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: Teknoloji-Filozoflari/Pixel_Color_Game
+          ref: ca8dc93688b71b95ec3685c6a7cc1ff208309e9f
+          path: source
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /src/pixel_coloring/resources/paintings/catalog.json
+            /src/pixel_coloring/resources/paintings/sample-spor-*.pcolor
+            /src/pixel_coloring/resources/packs/previews/cat-spor/
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Teknoloji-Filozoflari/Pixel_Color_Game
+          ref: 1abf75f1ae35959dea08906dfadabae568229c3e
+          path: client
+          sparse-checkout: |
+            src/pixel_coloring/services
+            src/pixel_coloring/core
+            src/pixel_coloring/importer
+            src/pixel_coloring/persistence
+            src/pixel_coloring/resources/packs
+          persist-credentials: false
+      - run: python3 -m pip install numpy pillow
+      - name: Copy only Spor from the pinned revision
+        run: |
+          python3 - <<'PY'
+          import json, shutil, collections
+          from pathlib import Path
+          src = Path("source/src/pixel_coloring/resources")
+          root = Path("store")
+          new = {p["id"]:p for p in json.loads((src/"paintings/catalog.json").read_bytes()) if p["category"]=="Spor"}
+          assert len(new)==len({p["source_sha256"] for p in new.values()})==91
+          assert collections.Counter(p["tier"] for p in new.values())=={i:13 for i in range(1,8)}
+          for key in ["manifest","catalog"]:
+              path=root/(key+".json")
+              data=json.loads(path.read_bytes())
+              if key=="manifest":
+                  pack=next(p for p in data["packs"] if p["id"]=="cat-spor")
+                  assert set(new)==set(pack["painting_ids"]) and pack["version"]==3
+                  pack["version"]=4
+              else:
+                  for old in data:
+                      if old["category"]!="Spor": continue
+                      item=new[old["id"]]
+                      assert item["revision"]>old["revision"] and item["title"]==old["title"]
+                      name=old["id"]+".pcolor"
+                      shutil.copyfile(src/"paintings"/name,root/"paintings"/name)
+                  data=[new.get(p["id"],p) for p in data]
+              path.write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\n")
+          for i in range(1,5):
+              name=f"previews/cat-spor/{i:02}.webp"
+              shutil.copyfile(src/"packs"/name,root/name)
+          PY
+          python3 tools/release.py prepare
+          python3 tools/release.py build
+      - name: Upgrade v3 with the released client
+        run: |
+          python3 - <<'PY'
+          from tools.release import *
+          with tempfile.TemporaryDirectory() as d:
+              root=Path(d)
+              m=PackManager(root,Database(root/"progress.sqlite3"))
+              pid="cat-spor"
+              m.download_and_install(pid)
+              assert m.installed_version(pid)==3
+              ci.apply(ci.parse(INDEX.read_bytes()))
+              assert m.needs_update(pid)
+              m.install_from_zip(pid, OUT/"pack-spor-v4.zip")
+              assert m.installed_version(pid)==4 and not m.needs_update(pid) and not m.missing_levels(pid)
+              print("Spor v3 -> v4 passed")
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add store
+          git commit -m 'Prepare 91 Spor revisions and four previews'
+          git push origin HEAD:stage/spor-v4
