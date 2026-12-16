@@ -1,0 +1,79 @@
+name: Publish store
+on:
+  push:
+    branches: [main]
+    paths: ['store/**', 'tools/release.py', '.github/workflows/publish.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: store-publication
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      PYTHONPATH: upstream/src
+      SERIAL: ${{ github.run_number }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Teknoloji-Filozoflari/Pixel_Color_Game
+          ref: bd78d6a04546c1e5d9859a212082877bbdf83b5f
+          path: upstream
+          sparse-checkout: |
+            src/pixel_coloring
+          persist-credentials: false
+      - name: Validate content and test signature rejection
+        run: |
+          python3 -m pip install numpy pillow
+          python3 tools/release.py build
+      - name: Publish immutable archives
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release view content-v1 >/dev/null 2>&1 || gh release create content-v1 --title 'Boyama paketleri' --notes 'Sürümlü mağaza arşivleri' --latest=false
+          gh api "repos/$GITHUB_REPOSITORY/releases/tags/content-v1" --jq '.assets[] | [.name,.digest] | @tsv' > /tmp/assets
+          for f in dist/*.zip; do
+            name=$(basename "$f")
+            old=$(awk -v name="$name" '$1==name {print $2}' /tmp/assets)
+            if [ -n "$old" ]; then
+              test "$old" = "sha256:$(sha256sum "$f" | cut -d ' ' -f 1)" || { echo "Version conflict: $name"; exit 1; }
+            else
+              gh release upload content-v1 "$f"
+            fi
+          done
+      - name: Download all packs and test an upgrade with the game client
+        run: python3 tools/release.py smoke
+      - name: Sign if configured
+        env:
+          CATALOG_SIGNING_KEY: ${{ secrets.CATALOG_SIGNING_KEY }}
+        run: |
+          if [ -n "$CATALOG_SIGNING_KEY" ]; then
+            python3 tools/release.py sign
+          else
+            echo "::warning::Packs verified. Signed catalog disabled until CATALOG_SIGNING_KEY is configured."
+          fi
+      - name: Publish verified catalog
+        if: hashFiles('dist/catalog-index.json.sig') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)" = "$GITHUB_SHA"
+          if gh release view content-index >/dev/null 2>&1; then
+            gh release download content-index -p catalog-index.json -p catalog-public-key.txt -D previous
+            cmp previous/catalog-public-key.txt dist/catalog-public-key.txt
+            jq -e --argjson serial "$SERIAL" '.serial < $serial' previous/catalog-index.json
+          else
+            gh release create content-index --title 'İmzalı mağaza kataloğu' --notes 'Ed25519' --latest=false
+          fi
+          gh release upload content-index dist/catalog-index.json dist/catalog-index.json.sig dist/catalog-public-key.txt --clobber
+          gh release download content-index -D verify
+          for file in dist/catalog*; do cmp "$file" "verify/$(basename "$file")"; done
