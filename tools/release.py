@@ -1,6 +1,7 @@
 """Build deterministic releases and verify them with the game's actual client."""
 import base64
 import hashlib
+import io
 import json
 import os
 from pathlib import Path
@@ -33,12 +34,16 @@ def check_signature(raw, key):
     raise ValueError("modified index was accepted")
 
 
-def build():
+def build(prepare=False):
     OUT.mkdir(exist_ok=True)
     index = read("manifest")
     index.update(serial=int(os.environ["SERIAL"]), base_url=BASE + "content-v1/",
                  catalog=read("catalog"), titles=read("titles"), translations=read("translations"))
     by_id = {e["id"]: e for e in index["catalog"]}
+    if prepare:
+        for pack in index["packs"]:
+            pack.update(file=f"pack-{pack['id'][4:]}-v{pack['version']}.zip", bytes=1,
+                        sha256="0" * 64, painting_count=len(pack["painting_ids"]))
     ci.parse(json.dumps(index).encode())
     seen = set()
     for p in index["packs"]:
@@ -59,6 +64,8 @@ def build():
                 info = zipfile.ZipInfo(name)
                 info.external_attr = 0o644 << 16
                 z.writestr(info, source.read_bytes())
+        if prepare:
+            p.update(bytes=dest.stat().st_size, sha256=hashlib.sha256(dest.read_bytes()).hexdigest())
         if dest.stat().st_size != p["bytes"] or hashlib.sha256(dest.read_bytes()).hexdigest() != p["sha256"]:
             raise ValueError(f"Update version and checksum before publishing {dest}")
     if seen != set(by_id) or seen != {f.stem for f in (ROOT / "paintings").glob("*.pcolor")}:
@@ -66,7 +73,22 @@ def build():
     raw = (json.dumps(index, ensure_ascii=False, indent=1) + "\n").encode()
     if len(raw) > ci.MAX_INDEX_BYTES:
         raise ValueError("index too large")
-    check_signature(raw, os.urandom(32))
+    key = os.urandom(32)
+    public, sig = check_signature(raw, key)
+
+    def serve(request, timeout):
+        return io.BytesIO(sig if request.full_url.endswith(".sig") else raw)
+
+    with tempfile.TemporaryDirectory() as td:
+        args = dict(data_dir=Path(td), keys=[public], url=BASE + "content-index/catalog-index.json", opener=serve)
+        assert ci.refresh(**args) == "updated"
+        assert ci.refresh(**args) == "current"
+        assert ci.load_cached(Path(td), [public]) == index
+        assert ci.load_cached(Path(td), [ed25519.public_key(os.urandom(32)).hex()]) is None
+    if prepare:
+        (ROOT / "manifest.json").write_text(json.dumps(
+            {k: index[k] for k in ("schema", "packs", "category_order")},
+            ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     INDEX.write_bytes(raw)
     print("Verified", len(seen), "levels and", len(index["packs"]), "packs")
 
@@ -104,4 +126,4 @@ def sign():
 
 
 if __name__ == "__main__":
-    {"build": build, "smoke": smoke, "sign": sign}[sys.argv[1]]()
+    {"prepare": lambda: build(True), "build": build, "smoke": smoke, "sign": sign}[sys.argv[1]]()

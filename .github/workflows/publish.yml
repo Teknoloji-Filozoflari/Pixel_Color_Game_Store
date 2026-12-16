@@ -27,7 +27,11 @@ jobs:
           ref: bd78d6a04546c1e5d9859a212082877bbdf83b5f
           path: upstream
           sparse-checkout: |
-            src/pixel_coloring
+            src/pixel_coloring/services
+            src/pixel_coloring/core
+            src/pixel_coloring/importer
+            src/pixel_coloring/persistence
+            src/pixel_coloring/resources/packs
           persist-credentials: false
       - name: Validate content and test signature rejection
         run: |
