@@ -1,0 +1,37 @@
+name: Import verified game content
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/import.yml', 'tools/import_store.py']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: store-import
+jobs:
+  import:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check whether import is needed
+        id: init
+        run: |
+          if [ ! -f store/manifest.json ] && [ -f tools/import_store.py ]; then
+            echo "needed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/checkout@v4
+        if: steps.init.outputs.needed == 'true'
+        with:
+          repository: Teknoloji-Filozoflari/Pixel_Color_Game
+          ref: bd78d6a04546c1e5d9859a212082877bbdf83b5f
+          path: upstream
+          persist-credentials: false
+      - name: Verify and import downloadable packs
+        if: steps.init.outputs.needed == 'true'
+        run: |
+          python3 tools/import_store.py upstream
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add store
+          git commit -m 'Import 13 verified packs and localized metadata'
+          git push origin HEAD:main
