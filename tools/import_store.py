@@ -43,7 +43,17 @@ def main():
                 info.external_attr = 0o644 << 16
                 z.writestr(info, source.read_bytes())
         if archive.stat().st_size != p["bytes"] or hashlib.sha256(archive.read_bytes()).hexdigest() != p["sha256"]:
-            raise ValueError(f"archive mismatch: {archive}")
+            # A legacy ZIP may have a different order, compression or level revision.
+            # Never reuse an existing filename for different bytes.
+            print("Rebuilt from pinned sources, advancing version:", archive)
+            p["version"] += 1
+            p["file"] = f"pack-{p['id'][4:]}-v{p['version']}.zip"
+            p["bytes"] = archive.stat().st_size
+            p["sha256"] = hashlib.sha256(archive.read_bytes()).hexdigest()
+        with zipfile.ZipFile(archive) as z:
+            for file in z.namelist():
+                if z.read(file) != (res / "paintings" / file).read_bytes():
+                    raise ValueError(file)
         print(p["id"], p["painting_count"], p["sha256"])
         previews = res / "packs/previews" / p["id"]
         if previews.exists():
