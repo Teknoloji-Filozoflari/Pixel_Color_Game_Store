@@ -8674,5 +8674,551 @@
     "az": "Canlı dağın oyanışı",
     "es": "El despertar de la montaña viviente",
     "ru": "Пробуждение живой горы"
+  },
+  "sample-sinematiksahneler-004": {
+    "en": "Last Call",
+    "az": "Son zəng",
+    "es": "Última llamada",
+    "ru": "Последний звонок"
+  },
+  "sample-sinematiksahneler-003": {
+    "en": "Behind the Door",
+    "az": "Qapının arxasında",
+    "es": "Tras la puerta",
+    "ru": "За дверью"
+  },
+  "sample-sinematiksahneler-006": {
+    "en": "Wind Shift",
+    "az": "Külək dəyişdi",
+    "es": "Cambio de viento",
+    "ru": "Ветер переменился"
+  },
+  "sample-sinematiksahneler-010": {
+    "en": "First Drop",
+    "az": "İlk damcı",
+    "es": "La primera gota",
+    "ru": "Первая капля"
+  },
+  "sample-sinematiksahneler-011": {
+    "en": "Return Ticket",
+    "az": "Dönüş bileti",
+    "es": "Billete de vuelta",
+    "ru": "Обратный билет"
+  },
+  "sample-sinematiksahneler-013": {
+    "en": "First Strike",
+    "az": "İlk zərbə",
+    "es": "Primer golpe",
+    "ru": "Первый удар"
+  },
+  "sample-sinematiksahneler-007": {
+    "en": "Time on Ice",
+    "az": "Buzda zaman",
+    "es": "Tiempo sobre hielo",
+    "ru": "Время на льду"
+  },
+  "sample-sinematiksahneler-008": {
+    "en": "Ready to Launch",
+    "az": "Uçuşa hazır",
+    "es": "Listos para despegar",
+    "ru": "Готов к старту"
+  },
+  "sample-sinematiksahneler-005": {
+    "en": "Hold On",
+    "az": "Möhkəm tut",
+    "es": "Agárrate",
+    "ru": "Держись"
+  },
+  "sample-sinematiksahneler-012": {
+    "en": "Turning Point",
+    "az": "Qıfıl açılır",
+    "es": "Gira la llave",
+    "ru": "Ключ поворачивается"
+  },
+  "sample-sinematiksahneler-002": {
+    "en": "Red Glove",
+    "az": "Qırmızı əlcək",
+    "es": "El guante rojo",
+    "ru": "Красная перчатка"
+  },
+  "sample-sinematiksahneler-009": {
+    "en": "Stage Lights",
+    "az": "Səhnə işıqları",
+    "es": "Luces de escenario",
+    "ru": "Огни сцены"
+  },
+  "sample-sinematiksahneler-001": {
+    "en": "Last Match",
+    "az": "Son kibrit",
+    "es": "La última cerilla",
+    "ru": "Последняя спичка"
+  },
+  "sample-sinematiksahneler-018": {
+    "en": "Tracks in Sand",
+    "az": "Qumda iz",
+    "es": "Huellas en la arena",
+    "ru": "Следы на песке"
+  },
+  "sample-sinematiksahneler-017": {
+    "en": "Last Round",
+    "az": "Son raund",
+    "es": "Último asalto",
+    "ru": "Последний раунд"
+  },
+  "sample-sinematiksahneler-023": {
+    "en": "Unexpected Guest",
+    "az": "Gözlənilməz qonaq",
+    "es": "Visita inesperada",
+    "ru": "Нежданный гость"
+  },
+  "sample-sinematiksahneler-026": {
+    "en": "Red Ribbon",
+    "az": "Qırmızı lent",
+    "es": "Cinta roja",
+    "ru": "Красная лента"
+  },
+  "sample-sinematiksahneler-020": {
+    "en": "First Note",
+    "az": "İlk not",
+    "es": "Primera nota",
+    "ru": "Первая нота"
+  },
+  "sample-sinematiksahneler-016": {
+    "en": "Leaving Shore",
+    "az": "Sahildən ayrılış",
+    "es": "Adiós a la costa",
+    "ru": "Отплытие"
+  },
+  "sample-sinematiksahneler-022": {
+    "en": "Rooftop Stranger",
+    "az": "Damdakı yad adam",
+    "es": "El extraño del tejado",
+    "ru": "Незнакомец на крыше"
+  },
+  "sample-sinematiksahneler-019": {
+    "en": "Silver Screen",
+    "az": "Ağ ekran",
+    "es": "La gran pantalla",
+    "ru": "Белый экран"
+  },
+  "sample-sinematiksahneler-014": {
+    "en": "Night Pursuit",
+    "az": "Gecə təqibi",
+    "es": "Persecución nocturna",
+    "ru": "Ночная погоня"
+  },
+  "sample-sinematiksahneler-024": {
+    "en": "Final Bend",
+    "az": "Son döngə",
+    "es": "Última curva",
+    "ru": "Последний поворот"
+  },
+  "sample-sinematiksahneler-021": {
+    "en": "Broken Compass",
+    "az": "Sınmış kompas",
+    "es": "Brújula rota",
+    "ru": "Сломанный компас"
+  },
+  "sample-sinematiksahneler-025": {
+    "en": "Radio Silence",
+    "az": "Radio sükutu",
+    "es": "Silencio de radio",
+    "ru": "Радиомолчание"
+  },
+  "sample-sinematiksahneler-015": {
+    "en": "Stray Umbrella",
+    "az": "Sahibsiz çətir",
+    "es": "Paraguas perdido",
+    "ru": "Бесхозный зонт"
+  },
+  "sample-sinematiksahneler-028": {
+    "en": "One Step Onstage",
+    "az": "Səhnəyə bir addım",
+    "es": "Un paso al escenario",
+    "ru": "Шаг на сцену"
+  },
+  "sample-sinematiksahneler-032": {
+    "en": "Table for Two",
+    "az": "İki nəfərlik masa",
+    "es": "Mesa para dos",
+    "ru": "Столик на двоих"
+  },
+  "sample-sinematiksahneler-037": {
+    "en": "Alone on Ice",
+    "az": "Buzda tək",
+    "es": "A solas en el hielo",
+    "ru": "Один на льду"
+  },
+  "sample-sinematiksahneler-039": {
+    "en": "After the Rain",
+    "az": "Yağışdan sonra",
+    "es": "Tras la lluvia",
+    "ru": "После дождя"
+  },
+  "sample-sinematiksahneler-036": {
+    "en": "Missing Negative",
+    "az": "İtmiş neqativ",
+    "es": "Negativo perdido",
+    "ru": "Пропавший негатив"
+  },
+  "sample-sinematiksahneler-038": {
+    "en": "Time Runs Short",
+    "az": "Vaxt daralır",
+    "es": "Se acaba el tiempo",
+    "ru": "Время на исходе"
+  },
+  "sample-sinematiksahneler-035": {
+    "en": "End of the Runway",
+    "az": "Zolağın sonu",
+    "es": "Fin de pista",
+    "ru": "Конец полосы"
+  },
+  "sample-sinematiksahneler-033": {
+    "en": "Bell Tower",
+    "az": "Zəng qülləsi",
+    "es": "El campanario",
+    "ru": "Колокольня"
+  },
+  "sample-sinematiksahneler-034": {
+    "en": "Edge of Light",
+    "az": "İşığın sərhədi",
+    "es": "Límite de la luz",
+    "ru": "Граница света"
+  },
+  "sample-sinematiksahneler-027": {
+    "en": "Train on the Bridge",
+    "az": "Körpüdəki qatar",
+    "es": "Tren en el puente",
+    "ru": "Поезд на мосту"
+  },
+  "sample-sinematiksahneler-030": {
+    "en": "Unfinished Letter",
+    "az": "Yarımçıq məktub",
+    "es": "Carta sin terminar",
+    "ru": "Неоконченное письмо"
+  },
+  "sample-sinematiksahneler-031": {
+    "en": "Narrow Escape",
+    "az": "Dar küçə",
+    "es": "Callejón estrecho",
+    "ru": "Узкий переулок"
+  },
+  "sample-sinematiksahneler-029": {
+    "en": "Blue Hour",
+    "az": "Mavi saat",
+    "es": "Hora azul",
+    "ru": "Синий час"
+  },
+  "sample-sinematiksahneler-040": {
+    "en": "Canyon Crossing",
+    "az": "Kanyon keçidi",
+    "es": "Paso del cañón",
+    "ru": "Переправа через каньон"
+  },
+  "sample-sinematiksahneler-041": {
+    "en": "Harbor Shadow",
+    "az": "Limanda kölgə",
+    "es": "Sombra en el puerto",
+    "ru": "Тень в порту"
+  },
+  "sample-sinematiksahneler-051": {
+    "en": "Last Bus",
+    "az": "Son avtobus",
+    "es": "El último autobús",
+    "ru": "Последний автобус"
+  },
+  "sample-sinematiksahneler-045": {
+    "en": "Snowbound",
+    "az": "Qarlı yolayrıcı",
+    "es": "Cruce nevado",
+    "ru": "Снежный перекрёсток"
+  },
+  "sample-sinematiksahneler-044": {
+    "en": "Underground River",
+    "az": "Yeraltı çay",
+    "es": "Río subterráneo",
+    "ru": "Подземная река"
+  },
+  "sample-sinematiksahneler-052": {
+    "en": "Under the Eclipse",
+    "az": "Günəş tutulanda",
+    "es": "Durante el eclipse",
+    "ru": "Во время затмения"
+  },
+  "sample-sinematiksahneler-043": {
+    "en": "Before Sunrise",
+    "az": "Gün doğmadan",
+    "es": "Antes del amanecer",
+    "ru": "До рассвета"
+  },
+  "sample-sinematiksahneler-047": {
+    "en": "Door to the Sky",
+    "az": "Göyə açılan qapı",
+    "es": "Puerta al cielo",
+    "ru": "Дверь в небо"
+  },
+  "sample-sinematiksahneler-042": {
+    "en": "Dress Rehearsal",
+    "az": "Baş məşq",
+    "es": "Ensayo general",
+    "ru": "Генеральная репетиция"
+  },
+  "sample-sinematiksahneler-046": {
+    "en": "Kitchen Flare",
+    "az": "Mətbəxdə alov",
+    "es": "Llamas en la cocina",
+    "ru": "Вспышка на кухне"
+  },
+  "sample-sinematiksahneler-049": {
+    "en": "Old Quay",
+    "az": "Köhnə körpü",
+    "es": "El viejo muelle",
+    "ru": "Старая пристань"
+  },
+  "sample-sinematiksahneler-048": {
+    "en": "Hall of Mirrors",
+    "az": "Güzgülər zalı",
+    "es": "Sala de espejos",
+    "ru": "Зал зеркал"
+  },
+  "sample-sinematiksahneler-050": {
+    "en": "Lost Frequency",
+    "az": "İtmiş tezlik",
+    "es": "Frecuencia perdida",
+    "ru": "Потерянная частота"
+  },
+  "sample-sinematiksahneler-060": {
+    "en": "Night Rhythm",
+    "az": "Gecənin ritmi",
+    "es": "Ritmo nocturno",
+    "ru": "Ритм ночи"
+  },
+  "sample-sinematiksahneler-054": {
+    "en": "Migration Route",
+    "az": "Köç yolu",
+    "es": "Ruta migratoria",
+    "ru": "Путь перелётных птиц"
+  },
+  "sample-sinematiksahneler-058": {
+    "en": "Storm Chasers",
+    "az": "Fırtına ovçuları",
+    "es": "Cazadores de tormentas",
+    "ru": "Охотники за бурей"
+  },
+  "sample-sinematiksahneler-062": {
+    "en": "Borderline",
+    "az": "Sərhəd xətti",
+    "es": "La frontera",
+    "ru": "Граница"
+  },
+  "sample-sinematiksahneler-063": {
+    "en": "Fire Escape",
+    "az": "Yanğın pilləkəni",
+    "es": "Escalera de incendios",
+    "ru": "Пожарная лестница"
+  },
+  "sample-sinematiksahneler-059": {
+    "en": "Secret in the Vault",
+    "az": "Seyfdəki sirr",
+    "es": "Secreto en la bóveda",
+    "ru": "Тайна хранилища"
+  },
+  "sample-sinematiksahneler-056": {
+    "en": "The Narrows",
+    "az": "Dar keçid",
+    "es": "El desfiladero",
+    "ru": "Ущелье"
+  },
+  "sample-sinematiksahneler-064": {
+    "en": "Stardust",
+    "az": "Ulduz tozu",
+    "es": "Polvo de estrellas",
+    "ru": "Звёздная пыль"
+  },
+  "sample-sinematiksahneler-055": {
+    "en": "Sunset Inn",
+    "az": "Qürub karvansarası",
+    "es": "Posada del ocaso",
+    "ru": "Постоялый двор на закате"
+  },
+  "sample-sinematiksahneler-061": {
+    "en": "Breaking Wave",
+    "az": "Qırılan dalğa",
+    "es": "La ola que rompe",
+    "ru": "Гребень волны"
+  },
+  "sample-sinematiksahneler-057": {
+    "en": "Backstage",
+    "az": "Səhnə arxasında",
+    "es": "Entre bastidores",
+    "ru": "За кулисами"
+  },
+  "sample-sinematiksahneler-065": {
+    "en": "Red Lanterns",
+    "az": "Qırmızı fənərlər",
+    "es": "Faroles rojos",
+    "ru": "Красные фонари"
+  },
+  "sample-sinematiksahneler-053": {
+    "en": "Out of the Tunnel",
+    "az": "Tuneldən çıxış",
+    "es": "Salida del túnel",
+    "ru": "Выход из тоннеля"
+  },
+  "sample-sinematiksahneler-072": {
+    "en": "Final Landing",
+    "az": "Son eniş",
+    "es": "Último aterrizaje",
+    "ru": "Последняя посадка"
+  },
+  "sample-sinematiksahneler-068": {
+    "en": "Bridge Rising",
+    "az": "Körpü qalxır",
+    "es": "Puente levadizo",
+    "ru": "Мост разводят"
+  },
+  "sample-sinematiksahneler-069": {
+    "en": "Below the Surface",
+    "az": "Suyun altında",
+    "es": "Bajo la superficie",
+    "ru": "Под водой"
+  },
+  "sample-sinematiksahneler-070": {
+    "en": "Tower Crane",
+    "az": "Qüllə kranı",
+    "es": "Grúa torre",
+    "ru": "Башенный кран"
+  },
+  "sample-sinematiksahneler-067": {
+    "en": "Sandstorm",
+    "az": "Qum fırtınası",
+    "es": "Tormenta de arena",
+    "ru": "Песчаная буря"
+  },
+  "sample-sinematiksahneler-066": {
+    "en": "Midnight Express",
+    "az": "Gecə ekspresi",
+    "es": "Expreso nocturno",
+    "ru": "Ночной экспресс"
+  },
+  "sample-sinematiksahneler-077": {
+    "en": "Voice of the Steppe",
+    "az": "Bozqırın səsi",
+    "es": "Voz de la estepa",
+    "ru": "Голос степи"
+  },
+  "sample-sinematiksahneler-073": {
+    "en": "Dance of Shadows",
+    "az": "Kölgələrin rəqsi",
+    "es": "Danza de sombras",
+    "ru": "Танец теней"
+  },
+  "sample-sinematiksahneler-074": {
+    "en": "Inheritance",
+    "az": "Miras",
+    "es": "Herencia",
+    "ru": "Наследство"
+  },
+  "sample-sinematiksahneler-075": {
+    "en": "The Captain's Choice",
+    "az": "Kapitanın seçimi",
+    "es": "La decisión del capitán",
+    "ru": "Решение капитана"
+  },
+  "sample-sinematiksahneler-078": {
+    "en": "Lost Take",
+    "az": "İtmiş kadr",
+    "es": "La toma perdida",
+    "ru": "Потерянный кадр"
+  },
+  "sample-sinematiksahneler-071": {
+    "en": "Crimson Forest",
+    "az": "Al meşə",
+    "es": "Bosque carmesí",
+    "ru": "Багровый лес"
+  },
+  "sample-sinematiksahneler-076": {
+    "en": "Run in the Dark",
+    "az": "Qaranlıqda qaçış",
+    "es": "Carrera a oscuras",
+    "ru": "Бег в темноте"
+  },
+  "sample-sinematiksahneler-083": {
+    "en": "Last Evacuation",
+    "az": "Son təxliyə",
+    "es": "Última evacuación",
+    "ru": "Последняя эвакуация"
+  },
+  "sample-sinematiksahneler-091": {
+    "en": "The Last Light",
+    "az": "Son işıq",
+    "es": "La última luz",
+    "ru": "Последний свет"
+  },
+  "sample-sinematiksahneler-088": {
+    "en": "Pulse of the City",
+    "az": "Şəhərin nəbzi",
+    "es": "Pulso de la ciudad",
+    "ru": "Пульс города"
+  },
+  "sample-sinematiksahneler-080": {
+    "en": "City Ascending",
+    "az": "Göyə qalxan şəhər",
+    "es": "La ciudad que asciende",
+    "ru": "Восходящий город"
+  },
+  "sample-sinematiksahneler-081": {
+    "en": "Wall of Ice",
+    "az": "Buz divarı",
+    "es": "Muro de hielo",
+    "ru": "Стена льда"
+  },
+  "sample-sinematiksahneler-086": {
+    "en": "Race the Sun",
+    "az": "Günəşlə yarış",
+    "es": "Carrera contra el sol",
+    "ru": "Гонка с солнцем"
+  },
+  "sample-sinematiksahneler-079": {
+    "en": "Beneath Twin Moons",
+    "az": "İki ayın altında",
+    "es": "Bajo dos lunas",
+    "ru": "Под двумя лунами"
+  },
+  "sample-sinematiksahneler-085": {
+    "en": "Memory of the Sea",
+    "az": "Dənizin yaddaşı",
+    "es": "Memoria del mar",
+    "ru": "Память моря"
+  },
+  "sample-sinematiksahneler-089": {
+    "en": "Beyond the Horizon",
+    "az": "Üfüqün o tayında",
+    "es": "Más allá del horizonte",
+    "ru": "За горизонтом"
+  },
+  "sample-sinematiksahneler-087": {
+    "en": "Stone Guardians",
+    "az": "Daş mühafizəçilər",
+    "es": "Guardianes de piedra",
+    "ru": "Каменные стражи"
+  },
+  "sample-sinematiksahneler-090": {
+    "en": "Edge of Time",
+    "az": "Zamanın sahilində",
+    "es": "Al borde del tiempo",
+    "ru": "На краю времени"
+  },
+  "sample-sinematiksahneler-082": {
+    "en": "Silent Fleet",
+    "az": "Səssiz donanma",
+    "es": "Flota silenciosa",
+    "ru": "Безмолвный флот"
+  },
+  "sample-sinematiksahneler-084": {
+    "en": "Among the Ashes",
+    "az": "Küllər arasında",
+    "es": "Entre cenizas",
+    "ru": "Среди пепла"
   }
 }
