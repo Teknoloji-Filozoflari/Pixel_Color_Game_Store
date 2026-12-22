@@ -8128,5 +8128,551 @@
     "az": "Buz · Yaxından",
     "es": "Hielo · De cerca",
     "ru": "Лёд · Крупный план"
+  },
+  "sample-birkarehikaye-011": {
+    "en": "Rock Takes Flight",
+    "az": "Şarla uçan daş",
+    "es": "La piedra que voló en globo",
+    "ru": "Камень на воздушном шарике"
+  },
+  "sample-birkarehikaye-007": {
+    "en": "Spring Surprise",
+    "az": "Yumurtadan çıxan çiçək",
+    "es": "Una flor en el cascarón",
+    "ru": "Цветок из скорлупы"
+  },
+  "sample-birkarehikaye-012": {
+    "en": "Magnetic Cheese",
+    "az": "Pendiri çəkən maqnit",
+    "es": "Queso magnético",
+    "ru": "Магнит для сыра"
+  },
+  "sample-birkarehikaye-003": {
+    "en": "Boot Mouse",
+    "az": "Çəkmədə gizlənən siçan",
+    "es": "Ratón en la bota",
+    "ru": "Мышка в сапоге"
+  },
+  "sample-birkarehikaye-010": {
+    "en": "Island in a Cup",
+    "az": "Fincandakı ada",
+    "es": "Una isla en la taza",
+    "ru": "Остров в чашке"
+  },
+  "sample-birkarehikaye-013": {
+    "en": "Grumpy Sun",
+    "az": "Küsəyən günəş",
+    "es": "Sol gruñón",
+    "ru": "Хмурое солнце"
+  },
+  "sample-birkarehikaye-006": {
+    "en": "Button Eyes",
+    "az": "Düyməgöz bulud",
+    "es": "Nube con ojos de botón",
+    "ru": "Облако с глазами-пуговками"
+  },
+  "sample-birkarehikaye-005": {
+    "en": "Shell Artist",
+    "az": "Qabığını boyayan ilbiz",
+    "es": "El caracol pintor",
+    "ru": "Улитка-художница"
+  },
+  "sample-birkarehikaye-002": {
+    "en": "Pocket Garden",
+    "az": "Cibimdəki cücərti",
+    "es": "Un brote en mi bolsillo",
+    "ru": "Росток в кармане"
+  },
+  "sample-birkarehikaye-009": {
+    "en": "One Sock",
+    "az": "Bir corablı səkkizayaq",
+    "es": "Un pulpo con un solo calcetín",
+    "ru": "Осьминог в одном носке"
+  },
+  "sample-birkarehikaye-004": {
+    "en": "One Scoop Down",
+    "az": "Qaçan dondurma topu",
+    "es": "La bola de helado fugitiva",
+    "ru": "Сбежавший шарик мороженого"
+  },
+  "sample-birkarehikaye-008": {
+    "en": "First Flight",
+    "az": "İlk uçuş",
+    "es": "El primer vuelo",
+    "ru": "Первый полёт"
+  },
+  "sample-birkarehikaye-001": {
+    "en": "Whose Butterfly?",
+    "az": "Kəpənək kimindir?",
+    "es": "¿De quién es la mariposa?",
+    "ru": "Чья бабочка?"
+  },
+  "sample-birkarehikaye-014": {
+    "en": "Sleep Mode",
+    "az": "Yuxu rejimi",
+    "es": "Modo de suspensión",
+    "ru": "Спящий режим"
+  },
+  "sample-birkarehikaye-017": {
+    "en": "Moon Snag",
+    "az": "Çərpələngə ilişən ay",
+    "es": "La luna y la cometa",
+    "ru": "Луна и воздушный змей"
+  },
+  "sample-birkarehikaye-025": {
+    "en": "Skating Cactus",
+    "az": "Skeytbord sürən kaktus",
+    "es": "Cactus en monopatín",
+    "ru": "Кактус на скейте"
+  },
+  "sample-birkarehikaye-015": {
+    "en": "Firefly Escape",
+    "az": "Bankadan qaçan işıldaböcək",
+    "es": "La luciérnaga se escapa",
+    "ru": "Побег светлячка"
+  },
+  "sample-birkarehikaye-018": {
+    "en": "Slipper Delivery",
+    "az": "Başmaq gətirən tısbağa",
+    "es": "La tortuga trae la zapatilla",
+    "ru": "Черепаха несёт тапочек"
+  },
+  "sample-birkarehikaye-016": {
+    "en": "Simit Thief",
+    "az": "Simit oğrusu qağayı",
+    "es": "La gaviota roba rosquillas",
+    "ru": "Чайка с бубликом"
+  },
+  "sample-birkarehikaye-021": {
+    "en": "A Lion Within",
+    "az": "Güzgüdəki aslan",
+    "es": "El león del espejo",
+    "ru": "Лев в зеркале"
+  },
+  "sample-birkarehikaye-020": {
+    "en": "Snowman's Tea",
+    "az": "Qar adamının çayı",
+    "es": "El té del muñeco de nieve",
+    "ru": "Чай для снеговика"
+  },
+  "sample-birkarehikaye-022": {
+    "en": "Mail by Boat",
+    "az": "Qayıqdakı poçtalyon",
+    "es": "El cartero en barca",
+    "ru": "Почтальон в лодке"
+  },
+  "sample-birkarehikaye-026": {
+    "en": "New Tenant",
+    "az": "Quş yuvasında dələ",
+    "es": "Ardilla en la casita de pájaros",
+    "ru": "Белка в скворечнике"
+  },
+  "sample-birkarehikaye-024": {
+    "en": "Toast Launch",
+    "az": "Tost uçuşa hazırdır",
+    "es": "Despegue de las tostadas",
+    "ru": "Тосты на старте"
+  },
+  "sample-birkarehikaye-023": {
+    "en": "Missing Glasses",
+    "az": "Eynəyini axtaran bayquş",
+    "es": "El búho busca sus gafas",
+    "ru": "Сова ищет очки"
+  },
+  "sample-birkarehikaye-019": {
+    "en": "Self Portrait",
+    "az": "Robotun avtoportreti",
+    "es": "Autorretrato de un robot",
+    "ru": "Автопортрет робота"
+  },
+  "sample-birkarehikaye-032": {
+    "en": "Out of the Tunnel",
+    "az": "Tuneldə nəhəng top",
+    "es": "La pelota gigante del túnel",
+    "ru": "Огромный мяч в туннеле"
+  },
+  "sample-birkarehikaye-033": {
+    "en": "Laundry Day",
+    "az": "Küləkli gündə paltar yuma",
+    "es": "Colada al viento",
+    "ru": "Стирка в ветреный день"
+  },
+  "sample-birkarehikaye-028": {
+    "en": "Window Shadows",
+    "az": "Pəncərədə kölgə oyunu",
+    "es": "Sombras en la ventana",
+    "ru": "Театр теней в окне"
+  },
+  "sample-birkarehikaye-038": {
+    "en": "Last Seat",
+    "az": "Mikroavtobusda son yer",
+    "es": "El último asiento del minibús",
+    "ru": "Последнее место в маршрутке"
+  },
+  "sample-birkarehikaye-031": {
+    "en": "Scarecrow's Friend",
+    "az": "Müqəvvanın yeni dostu",
+    "es": "El nuevo amigo del espantapájaros",
+    "ru": "Новый друг пугала"
+  },
+  "sample-birkarehikaye-027": {
+    "en": "Last Stop in the Mountains",
+    "az": "Dağ yolunda son yanacaqdoldurma məntəqəsi",
+    "es": "La última gasolinera de la montaña",
+    "ru": "Последняя заправка в горах"
+  },
+  "sample-birkarehikaye-030": {
+    "en": "Left on the Pier",
+    "az": "Körpüdə unudulan çamadan",
+    "es": "La maleta olvidada en el muelle",
+    "ru": "Забытый на пристани чемодан"
+  },
+  "sample-birkarehikaye-035": {
+    "en": "First Customer",
+    "az": "Çörəkxananın ilk müştərisi",
+    "es": "El primer cliente de la panadería",
+    "ru": "Первый покупатель в пекарне"
+  },
+  "sample-birkarehikaye-037": {
+    "en": "Too Tall",
+    "az": "Liftə sığmayan zürafə",
+    "es": "Una jirafa en el ascensor",
+    "ru": "Жираф не помещается в лифт"
+  },
+  "sample-birkarehikaye-029": {
+    "en": "Barber's Oops",
+    "az": "Qayçısını salan bərbər",
+    "es": "Al barbero se le caen las tijeras",
+    "ru": "Цирюльник выронил ножницы"
+  },
+  "sample-birkarehikaye-039": {
+    "en": "Underwater Sonata",
+    "az": "Dalğıcın tapdığı piano",
+    "es": "El piano del buzo",
+    "ru": "Рояль на дне моря"
+  },
+  "sample-birkarehikaye-034": {
+    "en": "Night Librarian",
+    "az": "Kitabxananın gecə gözətçisi",
+    "es": "El guardián nocturno de la biblioteca",
+    "ru": "Ночной сторож библиотеки"
+  },
+  "sample-birkarehikaye-036": {
+    "en": "Carpet Parking",
+    "az": "Uçan xalçanın dayanacağı",
+    "es": "Aparcamiento para alfombras voladoras",
+    "ru": "Парковка для ковра-самолёта"
+  },
+  "sample-birkarehikaye-051": {
+    "en": "Light over the Farm",
+    "az": "Fermada sirli işıq",
+    "es": "Luz misteriosa en la granja",
+    "ru": "Таинственный свет над фермой"
+  },
+  "sample-birkarehikaye-047": {
+    "en": "Stork Express",
+    "az": "Leyləyin gətirdiyi bağlama",
+    "es": "El paquete de la cigüeña",
+    "ru": "Посылка от аиста"
+  },
+  "sample-birkarehikaye-048": {
+    "en": "Across the Canyon",
+    "az": "Kanyonun iki ucunda",
+    "es": "De lado a lado del cañón",
+    "ru": "По разные стороны каньона"
+  },
+  "sample-birkarehikaye-052": {
+    "en": "Footprint on the Beach",
+    "az": "Çimərlikdə nəhəng ayaq izi",
+    "es": "Huella gigante en la playa",
+    "ru": "Гигантский след на пляже"
+  },
+  "sample-birkarehikaye-043": {
+    "en": "A Door Beneath the Lake",
+    "az": "Gölün dibindəki qapı",
+    "es": "La puerta del fondo del lago",
+    "ru": "Дверь на дне озера"
+  },
+  "sample-birkarehikaye-050": {
+    "en": "High Score",
+    "az": "Oyun zalında yeni rekord",
+    "es": "Nuevo récord en los recreativos",
+    "ru": "Рекорд в зале игровых автоматов"
+  },
+  "sample-birkarehikaye-040": {
+    "en": "Last Roll in the Desert",
+    "az": "Səhrada son zər",
+    "es": "La última tirada en el desierto",
+    "ru": "Последний бросок в пустыне"
+  },
+  "sample-birkarehikaye-046": {
+    "en": "Duck Crossing",
+    "az": "Tennis meydançasında ördək ailəsi",
+    "es": "Patos en la pista de tenis",
+    "ru": "Утки на теннисном корте"
+  },
+  "sample-birkarehikaye-045": {
+    "en": "Before the Curtain",
+    "az": "Pərdə arxasında təlxək",
+    "es": "El payaso tras el telón",
+    "ru": "Клоун за кулисами"
+  },
+  "sample-birkarehikaye-041": {
+    "en": "Snowy Reception",
+    "az": "Qarlı damda anten ustası",
+    "es": "La antena del tejado nevado",
+    "ru": "Антенна на заснеженной крыше"
+  },
+  "sample-birkarehikaye-042": {
+    "en": "Museum Breakout",
+    "az": "Muzeydən qaçan dinozavr",
+    "es": "Fuga del museo",
+    "ru": "Побег динозавра из музея"
+  },
+  "sample-birkarehikaye-044": {
+    "en": "Melon Derby",
+    "az": "Bazarda qarpız yarışı",
+    "es": "Carrera de sandías en el mercado",
+    "ru": "Арбузные гонки на рынке"
+  },
+  "sample-birkarehikaye-049": {
+    "en": "Missing Gear",
+    "az": "Saatsazın itmiş dişlisi",
+    "es": "El engranaje perdido del relojero",
+    "ru": "Пропавшая шестерёнка часовщика"
+  },
+  "sample-birkarehikaye-058": {
+    "en": "Audience of One",
+    "az": "Köhnə kinoteatrda tək tamaşaçı",
+    "es": "Una sola espectadora en el cine",
+    "ru": "Единственная зрительница в старом кинотеатре"
+  },
+  "sample-birkarehikaye-062": {
+    "en": "Dragon Fruit",
+    "az": "Gecə bazarında əjdaha meyvəsi",
+    "es": "Pitahaya en el mercado nocturno",
+    "ru": "Драконий фрукт на ночном рынке"
+  },
+  "sample-birkarehikaye-057": {
+    "en": "Glass Sword",
+    "az": "Dəmirçinin şüşə qılıncı",
+    "es": "La espada de cristal del herrero",
+    "ru": "Стеклянный меч кузнеца"
+  },
+  "sample-birkarehikaye-054": {
+    "en": "Blackout at the Fair",
+    "az": "Əyləncə parkında işıqlar söndü",
+    "es": "Apagón en la feria",
+    "ru": "В парке погас свет"
+  },
+  "sample-birkarehikaye-059": {
+    "en": "Face to Face",
+    "az": "Göydələnin pəncərəsində görüş",
+    "es": "Encuentro en el rascacielos",
+    "ru": "Встреча у окна небоскрёба"
+  },
+  "sample-birkarehikaye-055": {
+    "en": "Runaway Crate",
+    "az": "Yoxuşdan enən piano yeşiyi",
+    "es": "El piano cuesta abajo",
+    "ru": "Ящик с пианино катится под гору"
+  },
+  "sample-birkarehikaye-063": {
+    "en": "Astronaut Backstage",
+    "az": "Səhnə arxasında astronavt",
+    "es": "Astronauta entre bastidores",
+    "ru": "Космонавт за кулисами"
+  },
+  "sample-birkarehikaye-060": {
+    "en": "Bottled Beacon",
+    "az": "Şüşədəki mayak",
+    "es": "Un faro en la botella",
+    "ru": "Маяк в бутылке"
+  },
+  "sample-birkarehikaye-056": {
+    "en": "Spring on the Moon",
+    "az": "Ay bazasında bahar",
+    "es": "Primavera en la base lunar",
+    "ru": "Весна на лунной базе"
+  },
+  "sample-birkarehikaye-064": {
+    "en": "First Contact",
+    "az": "Qüllədə ilk radio siqnalı",
+    "es": "La primera señal de la torre",
+    "ru": "Первый радиосигнал на башне"
+  },
+  "sample-birkarehikaye-061": {
+    "en": "Bread on Ice",
+    "az": "Buz üstündə isti çörək",
+    "es": "Pan caliente sobre hielo",
+    "ru": "Горячий хлеб на льду"
+  },
+  "sample-birkarehikaye-053": {
+    "en": "Rain Break",
+    "az": "Yağışda fasilə",
+    "es": "Una pausa bajo la lluvia",
+    "ru": "Перерыв под дождём"
+  },
+  "sample-birkarehikaye-065": {
+    "en": "Wedding Crasher",
+    "az": "Kənd toyunda çağırılmamış qonaq",
+    "es": "Visita inesperada en la boda rural",
+    "ru": "Незваный гость на деревенской свадьбе"
+  },
+  "sample-birkarehikaye-069": {
+    "en": "Lightning Mill",
+    "az": "İldırımı tutan dəyirman",
+    "es": "El molino que atrapó un rayo",
+    "ru": "Мельница, поймавшая молнию"
+  },
+  "sample-birkarehikaye-072": {
+    "en": "Cable Rescue",
+    "az": "Uçurum üzərində kanat yolu ustası",
+    "es": "Reparación sobre el barranco",
+    "ru": "Ремонт канатной дороги над пропастью"
+  },
+  "sample-birkarehikaye-066": {
+    "en": "Last Train Passenger",
+    "az": "Son metro qatarının sərnişini",
+    "es": "El pasajero del último metro",
+    "ru": "Пассажир последнего поезда метро"
+  },
+  "sample-birkarehikaye-068": {
+    "en": "Beyond the Porthole",
+    "az": "Sualtı qayığın pəncərəsində göz",
+    "es": "Un ojo tras la escotilla",
+    "ru": "Глаз за иллюминатором"
+  },
+  "sample-birkarehikaye-077": {
+    "en": "Peace at the Gate",
+    "az": "Qala qapısında sülh konserti",
+    "es": "Concierto por la paz ante la fortaleza",
+    "ru": "Концерт мира у крепостных ворот"
+  },
+  "sample-birkarehikaye-078": {
+    "en": "Blooming Tramway",
+    "az": "Tramvay yolunda çiçəklər",
+    "es": "Flores en las vías del tranvía",
+    "ru": "Цветы на трамвайных путях"
+  },
+  "sample-birkarehikaye-074": {
+    "en": "Unexpected Eclipse",
+    "az": "Rəsədxanada gözlənilməz tutulma",
+    "es": "Eclipse inesperado en el observatorio",
+    "ru": "Неожиданное затмение в обсерватории"
+  },
+  "sample-birkarehikaye-075": {
+    "en": "Caravan in Ice",
+    "az": "Buzlaqdakı karvan",
+    "es": "La caravana del glaciar",
+    "ru": "Караван во льдах"
+  },
+  "sample-birkarehikaye-071": {
+    "en": "Little Maestro",
+    "az": "Operada balaca dirijor",
+    "es": "El pequeño director de la ópera",
+    "ru": "Маленький дирижёр в опере"
+  },
+  "sample-birkarehikaye-070": {
+    "en": "Snow in the Greenhouse",
+    "az": "İstixanada qar",
+    "es": "Nieve en el invernadero",
+    "ru": "Снег в оранжерее"
+  },
+  "sample-birkarehikaye-067": {
+    "en": "Runaway Kilim",
+    "az": "Qapalı bazarda qaçan kilim",
+    "es": "El kilim fugitivo del Gran Bazar",
+    "ru": "Сбежавший килим на Гранд-базаре"
+  },
+  "sample-birkarehikaye-076": {
+    "en": "Factory in the Woods",
+    "az": "Meşədə tərk edilmiş fabrik",
+    "es": "La fábrica abandonada del bosque",
+    "ru": "Заброшенная фабрика в лесу"
+  },
+  "sample-birkarehikaye-073": {
+    "en": "Pirate Tea Party",
+    "az": "Dəniz quldurlarının çay vaxtı",
+    "es": "La hora del té de los piratas",
+    "ru": "Пиратское чаепитие"
+  },
+  "sample-birkarehikaye-079": {
+    "en": "Migration Above the Clouds",
+    "az": "Buludların üstündə köç",
+    "es": "Migración sobre las nubes",
+    "ru": "Переселение над облаками"
+  },
+  "sample-birkarehikaye-089": {
+    "en": "Rescue in Saturn's Rings",
+    "az": "Saturnun halqalarında xilasetmə",
+    "es": "Rescate en los anillos de Saturno",
+    "ru": "Спасение в кольцах Сатурна"
+  },
+  "sample-birkarehikaye-091": {
+    "en": "After the Flood",
+    "az": "Sular çəkiləndə",
+    "es": "Cuando bajan las aguas",
+    "ru": "Когда вода отступит"
+  },
+  "sample-birkarehikaye-087": {
+    "en": "Where Water Rises",
+    "az": "Tərsinə axan şəlalənin mənbəyi",
+    "es": "El origen de la cascada invertida",
+    "ru": "Исток обратного водопада"
+  },
+  "sample-birkarehikaye-085": {
+    "en": "Whale Pier in the Sky",
+    "az": "Göydəki balina körpüsü",
+    "es": "El muelle celeste de las ballenas",
+    "ru": "Небесная пристань для китов"
+  },
+  "sample-birkarehikaye-083": {
+    "en": "Sailors of the Dunes",
+    "az": "Səhranı keçən yelkənlilər",
+    "es": "Veleros del desierto",
+    "ru": "Парусники в пустыне"
+  },
+  "sample-birkarehikaye-088": {
+    "en": "Lantern Parade in the Trees",
+    "az": "Ağac şəhərində fənər yürüşü",
+    "es": "Desfile de faroles en la ciudad arbórea",
+    "ru": "Шествие фонарей в городе на деревьях"
+  },
+  "sample-birkarehikaye-082": {
+    "en": "Volcano Workshop",
+    "az": "Vulkanın içindəki emalatxana",
+    "es": "El taller del volcán",
+    "ru": "Мастерская внутри вулкана"
+  },
+  "sample-birkarehikaye-090": {
+    "en": "Walking Fortress",
+    "az": "Bozqırda addımlayan qala",
+    "es": "La fortaleza que camina por la estepa",
+    "ru": "Шагающая крепость в степи"
+  },
+  "sample-birkarehikaye-080": {
+    "en": "Coral Coronation",
+    "az": "Mərcan sarayında tacqoyma",
+    "es": "Coronación en el palacio de coral",
+    "ru": "Коронация в коралловом дворце"
+  },
+  "sample-birkarehikaye-086": {
+    "en": "Atlas of the Lost Continent",
+    "az": "İtmiş qitəyə açılan atlas",
+    "es": "El atlas del continente perdido",
+    "ru": "Атлас затерянного континента"
+  },
+  "sample-birkarehikaye-081": {
+    "en": "Endless Delivery",
+    "az": "Sonsuz pilləkəndə kuryer",
+    "es": "Reparto en la escalera infinita",
+    "ru": "Курьер на бесконечной лестнице"
+  },
+  "sample-birkarehikaye-084": {
+    "en": "When the Mountain Woke",
+    "az": "Canlı dağın oyanışı",
+    "es": "El despertar de la montaña viviente",
+    "ru": "Пробуждение живой горы"
   }
 }
