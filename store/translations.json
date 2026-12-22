@@ -154,5 +154,17 @@
     "az": "Kosmos, planetlər və kəşfiyyat səhnələri.",
     "es": "Espacio, planetas y escenas de exploración.",
     "ru": "Космос, планеты и сцены исследований."
+  },
+  "Su Altı": {
+    "en": "Underwater",
+    "az": "Sualtı",
+    "es": "Mundo submarino",
+    "ru": "Подводный мир"
+  },
+  "Su altı dünyası: resifler, deniz canlıları ve batıklar.": {
+    "en": "Explore coral reefs, marine life and shipwrecks.",
+    "az": "Sualtı dünya, riflər, dəniz canlıları və batmış gəmilər.",
+    "es": "Explora arrecifes, fauna marina y barcos hundidos.",
+    "ru": "Коралловые рифы, морские обитатели и затонувшие корабли."
   }
 }

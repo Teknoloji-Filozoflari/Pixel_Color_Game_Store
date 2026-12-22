@@ -7036,5 +7036,551 @@
     "az": "Türk mətbəxi",
     "es": "Cocina turca",
     "ru": "Турецкая кухня"
+  },
+  "sample-sualti-003": {
+    "en": "Seahorse",
+    "az": "Dəniz atı",
+    "es": "Caballito de mar",
+    "ru": "Морской конёк"
+  },
+  "sample-sualti-013": {
+    "en": "Bubble-Blowing Fish",
+    "az": "Qabarcıq üfürən balıq",
+    "es": "Pez que hace burbujas",
+    "ru": "Рыбка с пузырьками"
+  },
+  "sample-sualti-002": {
+    "en": "Starfish",
+    "az": "Dəniz ulduzu",
+    "es": "Estrella de mar",
+    "ru": "Морская звезда"
+  },
+  "sample-sualti-004": {
+    "en": "Jellyfish",
+    "az": "Meduza",
+    "es": "Medusa",
+    "ru": "Медуза"
+  },
+  "sample-sualti-012": {
+    "en": "Sunken Anchor",
+    "az": "Batmış lövbər",
+    "es": "Ancla hundida",
+    "ru": "Затонувший якорь"
+  },
+  "sample-sualti-010": {
+    "en": "Pearl Oyster",
+    "az": "Mirvarili istridyə",
+    "es": "Ostra con perla",
+    "ru": "Жемчужная устрица"
+  },
+  "sample-sualti-001": {
+    "en": "Clownfish",
+    "az": "Kloun balığı",
+    "es": "Pez payaso",
+    "ru": "Рыба-клоун"
+  },
+  "sample-sualti-006": {
+    "en": "Pufferfish",
+    "az": "Şişkin balıq",
+    "es": "Pez globo",
+    "ru": "Рыба-фугу"
+  },
+  "sample-sualti-011": {
+    "en": "Baby Sea Turtle",
+    "az": "Dəniz tısbağası balası",
+    "es": "Cría de tortuga marina",
+    "ru": "Детёныш морской черепахи"
+  },
+  "sample-sualti-005": {
+    "en": "Seashell",
+    "az": "Dəniz qabığı",
+    "es": "Concha marina",
+    "ru": "Морская ракушка"
+  },
+  "sample-sualti-009": {
+    "en": "Coral Branch",
+    "az": "Mərcan budağı",
+    "es": "Rama de coral",
+    "ru": "Ветка коралла"
+  },
+  "sample-sualti-008": {
+    "en": "Crab",
+    "az": "Krab",
+    "es": "Cangrejo",
+    "ru": "Краб"
+  },
+  "sample-sualti-007": {
+    "en": "Octopus",
+    "az": "Səkkizayaq",
+    "es": "Pulpo",
+    "ru": "Осьминог"
+  },
+  "sample-sualti-016": {
+    "en": "Dolphin",
+    "az": "Delfin",
+    "es": "Delfín",
+    "ru": "Дельфин"
+  },
+  "sample-sualti-017": {
+    "en": "Blue Tang",
+    "az": "Mavi cərrah balığı",
+    "es": "Pez cirujano azul",
+    "ru": "Голубой хирург"
+  },
+  "sample-sualti-019": {
+    "en": "Starfish on the Sand",
+    "az": "Qumdakı dəniz ulduzları",
+    "es": "Estrellas de mar en la arena",
+    "ru": "Морские звёзды на песке"
+  },
+  "sample-sualti-018": {
+    "en": "Stingray",
+    "az": "Skat",
+    "es": "Raya",
+    "ru": "Скат"
+  },
+  "sample-sualti-024": {
+    "en": "Little Submarine",
+    "az": "Kiçik sualtı qayığı",
+    "es": "Pequeño submarino",
+    "ru": "Маленькая подводная лодка"
+  },
+  "sample-sualti-014": {
+    "en": "Clownfish in the Anemone",
+    "az": "Aktiniyadakı kloun balığı",
+    "es": "Pez payaso en la anémona",
+    "ru": "Рыба-клоун в актинии"
+  },
+  "sample-sualti-015": {
+    "en": "Swimming Sea Turtle",
+    "az": "Üzən dəniz tısbağası",
+    "es": "Tortuga marina nadando",
+    "ru": "Плывущая морская черепаха"
+  },
+  "sample-sualti-023": {
+    "en": "Sea Urchin",
+    "az": "Dəniz kirpisi",
+    "es": "Erizo de mar",
+    "ru": "Морской ёж"
+  },
+  "sample-sualti-026": {
+    "en": "Hermit Crab",
+    "az": "Zahid xərçəng",
+    "es": "Cangrejo ermitaño",
+    "ru": "Рак-отшельник"
+  },
+  "sample-sualti-020": {
+    "en": "Three Jellyfish",
+    "az": "Üç meduza",
+    "es": "Tres medusas",
+    "ru": "Три медузы"
+  },
+  "sample-sualti-025": {
+    "en": "Red Coral",
+    "az": "Qırmızı mərcan",
+    "es": "Coral rojo",
+    "ru": "Красный коралл"
+  },
+  "sample-sualti-022": {
+    "en": "Treasure Chest",
+    "az": "Xəzinə sandığı",
+    "es": "Cofre del tesoro",
+    "ru": "Сундук с сокровищами"
+  },
+  "sample-sualti-021": {
+    "en": "Diving Helmet",
+    "az": "Dalğıc dəbilqəsi",
+    "es": "Casco de buzo",
+    "ru": "Водолазный шлем"
+  },
+  "sample-sualti-030": {
+    "en": "Dolphin Family",
+    "az": "Delfin ailəsi",
+    "es": "Familia de delfines",
+    "ru": "Семья дельфинов"
+  },
+  "sample-sualti-039": {
+    "en": "Anglerfish",
+    "az": "Fənərli balıq",
+    "es": "Rape abisal",
+    "ru": "Удильщик"
+  },
+  "sample-sualti-034": {
+    "en": "Ray in the Sand",
+    "az": "Quma gömülmüş skat",
+    "es": "Raya bajo la arena",
+    "ru": "Скат в песке"
+  },
+  "sample-sualti-031": {
+    "en": "School of Fish",
+    "az": "Balıq sürüsü",
+    "es": "Banco de peces",
+    "ru": "Косяк рыб"
+  },
+  "sample-sualti-036": {
+    "en": "Diver and Fish",
+    "az": "Dalğıc və balıq",
+    "es": "Buzo y pez",
+    "ru": "Водолаз и рыба"
+  },
+  "sample-sualti-028": {
+    "en": "Octopus on the Rocks",
+    "az": "Qayalıqda səkkizayaq",
+    "es": "Pulpo entre las rocas",
+    "ru": "Осьминог среди скал"
+  },
+  "sample-sualti-032": {
+    "en": "Mediterranean Monk Seal",
+    "az": "Aralıq dənizi suitisi",
+    "es": "Foca monje del Mediterráneo",
+    "ru": "Средиземноморский тюлень-монах"
+  },
+  "sample-sualti-027": {
+    "en": "Coral Reef Corner",
+    "az": "Mərcan rifinin küncü",
+    "es": "Rincón del arrecife",
+    "ru": "Уголок кораллового рифа"
+  },
+  "sample-sualti-029": {
+    "en": "Seahorse Pair",
+    "az": "Dəniz atı cütü",
+    "es": "Pareja de caballitos de mar",
+    "ru": "Пара морских коньков"
+  },
+  "sample-sualti-035": {
+    "en": "Sunken Rowboat",
+    "az": "Batmış qayıq",
+    "es": "Bote hundido",
+    "ru": "Затонувшая лодка"
+  },
+  "sample-sualti-033": {
+    "en": "Black Sea Turbot",
+    "az": "Qara dəniz kalkan balığı",
+    "es": "Rodaballo del mar Negro",
+    "ru": "Черноморский калкан"
+  },
+  "sample-sualti-038": {
+    "en": "Seagrass Meadow",
+    "az": "Dəniz çəmənliyi",
+    "es": "Pradera de posidonia",
+    "ru": "Луг посидонии"
+  },
+  "sample-sualti-037": {
+    "en": "Edge of the Kelp Forest",
+    "az": "Yosun meşəsinin kənarı",
+    "es": "Borde del bosque de algas",
+    "ru": "Край леса водорослей"
+  },
+  "sample-sualti-041": {
+    "en": "Humpback Whale",
+    "az": "Donqar balina",
+    "es": "Ballena jorobada",
+    "ru": "Горбатый кит"
+  },
+  "sample-sualti-046": {
+    "en": "Black Sea Dolphins",
+    "az": "Qara dəniz delfinləri",
+    "es": "Delfines del mar Negro",
+    "ru": "Черноморские дельфины"
+  },
+  "sample-sualti-050": {
+    "en": "Parrotfish",
+    "az": "Tutuquşu balığı",
+    "es": "Pez loro",
+    "ru": "Рыба-попугай"
+  },
+  "sample-sualti-051": {
+    "en": "Playful Sea Lion",
+    "az": "Oynaq dəniz şiri",
+    "es": "León marino juguetón",
+    "ru": "Игривый морской лев"
+  },
+  "sample-sualti-042": {
+    "en": "Whale Shark",
+    "az": "Balina köpəkbalığı",
+    "es": "Tiburón ballena",
+    "ru": "Китовая акула"
+  },
+  "sample-sualti-047": {
+    "en": "Glowing Jellyfish",
+    "az": "İşıldayan meduzalar",
+    "es": "Medusas brillantes",
+    "ru": "Светящиеся медузы"
+  },
+  "sample-sualti-045": {
+    "en": "Aegean Sponges",
+    "az": "Egey süngərləri",
+    "es": "Esponjas del Egeo",
+    "ru": "Эгейские губки"
+  },
+  "sample-sualti-040": {
+    "en": "Turtle over the Reef",
+    "az": "Rif üzərində tısbağa",
+    "es": "Tortuga sobre el arrecife",
+    "ru": "Черепаха над рифом"
+  },
+  "sample-sualti-052": {
+    "en": "Mini Submersible",
+    "az": "Mini sualtı aparatı",
+    "es": "Minisumergible",
+    "ru": "Мини-батискаф"
+  },
+  "sample-sualti-049": {
+    "en": "Octopus and Amphora",
+    "az": "Səkkizayaq və amfora",
+    "es": "Pulpo y ánfora",
+    "ru": "Осьминог и амфора"
+  },
+  "sample-sualti-044": {
+    "en": "Sunken Anchor and Chain",
+    "az": "Batmış lövbər və zəncir",
+    "es": "Ancla y cadena hundidas",
+    "ru": "Затонувший якорь с цепью"
+  },
+  "sample-sualti-043": {
+    "en": "Diver Among Corals",
+    "az": "Mərcanlar arasında dalğıc",
+    "es": "Buzo entre corales",
+    "ru": "Водолаз среди кораллов"
+  },
+  "sample-sualti-048": {
+    "en": "Rock Pool",
+    "az": "Qaya hovuzu",
+    "es": "Charca de marea",
+    "ru": "Приливная лужа"
+  },
+  "sample-sualti-057": {
+    "en": "Orca Family",
+    "az": "Orka ailəsi",
+    "es": "Familia de orcas",
+    "ru": "Семья косаток"
+  },
+  "sample-sualti-061": {
+    "en": "Turtle Migration",
+    "az": "Tısbağaların köçü",
+    "es": "Migración de tortugas",
+    "ru": "Миграция черепах"
+  },
+  "sample-sualti-062": {
+    "en": "Swordfish",
+    "az": "Qılınc balığı",
+    "es": "Pez espada",
+    "ru": "Меч-рыба"
+  },
+  "sample-sualti-058": {
+    "en": "Reef Shark",
+    "az": "Rif köpəkbalığı",
+    "es": "Tiburón de arrecife",
+    "ru": "Рифовая акула"
+  },
+  "sample-sualti-063": {
+    "en": "Deep-Sea Fish",
+    "az": "Dərin dəniz balıqları",
+    "es": "Peces abisales",
+    "ru": "Глубоководные рыбы"
+  },
+  "sample-sualti-060": {
+    "en": "Amphorae of the Aegean",
+    "az": "Egeyin amforaları",
+    "es": "Ánforas del Egeo",
+    "ru": "Амфоры Эгейского моря"
+  },
+  "sample-sualti-064": {
+    "en": "Submarine Window",
+    "az": "Sualtı qayığının pəncərəsi",
+    "es": "Ventana del submarino",
+    "ru": "Иллюминатор подлодки"
+  },
+  "sample-sualti-055": {
+    "en": "Shipwreck",
+    "az": "Batmış gəmi",
+    "es": "Naufragio",
+    "ru": "Затонувшее судно"
+  },
+  "sample-sualti-056": {
+    "en": "Cave Dive",
+    "az": "Mağara dalışı",
+    "es": "Buceo en cueva",
+    "ru": "Погружение в пещеру"
+  },
+  "sample-sualti-059": {
+    "en": "Below the Lighthouse",
+    "az": "Mayakın altında",
+    "es": "Bajo el faro",
+    "ru": "Под маяком"
+  },
+  "sample-sualti-065": {
+    "en": "Black Sea Anchovies",
+    "az": "Qara dəniz xamsası",
+    "es": "Anchoas del mar Negro",
+    "ru": "Черноморская хамса"
+  },
+  "sample-sualti-053": {
+    "en": "Coral Reef",
+    "az": "Mərcan rifi",
+    "es": "Arrecife de coral",
+    "ru": "Коралловый риф"
+  },
+  "sample-sualti-054": {
+    "en": "Kelp Forest",
+    "az": "Yosun meşəsi",
+    "es": "Bosque de algas",
+    "ru": "Лес водорослей"
+  },
+  "sample-sualti-068": {
+    "en": "Whale Migration",
+    "az": "Balinaların köçü",
+    "es": "Migración de ballenas",
+    "ru": "Миграция китов"
+  },
+  "sample-sualti-070": {
+    "en": "Diving Team",
+    "az": "Dalğıc komandası",
+    "es": "Equipo de buceo",
+    "ru": "Команда водолазов"
+  },
+  "sample-sualti-077": {
+    "en": "Dugong in the Seagrass",
+    "az": "Dəniz çəmənliyində dyuqon",
+    "es": "Dugongo en la pradera marina",
+    "ru": "Дюгонь на морском лугу"
+  },
+  "sample-sualti-075": {
+    "en": "Under the Polar Ice",
+    "az": "Qütb buzunun altında",
+    "es": "Bajo el hielo polar",
+    "ru": "Подо льдом"
+  },
+  "sample-sualti-069": {
+    "en": "Hydrothermal Vents",
+    "az": "Hidrotermal mənbələr",
+    "es": "Fuentes hidrotermales",
+    "ru": "Гидротермальные источники"
+  },
+  "sample-sualti-071": {
+    "en": "Underwater Lab",
+    "az": "Sualtı laboratoriyası",
+    "es": "Laboratorio submarino",
+    "ru": "Подводная лаборатория"
+  },
+  "sample-sualti-076": {
+    "en": "Reef at Night",
+    "az": "Gecə rifi",
+    "es": "Arrecife de noche",
+    "ru": "Ночной риф"
+  },
+  "sample-sualti-078": {
+    "en": "Coral Cave",
+    "az": "Mərcan mağarası",
+    "es": "Cueva de coral",
+    "ru": "Коралловая пещера"
+  },
+  "sample-sualti-073": {
+    "en": "Sardine Swirl",
+    "az": "Sardina burulğanı",
+    "es": "Remolino de sardinas",
+    "ru": "Вихрь сардин"
+  },
+  "sample-sualti-074": {
+    "en": "Octopus City",
+    "az": "Səkkizayaq şəhəri",
+    "es": "Ciudad de pulpos",
+    "ru": "Город осьминогов"
+  },
+  "sample-sualti-067": {
+    "en": "Sunken Galleon",
+    "az": "Batmış qalyon",
+    "es": "Galeón hundido",
+    "ru": "Затонувший галеон"
+  },
+  "sample-sualti-072": {
+    "en": "Mediterranean Reef",
+    "az": "Aralıq dənizi rifi",
+    "es": "Arrecife mediterráneo",
+    "ru": "Средиземноморский риф"
+  },
+  "sample-sualti-066": {
+    "en": "Busy Reef",
+    "az": "Canlı rif",
+    "es": "Arrecife animado",
+    "ru": "Оживлённый риф"
+  },
+  "sample-sualti-081": {
+    "en": "Ocean Layers",
+    "az": "Okean qatları",
+    "es": "Capas del océano",
+    "ru": "Слои океана"
+  },
+  "sample-sualti-091": {
+    "en": "The Underwater World",
+    "az": "Sualtı dünyası",
+    "es": "El mundo submarino",
+    "ru": "Подводный мир"
+  },
+  "sample-sualti-085": {
+    "en": "Aegean Coast Above and Below",
+    "az": "Egey sahili: üstü və altı",
+    "es": "Costa del Egeo, arriba y abajo",
+    "ru": "Эгейский берег над и под водой"
+  },
+  "sample-sualti-090": {
+    "en": "Glowing Plankton Night",
+    "az": "İşıldayan plankton gecəsi",
+    "es": "Noche de plancton brillante",
+    "ru": "Ночь светящегося планктона"
+  },
+  "sample-sualti-089": {
+    "en": "Arctic Underwater",
+    "az": "Arktikanın sualtı dünyası",
+    "es": "Fondo ártico",
+    "ru": "Подводная Арктика"
+  },
+  "sample-sualti-079": {
+    "en": "Reef Panorama",
+    "az": "Rif panoraması",
+    "es": "Panorama del arrecife",
+    "ru": "Панорама рифа"
+  },
+  "sample-sualti-086": {
+    "en": "Depths of the Black Sea",
+    "az": "Qara dənizin dərinlikləri",
+    "es": "Profundidades del mar Negro",
+    "ru": "Глубины Чёрного моря"
+  },
+  "sample-sualti-080": {
+    "en": "Sunken Harbor",
+    "az": "Batmış liman",
+    "es": "Puerto sumergido",
+    "ru": "Затонувшая гавань"
+  },
+  "sample-sualti-084": {
+    "en": "The Great Feeding",
+    "az": "Böyük qidalanma",
+    "es": "El gran festín",
+    "ru": "Большая кормёжка"
+  },
+  "sample-sualti-088": {
+    "en": "Coral Nursery",
+    "az": "Mərcan fidanlığı",
+    "es": "Vivero de coral",
+    "ru": "Коралловый питомник"
+  },
+  "sample-sualti-082": {
+    "en": "Deep-Sea Expedition",
+    "az": "Dərin dəniz ekspedisiyası",
+    "es": "Expedición abisal",
+    "ru": "Глубоководная экспедиция"
+  },
+  "sample-sualti-087": {
+    "en": "Ancient Wreck",
+    "az": "Qədim batıq",
+    "es": "Pecio antiguo",
+    "ru": "Древний затонувший корабль"
+  },
+  "sample-sualti-083": {
+    "en": "Kelp Cathedral",
+    "az": "Yosun kafedralı",
+    "es": "Catedral de algas",
+    "ru": "Собор из водорослей"
   }
 }
