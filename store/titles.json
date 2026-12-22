@@ -7582,5 +7582,551 @@
     "az": "Yosun kafedralı",
     "es": "Catedral de algas",
     "ru": "Собор из водорослей"
+  },
+  "sample-mikro-003": {
+    "en": "Crystal · Basic Form",
+    "az": "Kristal · Əsas forma",
+    "es": "Cristal · Forma básica",
+    "ru": "Кристалл · Основная форма"
+  },
+  "sample-mikro-011": {
+    "en": "Nacre · Basic Form",
+    "az": "Sədəf · Əsas forma",
+    "es": "Nácar · Forma básica",
+    "ru": "Перламутр · Основная форма"
+  },
+  "sample-mikro-008": {
+    "en": "Feather · Basic Form",
+    "az": "Lələk · Əsas forma",
+    "es": "Pluma · Forma básica",
+    "ru": "Перо · Основная форма"
+  },
+  "sample-mikro-006": {
+    "en": "Sand · Basic Form",
+    "az": "Qum · Əsas forma",
+    "es": "Arena · Forma básica",
+    "ru": "Песок · Основная форма"
+  },
+  "sample-mikro-002": {
+    "en": "Red blood cell",
+    "az": "Eritrosit",
+    "es": "Glóbulo rojo",
+    "ru": "Эритроцит"
+  },
+  "sample-mikro-013": {
+    "en": "Chromosome",
+    "az": "Xromosom",
+    "es": "Cromosoma",
+    "ru": "Хромосома"
+  },
+  "sample-mikro-009": {
+    "en": "Amoeba",
+    "az": "Amöb",
+    "es": "Ameba",
+    "ru": "Амёба"
+  },
+  "sample-mikro-007": {
+    "en": "Honeycomb · Basic Form",
+    "az": "Şan · Əsas forma",
+    "es": "Panal · Forma básica",
+    "ru": "Соты · Основная форма"
+  },
+  "sample-mikro-001": {
+    "en": "Leaf · Basic Form",
+    "az": "Yarpaq · Əsas forma",
+    "es": "Hoja · Forma básica",
+    "ru": "Лист · Основная форма"
+  },
+  "sample-mikro-012": {
+    "en": "Fiber · Basic Form",
+    "az": "Lif · Əsas forma",
+    "es": "Fibra · Forma básica",
+    "ru": "Волокно · Основная форма"
+  },
+  "sample-mikro-010": {
+    "en": "Seed · Basic Form",
+    "az": "Toxum · Əsas forma",
+    "es": "Semilla · Forma básica",
+    "ru": "Семя · Основная форма"
+  },
+  "sample-mikro-004": {
+    "en": "Wing · Basic Form",
+    "az": "Qanad · Əsas forma",
+    "es": "Ala · Forma básica",
+    "ru": "Крыло · Основная форма"
+  },
+  "sample-mikro-005": {
+    "en": "Moss · Basic Form",
+    "az": "Mamır · Əsas forma",
+    "es": "Musgo · Forma básica",
+    "ru": "Мох · Основная форма"
+  },
+  "sample-mikro-014": {
+    "en": "Sand · Edge",
+    "az": "Qum · Kənar",
+    "es": "Arena · Borde",
+    "ru": "Песок · Край"
+  },
+  "sample-mikro-019": {
+    "en": "Budding yeast",
+    "az": "Tumurcuqlanan maya",
+    "es": "Levadura en gemación",
+    "ru": "Почкующиеся дрожжи"
+  },
+  "sample-mikro-017": {
+    "en": "Droplet · Edge",
+    "az": "Damcı · Kənar",
+    "es": "Gota · Borde",
+    "ru": "Капля · Край"
+  },
+  "sample-mikro-022": {
+    "en": "Leaf · Edge",
+    "az": "Yarpaq · Kənar",
+    "es": "Hoja · Borde",
+    "ru": "Лист · Край"
+  },
+  "sample-mikro-021": {
+    "en": "Ice · Edge",
+    "az": "Buz · Kənar",
+    "es": "Hielo · Borde",
+    "ru": "Лёд · Край"
+  },
+  "sample-mikro-020": {
+    "en": "Fiber · Edge",
+    "az": "Lif · Kənar",
+    "es": "Fibra · Borde",
+    "ru": "Волокно · Край"
+  },
+  "sample-mikro-018": {
+    "en": "Seed · Edge",
+    "az": "Toxum · Kənar",
+    "es": "Semilla · Borde",
+    "ru": "Семя · Край"
+  },
+  "sample-mikro-015": {
+    "en": "Honeycomb · Edge",
+    "az": "Şan · Kənar",
+    "es": "Panal · Borde",
+    "ru": "Соты · Край"
+  },
+  "sample-mikro-026": {
+    "en": "Leaf stoma",
+    "az": "Yarpaq ağızcığı",
+    "es": "Estoma de una hoja",
+    "ru": "Устьице листа"
+  },
+  "sample-mikro-024": {
+    "en": "Crystal · Edge",
+    "az": "Kristal · Kənar",
+    "es": "Cristal · Borde",
+    "ru": "Кристалл · Край"
+  },
+  "sample-mikro-025": {
+    "en": "Wing · Edge",
+    "az": "Qanad · Kənar",
+    "es": "Ala · Borde",
+    "ru": "Крыло · Край"
+  },
+  "sample-mikro-023": {
+    "en": "Pollen · Edge",
+    "az": "Tozcuq · Kənar",
+    "es": "Polen · Borde",
+    "ru": "Пыльца · Край"
+  },
+  "sample-mikro-016": {
+    "en": "Paramecium",
+    "az": "İnfuzor-tərlik",
+    "es": "Paramecio",
+    "ru": "Инфузория-туфелька"
+  },
+  "sample-mikro-032": {
+    "en": "Crystal · Texture",
+    "az": "Kristal · Faktura",
+    "es": "Cristal · Textura",
+    "ru": "Кристалл · Фактура"
+  },
+  "sample-mikro-039": {
+    "en": "Seed · Texture",
+    "az": "Toxum · Faktura",
+    "es": "Semilla · Textura",
+    "ru": "Семя · Фактура"
+  },
+  "sample-mikro-033": {
+    "en": "Wing · Texture",
+    "az": "Qanad · Faktura",
+    "es": "Ala · Textura",
+    "ru": "Крыло · Фактура"
+  },
+  "sample-mikro-036": {
+    "en": "Water flea",
+    "az": "Su birəsi",
+    "es": "Pulga de agua",
+    "ru": "Дафния"
+  },
+  "sample-mikro-038": {
+    "en": "Onion epidermal cells",
+    "az": "Soğan pərdəsinin hüceyrələri",
+    "es": "Células de la epidermis de cebolla",
+    "ru": "Клетки кожицы лука"
+  },
+  "sample-mikro-027": {
+    "en": "Nacre · Texture",
+    "az": "Sədəf · Faktura",
+    "es": "Nácar · Textura",
+    "ru": "Перламутр · Фактура"
+  },
+  "sample-mikro-035": {
+    "en": "Coral fragment",
+    "az": "Mərcan parçası",
+    "es": "Fragmento de coral",
+    "ru": "Фрагмент коралла"
+  },
+  "sample-mikro-037": {
+    "en": "Feather · Texture",
+    "az": "Lələk · Faktura",
+    "es": "Pluma · Textura",
+    "ru": "Перо · Фактура"
+  },
+  "sample-mikro-031": {
+    "en": "Pollen · Texture",
+    "az": "Tozcuq · Faktura",
+    "es": "Polen · Textura",
+    "ru": "Пыльца · Фактура"
+  },
+  "sample-mikro-029": {
+    "en": "Ice · Texture",
+    "az": "Buz · Faktura",
+    "es": "Hielo · Textura",
+    "ru": "Лёд · Фактура"
+  },
+  "sample-mikro-028": {
+    "en": "Fiber · Texture",
+    "az": "Lif · Faktura",
+    "es": "Fibra · Textura",
+    "ru": "Волокно · Фактура"
+  },
+  "sample-mikro-034": {
+    "en": "Moss · Texture",
+    "az": "Mamır · Faktura",
+    "es": "Musgo · Textura",
+    "ru": "Мох · Фактура"
+  },
+  "sample-mikro-030": {
+    "en": "Leaf · Texture",
+    "az": "Yarpaq · Faktura",
+    "es": "Hoja · Textura",
+    "ru": "Лист · Фактура"
+  },
+  "sample-mikro-046": {
+    "en": "Droplet · Cross Section",
+    "az": "Damcı · Kəsik",
+    "es": "Gota · Sección",
+    "ru": "Капля · Разрез"
+  },
+  "sample-mikro-044": {
+    "en": "Honeycomb · Cross Section",
+    "az": "Şan · Kəsik",
+    "es": "Panal · Sección",
+    "ru": "Соты · Разрез"
+  },
+  "sample-mikro-048": {
+    "en": "Nacre · Cross Section",
+    "az": "Sədəf · Kəsik",
+    "es": "Nácar · Sección",
+    "ru": "Перламутр · Разрез"
+  },
+  "sample-mikro-043": {
+    "en": "Sand · Cross Section",
+    "az": "Qum · Kəsik",
+    "es": "Arena · Sección",
+    "ru": "Песок · Разрез"
+  },
+  "sample-mikro-047": {
+    "en": "Seed · Cross Section",
+    "az": "Toxum · Kəsik",
+    "es": "Semilla · Sección",
+    "ru": "Семя · Разрез"
+  },
+  "sample-mikro-040": {
+    "en": "Crystal · Cross Section",
+    "az": "Kristal · Kəsik",
+    "es": "Cristal · Sección",
+    "ru": "Кристалл · Разрез"
+  },
+  "sample-mikro-045": {
+    "en": "Feather · Cross Section",
+    "az": "Lələk · Kəsik",
+    "es": "Pluma · Sección",
+    "ru": "Перо · Разрез"
+  },
+  "sample-mikro-052": {
+    "en": "Pollen · Cross Section",
+    "az": "Tozcuq · Kəsik",
+    "es": "Polen · Sección",
+    "ru": "Пыльца · Разрез"
+  },
+  "sample-mikro-041": {
+    "en": "Wing · Cross Section",
+    "az": "Qanad · Kəsik",
+    "es": "Ala · Sección",
+    "ru": "Крыло · Разрез"
+  },
+  "sample-mikro-042": {
+    "en": "Moss · Cross Section",
+    "az": "Mamır · Kəsik",
+    "es": "Musgo · Sección",
+    "ru": "Мох · Разрез"
+  },
+  "sample-mikro-050": {
+    "en": "Ice · Cross Section",
+    "az": "Buz · Kəsik",
+    "es": "Hielo · Sección",
+    "ru": "Лёд · Разрез"
+  },
+  "sample-mikro-051": {
+    "en": "Leaf · Cross Section",
+    "az": "Yarpaq · Kəsik",
+    "es": "Hoja · Sección",
+    "ru": "Лист · Разрез"
+  },
+  "sample-mikro-049": {
+    "en": "Fiber · Cross Section",
+    "az": "Lif · Kəsik",
+    "es": "Fibra · Sección",
+    "ru": "Волокно · Разрез"
+  },
+  "sample-mikro-055": {
+    "en": "Seed · Play of Light",
+    "az": "Toxum · İşıq oyunu",
+    "es": "Semilla · Juego de luz",
+    "ru": "Семя · Игра света"
+  },
+  "sample-mikro-061": {
+    "en": "Crystal · Play of Light",
+    "az": "Kristal · İşıq oyunu",
+    "es": "Cristal · Juego de luz",
+    "ru": "Кристалл · Игра света"
+  },
+  "sample-mikro-063": {
+    "en": "Diatom",
+    "az": "Diatom yosunu",
+    "es": "Diatomea",
+    "ru": "Диатомея"
+  },
+  "sample-mikro-060": {
+    "en": "Neuron",
+    "az": "Sinir hüceyrəsi",
+    "es": "Neurona",
+    "ru": "Нейрон"
+  },
+  "sample-mikro-054": {
+    "en": "Droplet · Play of Light",
+    "az": "Damcı · İşıq oyunu",
+    "es": "Gota · Juego de luz",
+    "ru": "Капля · Игра света"
+  },
+  "sample-mikro-059": {
+    "en": "Leaf · Play of Light",
+    "az": "Yarpaq · İşıq oyunu",
+    "es": "Hoja · Juego de luz",
+    "ru": "Лист · Игра света"
+  },
+  "sample-mikro-057": {
+    "en": "Fiber · Play of Light",
+    "az": "Lif · İşıq oyunu",
+    "es": "Fibra · Juego de luz",
+    "ru": "Волокно · Игра света"
+  },
+  "sample-mikro-058": {
+    "en": "Water bear",
+    "az": "Su ayısı",
+    "es": "Oso de agua",
+    "ru": "Тихоходка"
+  },
+  "sample-mikro-062": {
+    "en": "Wing · Play of Light",
+    "az": "Qanad · İşıq oyunu",
+    "es": "Ala · Juego de luz",
+    "ru": "Крыло · Игра света"
+  },
+  "sample-mikro-056": {
+    "en": "Nacre · Play of Light",
+    "az": "Sədəf · İşıq oyunu",
+    "es": "Nácar · Juego de luz",
+    "ru": "Перламутр · Игра света"
+  },
+  "sample-mikro-053": {
+    "en": "Feather · Play of Light",
+    "az": "Lələk · İşıq oyunu",
+    "es": "Pluma · Juego de luz",
+    "ru": "Перо · Игра света"
+  },
+  "sample-mikro-064": {
+    "en": "Sand · Play of Light",
+    "az": "Qum · İşıq oyunu",
+    "es": "Arena · Juego de luz",
+    "ru": "Песок · Игра света"
+  },
+  "sample-mikro-065": {
+    "en": "Mushroom gills",
+    "az": "Göbələk lövhəcikləri",
+    "es": "Láminas de una seta",
+    "ru": "Пластинки гриба"
+  },
+  "sample-mikro-069": {
+    "en": "Crystal · Natural Pattern",
+    "az": "Kristal · Təbii naxış",
+    "es": "Cristal · Patrón natural",
+    "ru": "Кристалл · Природный узор"
+  },
+  "sample-mikro-077": {
+    "en": "Retinal rods and cones",
+    "az": "Tor qişanın çöpcük və kolbacıqları",
+    "es": "Bastones y conos de la retina",
+    "ru": "Палочки и колбочки сетчатки"
+  },
+  "sample-mikro-071": {
+    "en": "Moss · Natural Pattern",
+    "az": "Mamır · Təbii naxış",
+    "es": "Musgo · Patrón natural",
+    "ru": "Мох · Природный узор"
+  },
+  "sample-mikro-068": {
+    "en": "Pollen · Natural Pattern",
+    "az": "Tozcuq · Təbii naxış",
+    "es": "Polen · Patrón natural",
+    "ru": "Пыльца · Природный узор"
+  },
+  "sample-mikro-070": {
+    "en": "Wing · Natural Pattern",
+    "az": "Qanad · Təbii naxış",
+    "es": "Ala · Patrón natural",
+    "ru": "Крыло · Природный узор"
+  },
+  "sample-mikro-066": {
+    "en": "Ice · Natural Pattern",
+    "az": "Buz · Təbii naxış",
+    "es": "Hielo · Patrón natural",
+    "ru": "Лёд · Природный узор"
+  },
+  "sample-mikro-075": {
+    "en": "Droplet · Natural Pattern",
+    "az": "Damcı · Təbii naxış",
+    "es": "Gota · Patrón natural",
+    "ru": "Капля · Природный узор"
+  },
+  "sample-mikro-078": {
+    "en": "Fiber · Natural Pattern",
+    "az": "Lif · Təbii naxış",
+    "es": "Fibra · Patrón natural",
+    "ru": "Волокно · Природный узор"
+  },
+  "sample-mikro-074": {
+    "en": "Feather · Natural Pattern",
+    "az": "Lələk · Təbii naxış",
+    "es": "Pluma · Patrón natural",
+    "ru": "Перо · Природный узор"
+  },
+  "sample-mikro-072": {
+    "en": "Sand · Natural Pattern",
+    "az": "Qum · Təbii naxış",
+    "es": "Arena · Patrón natural",
+    "ru": "Песок · Природный узор"
+  },
+  "sample-mikro-076": {
+    "en": "Seed · Natural Pattern",
+    "az": "Toxum · Təbii naxış",
+    "es": "Semilla · Patrón natural",
+    "ru": "Семя · Природный узор"
+  },
+  "sample-mikro-067": {
+    "en": "Leaf · Natural Pattern",
+    "az": "Yarpaq · Təbii naxış",
+    "es": "Hoja · Patrón natural",
+    "ru": "Лист · Природный узор"
+  },
+  "sample-mikro-073": {
+    "en": "Honeycomb · Natural Pattern",
+    "az": "Şan · Təbii naxış",
+    "es": "Panal · Patrón natural",
+    "ru": "Соты · Природный узор"
+  },
+  "sample-mikro-083": {
+    "en": "Droplet · Up Close",
+    "az": "Damcı · Yaxından",
+    "es": "Gota · De cerca",
+    "ru": "Капля · Крупный план"
+  },
+  "sample-mikro-084": {
+    "en": "Seed · Up Close",
+    "az": "Toxum · Yaxından",
+    "es": "Semilla · De cerca",
+    "ru": "Семя · Крупный план"
+  },
+  "sample-mikro-082": {
+    "en": "Compound eye of a damselfly",
+    "az": "İynəcənin mürəkkəb gözü",
+    "es": "Ojo compuesto de un caballito del diablo",
+    "ru": "Фасеточный глаз стрекозы"
+  },
+  "sample-mikro-089": {
+    "en": "Pollen · Up Close",
+    "az": "Tozcuq · Yaxından",
+    "es": "Polen · De cerca",
+    "ru": "Пыльца · Крупный план"
+  },
+  "sample-mikro-085": {
+    "en": "Nacre · Up Close",
+    "az": "Sədəf · Yaxından",
+    "es": "Nácar · De cerca",
+    "ru": "Перламутр · Крупный план"
+  },
+  "sample-mikro-090": {
+    "en": "Crystal · Up Close",
+    "az": "Kristal · Yaxından",
+    "es": "Cristal · De cerca",
+    "ru": "Кристалл · Крупный план"
+  },
+  "sample-mikro-086": {
+    "en": "Fiber · Up Close",
+    "az": "Lif · Yaxından",
+    "es": "Fibra · De cerca",
+    "ru": "Волокно · Крупный план"
+  },
+  "sample-mikro-091": {
+    "en": "Wing · Up Close",
+    "az": "Qanad · Yaxından",
+    "es": "Ala · De cerca",
+    "ru": "Крыло · Крупный план"
+  },
+  "sample-mikro-081": {
+    "en": "Honeycomb · Up Close",
+    "az": "Şan · Yaxından",
+    "es": "Panal · De cerca",
+    "ru": "Соты · Крупный план"
+  },
+  "sample-mikro-080": {
+    "en": "Sand · Up Close",
+    "az": "Qum · Yaxından",
+    "es": "Arena · De cerca",
+    "ru": "Песок · Крупный план"
+  },
+  "sample-mikro-079": {
+    "en": "Moss · Up Close",
+    "az": "Mamır · Yaxından",
+    "es": "Musgo · De cerca",
+    "ru": "Мох · Крупный план"
+  },
+  "sample-mikro-088": {
+    "en": "Leaf · Up Close",
+    "az": "Yarpaq · Yaxından",
+    "es": "Hoja · De cerca",
+    "ru": "Лист · Крупный план"
+  },
+  "sample-mikro-087": {
+    "en": "Ice · Up Close",
+    "az": "Buz · Yaxından",
+    "es": "Hielo · De cerca",
+    "ru": "Лёд · Крупный план"
   }
 }
