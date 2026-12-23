@@ -9766,5 +9766,551 @@
     "az": "Son ağac",
     "es": "El último árbol",
     "ru": "Последнее дерево"
+  },
+  "sample-meslekler-002": {
+    "en": "Chef",
+    "az": "Aşpaz",
+    "es": "Chef",
+    "ru": "Повар"
+  },
+  "sample-meslekler-013": {
+    "en": "Microbiologist",
+    "az": "Mikrobioloq",
+    "es": "Microbiólogo",
+    "ru": "Микробиолог"
+  },
+  "sample-meslekler-006": {
+    "en": "Barber",
+    "az": "Bərbər",
+    "es": "Barbero",
+    "ru": "Парикмахер"
+  },
+  "sample-meslekler-004": {
+    "en": "Painter",
+    "az": "Rəssam",
+    "es": "Pintor",
+    "ru": "Художник"
+  },
+  "sample-meslekler-008": {
+    "en": "Mail Carrier",
+    "az": "Poçtalyon",
+    "es": "Cartero",
+    "ru": "Почтальон"
+  },
+  "sample-meslekler-001": {
+    "en": "Doctor",
+    "az": "Həkim",
+    "es": "Médico",
+    "ru": "Врач"
+  },
+  "sample-meslekler-005": {
+    "en": "Firefighter",
+    "az": "Yanğınsöndürən",
+    "es": "Bombero",
+    "ru": "Пожарный"
+  },
+  "sample-meslekler-010": {
+    "en": "Dentist",
+    "az": "Diş həkimi",
+    "es": "Dentista",
+    "ru": "Стоматолог"
+  },
+  "sample-meslekler-007": {
+    "en": "Carpenter",
+    "az": "Dülgər",
+    "es": "Carpintero",
+    "ru": "Плотник"
+  },
+  "sample-meslekler-011": {
+    "en": "Miner",
+    "az": "Mədənçi",
+    "es": "Minero",
+    "ru": "Шахтёр"
+  },
+  "sample-meslekler-003": {
+    "en": "Photographer",
+    "az": "Fotoqraf",
+    "es": "Fotógrafo",
+    "ru": "Фотограф"
+  },
+  "sample-meslekler-012": {
+    "en": "Plumber",
+    "az": "Santexnik",
+    "es": "Fontanero",
+    "ru": "Сантехник"
+  },
+  "sample-meslekler-009": {
+    "en": "Referee",
+    "az": "Hakim",
+    "es": "Árbitro",
+    "ru": "Судья на поле"
+  },
+  "sample-meslekler-018": {
+    "en": "Teacher",
+    "az": "Müəllim",
+    "es": "Profesora",
+    "ru": "Учительница"
+  },
+  "sample-meslekler-026": {
+    "en": "Cashier",
+    "az": "Kassir",
+    "es": "Cajera",
+    "ru": "Кассир"
+  },
+  "sample-meslekler-021": {
+    "en": "Gardener",
+    "az": "Bağban",
+    "es": "Jardinera",
+    "ru": "Садовница"
+  },
+  "sample-meslekler-022": {
+    "en": "Lifeguard",
+    "az": "Xilasedici",
+    "es": "Socorrista",
+    "ru": "Спасатель на воде"
+  },
+  "sample-meslekler-019": {
+    "en": "Bus Driver",
+    "az": "Avtobus sürücüsü",
+    "es": "Conductora de autobús",
+    "ru": "Водитель автобуса"
+  },
+  "sample-meslekler-024": {
+    "en": "Beekeeper",
+    "az": "Arıçı",
+    "es": "Apicultora",
+    "ru": "Пчеловод"
+  },
+  "sample-meslekler-020": {
+    "en": "Tailor",
+    "az": "Dərzi",
+    "es": "Sastre",
+    "ru": "Портной"
+  },
+  "sample-meslekler-025": {
+    "en": "Pharmacist",
+    "az": "Əczaçı",
+    "es": "Farmacéutico",
+    "ru": "Фармацевт"
+  },
+  "sample-meslekler-023": {
+    "en": "Guitarist",
+    "az": "Gitaraçı",
+    "es": "Guitarrista",
+    "ru": "Гитарист"
+  },
+  "sample-meslekler-014": {
+    "en": "Baker",
+    "az": "Çörəkçi",
+    "es": "Panadera",
+    "ru": "Пекарь"
+  },
+  "sample-meslekler-016": {
+    "en": "Florist",
+    "az": "Gülçü",
+    "es": "Florista",
+    "ru": "Флорист"
+  },
+  "sample-meslekler-015": {
+    "en": "Veterinarian",
+    "az": "Baytar",
+    "es": "Veterinario",
+    "ru": "Ветеринар"
+  },
+  "sample-meslekler-017": {
+    "en": "Fisher",
+    "az": "Balıqçı",
+    "es": "Pescador",
+    "ru": "Рыбак"
+  },
+  "sample-meslekler-029": {
+    "en": "Police Officer",
+    "az": "Polis əməkdaşı",
+    "es": "Agente de policía",
+    "ru": "Полицейский"
+  },
+  "sample-meslekler-036": {
+    "en": "Bricklayer",
+    "az": "Bənna",
+    "es": "Albañil",
+    "ru": "Каменщик"
+  },
+  "sample-meslekler-027": {
+    "en": "Boxing Coach",
+    "az": "Boks məşqçisi",
+    "es": "Entrenador de boxeo",
+    "ru": "Тренер по боксу"
+  },
+  "sample-meslekler-039": {
+    "en": "Dog Trainer",
+    "az": "İt təlimçisi",
+    "es": "Adiestradora canina",
+    "ru": "Кинолог"
+  },
+  "sample-meslekler-035": {
+    "en": "Courier",
+    "az": "Kuryer",
+    "es": "Repartidora",
+    "ru": "Курьер"
+  },
+  "sample-meslekler-037": {
+    "en": "Hair Stylist",
+    "az": "Saç ustası",
+    "es": "Peluquera",
+    "ru": "Стилист по волосам"
+  },
+  "sample-meslekler-028": {
+    "en": "Potter",
+    "az": "Dulusçu",
+    "es": "Alfarera",
+    "ru": "Гончар"
+  },
+  "sample-meslekler-038": {
+    "en": "Greengrocer",
+    "az": "Meyvə-tərəvəz satıcısı",
+    "es": "Frutero",
+    "ru": "Продавец фруктов"
+  },
+  "sample-meslekler-032": {
+    "en": "Auto Mechanic",
+    "az": "Avtomobil ustası",
+    "es": "Mecánica",
+    "ru": "Автомеханик"
+  },
+  "sample-meslekler-034": {
+    "en": "Pizza Maker",
+    "az": "Pizza ustası",
+    "es": "Pizzero",
+    "ru": "Пиццайоло"
+  },
+  "sample-meslekler-031": {
+    "en": "Nurse",
+    "az": "Tibb bacısı",
+    "es": "Enfermera",
+    "ru": "Медсестра"
+  },
+  "sample-meslekler-030": {
+    "en": "Shepherd",
+    "az": "Çoban",
+    "es": "Pastor",
+    "ru": "Пастух"
+  },
+  "sample-meslekler-033": {
+    "en": "Librarian",
+    "az": "Kitabxanaçı",
+    "es": "Bibliotecario",
+    "ru": "Библиотекарь"
+  },
+  "sample-meslekler-047": {
+    "en": "Ice Cream Vendor",
+    "az": "Dondurmaçı",
+    "es": "Heladero",
+    "ru": "Мороженщик"
+  },
+  "sample-meslekler-052": {
+    "en": "Pastry Chef",
+    "az": "Şirniyyatçı",
+    "es": "Pastelera",
+    "ru": "Кондитер"
+  },
+  "sample-meslekler-050": {
+    "en": "Ship Captain",
+    "az": "Gəmi kapitanı",
+    "es": "Capitana de barco",
+    "ru": "Капитан судна"
+  },
+  "sample-meslekler-045": {
+    "en": "Architect",
+    "az": "Memar",
+    "es": "Arquitecto",
+    "ru": "Архитектор"
+  },
+  "sample-meslekler-043": {
+    "en": "Welder",
+    "az": "Qaynaqçı",
+    "es": "Soldadora",
+    "ru": "Сварщица"
+  },
+  "sample-meslekler-048": {
+    "en": "Dancer",
+    "az": "Rəqqasə",
+    "es": "Bailarina",
+    "ru": "Танцовщица"
+  },
+  "sample-meslekler-051": {
+    "en": "Upholsterer",
+    "az": "Mebel üzlükçüsü",
+    "es": "Tapicero",
+    "ru": "Обивщик мебели"
+  },
+  "sample-meslekler-040": {
+    "en": "Barista",
+    "az": "Barista",
+    "es": "Barista",
+    "ru": "Бариста"
+  },
+  "sample-meslekler-046": {
+    "en": "Cobbler",
+    "az": "Ayaqqabı ustası",
+    "es": "Zapatero",
+    "ru": "Сапожник"
+  },
+  "sample-meslekler-049": {
+    "en": "Crane Operator",
+    "az": "Kran operatoru",
+    "es": "Operadora de grúa",
+    "ru": "Крановщица"
+  },
+  "sample-meslekler-041": {
+    "en": "Software Engineer",
+    "az": "Proqram mühəndisi",
+    "es": "Ingeniera de software",
+    "ru": "Программист"
+  },
+  "sample-meslekler-044": {
+    "en": "News Reporter",
+    "az": "Xəbər müxbiri",
+    "es": "Reportera",
+    "ru": "Репортёр"
+  },
+  "sample-meslekler-042": {
+    "en": "Watchmaker",
+    "az": "Saat ustası",
+    "es": "Relojero",
+    "ru": "Часовщик"
+  },
+  "sample-meslekler-058": {
+    "en": "Commercial Diver",
+    "az": "Peşəkar dalğıc",
+    "es": "Buzo profesional",
+    "ru": "Водолаз"
+  },
+  "sample-meslekler-057": {
+    "en": "Farmer",
+    "az": "Fermer",
+    "es": "Agricultor",
+    "ru": "Фермер"
+  },
+  "sample-meslekler-059": {
+    "en": "Forensic Scientist",
+    "az": "Kriminalist",
+    "es": "Especialista forense",
+    "ru": "Криминалист"
+  },
+  "sample-meslekler-063": {
+    "en": "Glassblower",
+    "az": "Şüşəüfürən",
+    "es": "Soplador de vidrio",
+    "ru": "Стеклодув"
+  },
+  "sample-meslekler-060": {
+    "en": "Train Driver",
+    "az": "Maşinist",
+    "es": "Maquinista",
+    "ru": "Машинист"
+  },
+  "sample-meslekler-062": {
+    "en": "Surveyor",
+    "az": "Geodeziya mühəndisi",
+    "es": "Topógrafa",
+    "ru": "Геодезист"
+  },
+  "sample-meslekler-055": {
+    "en": "Jeweler",
+    "az": "Zərgər",
+    "es": "Joyero",
+    "ru": "Ювелир"
+  },
+  "sample-meslekler-056": {
+    "en": "Sound Engineer",
+    "az": "Səs mühəndisi",
+    "es": "Ingeniera de sonido",
+    "ru": "Звукорежиссёр"
+  },
+  "sample-meslekler-053": {
+    "en": "Street Sweeper",
+    "az": "Küçə təmizlikçisi",
+    "es": "Barrendero",
+    "ru": "Уборщик улиц"
+  },
+  "sample-meslekler-054": {
+    "en": "Geologist",
+    "az": "Geoloq",
+    "es": "Geóloga",
+    "ru": "Геолог"
+  },
+  "sample-meslekler-061": {
+    "en": "Carpet Weaver",
+    "az": "Xalçaçı",
+    "es": "Tejedora de alfombras",
+    "ru": "Ковровщица"
+  },
+  "sample-meslekler-064": {
+    "en": "Film Director",
+    "az": "Kinorejissor",
+    "es": "Directora de cine",
+    "ru": "Кинорежиссёр"
+  },
+  "sample-meslekler-065": {
+    "en": "Forest Ranger",
+    "az": "Meşəbəyi",
+    "es": "Guardabosques",
+    "ru": "Лесничий"
+  },
+  "sample-meslekler-066": {
+    "en": "Physiotherapist",
+    "az": "Fizioterapevt",
+    "es": "Fisioterapeuta",
+    "ru": "Физиотерапевт"
+  },
+  "sample-meslekler-077": {
+    "en": "Meteorologist",
+    "az": "Meteoroloq",
+    "es": "Meteoróloga",
+    "ru": "Метеоролог"
+  },
+  "sample-meslekler-072": {
+    "en": "Air Traffic Controller",
+    "az": "Hava hərəkəti dispetçeri",
+    "es": "Controladora aérea",
+    "ru": "Авиадиспетчер"
+  },
+  "sample-meslekler-075": {
+    "en": "Mountain Guide",
+    "az": "Dağ bələdçisi",
+    "es": "Guía de montaña",
+    "ru": "Горный проводник"
+  },
+  "sample-meslekler-078": {
+    "en": "Stage Actor",
+    "az": "Teatr aktyoru",
+    "es": "Actor de teatro",
+    "ru": "Актёр театра"
+  },
+  "sample-meslekler-069": {
+    "en": "Paramedic",
+    "az": "Paramedik",
+    "es": "Paramédico",
+    "ru": "Парамедик"
+  },
+  "sample-meslekler-070": {
+    "en": "Shipwright",
+    "az": "Gəmi ustası",
+    "es": "Carpintero naval",
+    "ru": "Судостроитель"
+  },
+  "sample-meslekler-071": {
+    "en": "Folk Bard",
+    "az": "Aşıq",
+    "es": "Trovador popular",
+    "ru": "Народный сказитель"
+  },
+  "sample-meslekler-067": {
+    "en": "Illustrator",
+    "az": "İllüstrator",
+    "es": "Ilustradora",
+    "ru": "Иллюстратор"
+  },
+  "sample-meslekler-074": {
+    "en": "Urban Planner",
+    "az": "Şəhərsalma mütəxəssisi",
+    "es": "Urbanista",
+    "ru": "Градостроитель"
+  },
+  "sample-meslekler-073": {
+    "en": "Printer",
+    "az": "Çapçı",
+    "es": "Impresor",
+    "ru": "Печатник"
+  },
+  "sample-meslekler-076": {
+    "en": "Luthier",
+    "az": "Musiqi alətləri ustası",
+    "es": "Lutier",
+    "ru": "Скрипичный мастер"
+  },
+  "sample-meslekler-068": {
+    "en": "Archaeologist",
+    "az": "Arxeoloq",
+    "es": "Arqueóloga",
+    "ru": "Археолог"
+  },
+  "sample-meslekler-087": {
+    "en": "Wind Turbine Technician",
+    "az": "Külək turbini texniki",
+    "es": "Técnica de turbinas eólicas",
+    "ru": "Техник ветротурбин"
+  },
+  "sample-meslekler-089": {
+    "en": "Aerospace Engineer",
+    "az": "Kosmik mühəndis",
+    "es": "Ingeniera aeroespacial",
+    "ru": "Аэрокосмический инженер"
+  },
+  "sample-meslekler-083": {
+    "en": "Pilot",
+    "az": "Pilot",
+    "es": "Piloto",
+    "ru": "Пилот"
+  },
+  "sample-meslekler-085": {
+    "en": "Surgeon",
+    "az": "Cərrah",
+    "es": "Cirujana",
+    "ru": "Хирург"
+  },
+  "sample-meslekler-091": {
+    "en": "Astronaut",
+    "az": "Astronavt",
+    "es": "Astronauta",
+    "ru": "Космонавт"
+  },
+  "sample-meslekler-090": {
+    "en": "Cybercrime Investigator",
+    "az": "Kibercinayətlərlə mübarizə üzrə polis əməkdaşı",
+    "es": "Agente de policía especializado en ciberdelitos",
+    "ru": "Сотрудник полиции по борьбе с киберпреступностью"
+  },
+  "sample-meslekler-082": {
+    "en": "Conductor",
+    "az": "Dirijor",
+    "es": "Directora de orquesta",
+    "ru": "Дирижёр"
+  },
+  "sample-meslekler-084": {
+    "en": "Marine Biologist",
+    "az": "Dəniz bioloqu",
+    "es": "Bióloga marina",
+    "ru": "Морской биолог"
+  },
+  "sample-meslekler-081": {
+    "en": "Blacksmith",
+    "az": "Dəmirçi",
+    "es": "Herrero",
+    "ru": "Кузнец"
+  },
+  "sample-meslekler-086": {
+    "en": "Wildlife Filmmaker",
+    "az": "Təbiət sənədli film rejissoru",
+    "es": "Documentalista de naturaleza",
+    "ru": "Документалист дикой природы"
+  },
+  "sample-meslekler-080": {
+    "en": "Astronomer",
+    "az": "Astronom",
+    "es": "Astrónoma",
+    "ru": "Астроном"
+  },
+  "sample-meslekler-088": {
+    "en": "Paleontologist",
+    "az": "Paleontoloq",
+    "es": "Paleontólogo",
+    "ru": "Палеонтолог"
+  },
+  "sample-meslekler-079": {
+    "en": "Art Conservator",
+    "az": "Bərpaçı",
+    "es": "Restauradora de arte",
+    "ru": "Реставратор"
   }
 }

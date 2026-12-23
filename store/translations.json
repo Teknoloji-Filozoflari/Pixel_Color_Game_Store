@@ -214,5 +214,17 @@
     "az": "Neon işıqları altında kibernetik bədənlər, gizli klinikalar və göylərə ucalan şəhərlər.",
     "es": "Cuerpos cibernéticos, clínicas clandestinas y ciudades que rozan el cielo bajo luces de neón.",
     "ru": "Кибернетические тела, подпольные клиники и города до небес в свете неона."
+  },
+  "Meslekler": {
+    "en": "Professions",
+    "az": "Peşələr",
+    "es": "Profesiones",
+    "ru": "Профессии"
+  },
+  "Fırından uzay istasyonuna, 91 mesleği iş başında keşfet.": {
+    "en": "From a bakery to a space station, discover 91 professions in action.",
+    "az": "Çörək sexindən kosmik stansiyaya qədər 91 peşəni iş başında kəşf et.",
+    "es": "De la panadería a la estación espacial, descubre 91 profesiones en acción.",
+    "ru": "От пекарни до космической станции — открой для себя 91 профессию."
   }
 }
