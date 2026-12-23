@@ -202,5 +202,17 @@
     "az": "İşıq, hərəkət və baxışlarla ifadə olunan orijinal kino səhnələri.",
     "es": "Escenas originales de cine narradas con luz, movimiento y miradas.",
     "ru": "Оригинальные киносцены, рассказанные через свет, движение и взгляды."
+  },
+  "Cyberpunk": {
+    "en": "Cyberpunk",
+    "az": "Kiberpank",
+    "es": "Ciberpunk",
+    "ru": "Киберпанк"
+  },
+  "Neon sokaklarda sibernetik bedenler, yeraltı klinikleri ve gökyüzüne uzanan kentler.": {
+    "en": "Cybernetic bodies, backstreet clinics and towering cities under neon lights.",
+    "az": "Neon işıqları altında kibernetik bədənlər, gizli klinikalar və göylərə ucalan şəhərlər.",
+    "es": "Cuerpos cibernéticos, clínicas clandestinas y ciudades que rozan el cielo bajo luces de neón.",
+    "ru": "Кибернетические тела, подпольные клиники и города до небес в свете неона."
   }
 }

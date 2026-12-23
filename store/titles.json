@@ -9220,5 +9220,551 @@
     "az": "Küllər arasında",
     "es": "Entre cenizas",
     "ru": "Среди пепла"
+  },
+  "sample-cyberpunk-013": {
+    "en": "Access Card",
+    "az": "Giriş kartı",
+    "es": "Tarjeta de acceso",
+    "ru": "Карта доступа"
+  },
+  "sample-cyberpunk-001": {
+    "en": "Neon Visor",
+    "az": "Neon vizor",
+    "es": "Visor de neón",
+    "ru": "Неоновый визор"
+  },
+  "sample-cyberpunk-009": {
+    "en": "Laser Eye",
+    "az": "Lazer gözü",
+    "es": "Ojo láser",
+    "ru": "Лазерный глаз"
+  },
+  "sample-cyberpunk-002": {
+    "en": "Power Cell",
+    "az": "Enerji elementi",
+    "es": "Celda de energía",
+    "ru": "Энергоячейка"
+  },
+  "sample-cyberpunk-012": {
+    "en": "Hoverboard",
+    "az": "Uçan skeytbord",
+    "es": "Aeropatín",
+    "ru": "Ховерборд"
+  },
+  "sample-cyberpunk-008": {
+    "en": "Jet Boot",
+    "az": "Reaktiv çəkmə",
+    "es": "Bota propulsora",
+    "ru": "Реактивный ботинок"
+  },
+  "sample-cyberpunk-011": {
+    "en": "Neural Implant",
+    "az": "Sinir çipi",
+    "es": "Implante neural",
+    "ru": "Нейроимплант"
+  },
+  "sample-cyberpunk-010": {
+    "en": "Sound Cube",
+    "az": "Səs kubu",
+    "es": "Cubo de sonido",
+    "ru": "Звуковой куб"
+  },
+  "sample-cyberpunk-007": {
+    "en": "Crystal Chip",
+    "az": "Kristal çip",
+    "es": "Chip de cristal",
+    "ru": "Кристальный чип"
+  },
+  "sample-cyberpunk-004": {
+    "en": "Data Cassette",
+    "az": "Məlumat kaseti",
+    "es": "Casete de datos",
+    "ru": "Кассета данных"
+  },
+  "sample-cyberpunk-005": {
+    "en": "Cyber Glove",
+    "az": "Kiber əlcək",
+    "es": "Guante cibernético",
+    "ru": "Киберперчатка"
+  },
+  "sample-cyberpunk-006": {
+    "en": "Lunar Headphones",
+    "az": "Ay qulaqlığı",
+    "es": "Auriculares lunares",
+    "ru": "Лунные наушники"
+  },
+  "sample-cyberpunk-003": {
+    "en": "Robot Cat",
+    "az": "Robot pişik",
+    "es": "Gato robot",
+    "ru": "Робокот"
+  },
+  "sample-cyberpunk-021": {
+    "en": "Data Leech",
+    "az": "Məlumat zəlisi",
+    "es": "Sanguijuela de datos",
+    "ru": "Похититель данных"
+  },
+  "sample-cyberpunk-020": {
+    "en": "Jaw Module",
+    "az": "Çənə modulu",
+    "es": "Módulo mandibular",
+    "ru": "Челюстной модуль"
+  },
+  "sample-cyberpunk-017": {
+    "en": "Night Helmet",
+    "az": "Gecə dəbilqəsi",
+    "es": "Casco nocturno",
+    "ru": "Ночной шлем"
+  },
+  "sample-cyberpunk-023": {
+    "en": "Retina Scanner",
+    "az": "Torlu qişa skaneri",
+    "es": "Escáner de retina",
+    "ru": "Сканер сетчатки"
+  },
+  "sample-cyberpunk-016": {
+    "en": "Memory Vial",
+    "az": "Yaddaş flakonu",
+    "es": "Frasco de recuerdos",
+    "ru": "Флакон воспоминаний"
+  },
+  "sample-cyberpunk-025": {
+    "en": "Spinal Booster",
+    "az": "Onurğa gücləndiricisi",
+    "es": "Refuerzo espinal",
+    "ru": "Усилитель позвоночника"
+  },
+  "sample-cyberpunk-022": {
+    "en": "Rotor Cab",
+    "az": "Pərli taksi",
+    "es": "Taxi de hélice",
+    "ru": "Воздушное такси"
+  },
+  "sample-cyberpunk-026": {
+    "en": "Outlaw Mask",
+    "az": "Üsyançı maskası",
+    "es": "Máscara rebelde",
+    "ru": "Маска бунтаря"
+  },
+  "sample-cyberpunk-014": {
+    "en": "Cargo Drone",
+    "az": "Yük dronu",
+    "es": "Dron de carga",
+    "ru": "Грузовой дрон"
+  },
+  "sample-cyberpunk-015": {
+    "en": "Koi Spy Bot",
+    "az": "Koi kəşfiyyat robotu",
+    "es": "Koi espía",
+    "ru": "Карп-разведчик"
+  },
+  "sample-cyberpunk-024": {
+    "en": "Bionic Sparrow",
+    "az": "Bionik sərçə",
+    "es": "Gorrión biónico",
+    "ru": "Бионический воробей"
+  },
+  "sample-cyberpunk-019": {
+    "en": "Signal Pack",
+    "az": "Siqnal çantası",
+    "es": "Mochila de señales",
+    "ru": "Рюкзак связиста"
+  },
+  "sample-cyberpunk-018": {
+    "en": "Chrome Crab",
+    "az": "Xrom yengəc",
+    "es": "Cangrejo de cromo",
+    "ru": "Хромовый краб"
+  },
+  "sample-cyberpunk-036": {
+    "en": "Rooftop Antenna",
+    "az": "Dam antenası",
+    "es": "Antena de azotea",
+    "ru": "Антенна на крыше"
+  },
+  "sample-cyberpunk-032": {
+    "en": "Identity Check",
+    "az": "Şəxsiyyət yoxlaması",
+    "es": "Control de identidad",
+    "ru": "Проверка личности"
+  },
+  "sample-cyberpunk-035": {
+    "en": "Light Skater",
+    "az": "İşıqlı konkisürən",
+    "es": "Patinadora de luz",
+    "ru": "Световая роллерша"
+  },
+  "sample-cyberpunk-030": {
+    "en": "Solar Sail",
+    "az": "Günəş yelkəni",
+    "es": "Vela solar",
+    "ru": "Солнечный парус"
+  },
+  "sample-cyberpunk-031": {
+    "en": "Cable Fox",
+    "az": "Kabel tülküsü",
+    "es": "Zorro de cables",
+    "ru": "Кабельная лиса"
+  },
+  "sample-cyberpunk-033": {
+    "en": "Charging Station",
+    "az": "Şarj stansiyası",
+    "es": "Estación de carga",
+    "ru": "Зарядная станция"
+  },
+  "sample-cyberpunk-034": {
+    "en": "Digital Tailor",
+    "az": "Rəqəmsal dərzi",
+    "es": "Sastre digital",
+    "ru": "Цифровой портной"
+  },
+  "sample-cyberpunk-038": {
+    "en": "Sewer Hideout",
+    "az": "Kanalizasiya sığınacağı",
+    "es": "Refugio subterráneo",
+    "ru": "Убежище в коллекторе"
+  },
+  "sample-cyberpunk-037": {
+    "en": "Spare Parts Machine",
+    "az": "Ehtiyat hissələri avtomatı",
+    "es": "Máquina de repuestos",
+    "ru": "Автомат запчастей"
+  },
+  "sample-cyberpunk-028": {
+    "en": "Tea Dispenser",
+    "az": "Çay avtomatı",
+    "es": "Máquina de té",
+    "ru": "Чайный автомат"
+  },
+  "sample-cyberpunk-039": {
+    "en": "Neon Scorpion",
+    "az": "Neon əqrəb",
+    "es": "Escorpión de neón",
+    "ru": "Неоновый скорпион"
+  },
+  "sample-cyberpunk-029": {
+    "en": "Graffiti Bot",
+    "az": "Qraffiti robotu",
+    "es": "Robot grafitero",
+    "ru": "Робот-граффитист"
+  },
+  "sample-cyberpunk-027": {
+    "en": "Rain Courier",
+    "az": "Yağış kuryeri",
+    "es": "Mensajera bajo la lluvia",
+    "ru": "Курьер под дождём"
+  },
+  "sample-cyberpunk-050": {
+    "en": "The Raid",
+    "az": "Basqın",
+    "es": "La redada",
+    "ru": "Облава"
+  },
+  "sample-cyberpunk-044": {
+    "en": "Tunnel Race",
+    "az": "Tunel yarışı",
+    "es": "Carrera en el túnel",
+    "ru": "Гонка в тоннеле"
+  },
+  "sample-cyberpunk-052": {
+    "en": "Deep Network",
+    "az": "Dərin şəbəkə",
+    "es": "Red submarina",
+    "ru": "Подводная сеть"
+  },
+  "sample-cyberpunk-042": {
+    "en": "Bootleg Frequency",
+    "az": "Gizli tezlik",
+    "es": "Frecuencia clandestina",
+    "ru": "Пиратская частота"
+  },
+  "sample-cyberpunk-040": {
+    "en": "Midnight Cook",
+    "az": "Gecə aşpazı",
+    "es": "Cocinero nocturno",
+    "ru": "Ночной повар"
+  },
+  "sample-cyberpunk-041": {
+    "en": "Line Mechanic",
+    "az": "Xətt ustası",
+    "es": "Técnica de líneas",
+    "ru": "Монтажница"
+  },
+  "sample-cyberpunk-045": {
+    "en": "Ice Vault",
+    "az": "Buz seyfi",
+    "es": "Cámara de hielo",
+    "ru": "Ледяной сейф"
+  },
+  "sample-cyberpunk-049": {
+    "en": "Lost Signal",
+    "az": "İtmiş siqnal",
+    "es": "Señal perdida",
+    "ru": "Потерянный сигнал"
+  },
+  "sample-cyberpunk-047": {
+    "en": "Backstreet Clinic",
+    "az": "Küçə klinikası",
+    "es": "Clínica clandestina",
+    "ru": "Подпольная клиника"
+  },
+  "sample-cyberpunk-051": {
+    "en": "Bridge Keeper",
+    "az": "Körpü gözətçisi",
+    "es": "Guardián del puente",
+    "ru": "Хранитель моста"
+  },
+  "sample-cyberpunk-043": {
+    "en": "Butterfly Lab",
+    "az": "Kəpənək laboratoriyası",
+    "es": "Laboratorio de mariposas",
+    "ru": "Лаборатория бабочек"
+  },
+  "sample-cyberpunk-048": {
+    "en": "Battery Market",
+    "az": "Batareya bazarı",
+    "es": "Mercado de baterías",
+    "ru": "Рынок аккумуляторов"
+  },
+  "sample-cyberpunk-046": {
+    "en": "Dance Rehearsal",
+    "az": "Rəqs məşqi",
+    "es": "Ensayo de baile",
+    "ru": "Репетиция танца"
+  },
+  "sample-cyberpunk-063": {
+    "en": "Expressway Pursuit",
+    "az": "Magistralda təqib",
+    "es": "Persecución en la autopista",
+    "ru": "Погоня на эстакаде"
+  },
+  "sample-cyberpunk-060": {
+    "en": "Contraband",
+    "az": "Qaçaq yük",
+    "es": "Contrabando",
+    "ru": "Контрабанда"
+  },
+  "sample-cyberpunk-065": {
+    "en": "Polar Eye",
+    "az": "Qütb gözü",
+    "es": "Ojo polar",
+    "ru": "Полярный глаз"
+  },
+  "sample-cyberpunk-057": {
+    "en": "Cloud Fisher",
+    "az": "Bulud balıqçısı",
+    "es": "Pescador de nubes",
+    "ru": "Ловец облаков"
+  },
+  "sample-cyberpunk-058": {
+    "en": "Hologram Chess",
+    "az": "Holoqram şahmat",
+    "es": "Ajedrez holográfico",
+    "ru": "Голографические шахматы"
+  },
+  "sample-cyberpunk-062": {
+    "en": "Vertical Farm",
+    "az": "Şaquli ferma",
+    "es": "Granja vertical",
+    "ru": "Вертикальная ферма"
+  },
+  "sample-cyberpunk-061": {
+    "en": "Robot Bathhouse",
+    "az": "Robot hamamı",
+    "es": "Baños robóticos",
+    "ru": "Роботизированная купальня"
+  },
+  "sample-cyberpunk-059": {
+    "en": "Underground Concert",
+    "az": "Yeraltı konsert",
+    "es": "Concierto subterráneo",
+    "ru": "Подземный концерт"
+  },
+  "sample-cyberpunk-054": {
+    "en": "Chrome Circus",
+    "az": "Xrom sirki",
+    "es": "Circo de cromo",
+    "ru": "Хромовый цирк"
+  },
+  "sample-cyberpunk-064": {
+    "en": "Shoe Maker",
+    "az": "Ayaqqabı ustası",
+    "es": "Zapatero",
+    "ru": "Сапожник"
+  },
+  "sample-cyberpunk-053": {
+    "en": "Pirate Radio",
+    "az": "Pirat radiosu",
+    "es": "Radio pirata",
+    "ru": "Пиратское радио"
+  },
+  "sample-cyberpunk-055": {
+    "en": "Data Graveyard",
+    "az": "Məlumat qəbiristanlığı",
+    "es": "Cementerio de datos",
+    "ru": "Кладбище данных"
+  },
+  "sample-cyberpunk-056": {
+    "en": "Outlaw Line",
+    "az": "Qaçaq xətt",
+    "es": "Línea clandestina",
+    "ru": "Подпольная линия"
+  },
+  "sample-cyberpunk-073": {
+    "en": "Surveillance Grid",
+    "az": "Müşahidə şəbəkəsi",
+    "es": "Red de vigilancia",
+    "ru": "Сеть наблюдения"
+  },
+  "sample-cyberpunk-078": {
+    "en": "Memory Transfer",
+    "az": "Yaddaş köçürməsi",
+    "es": "Trasplante de memoria",
+    "ru": "Перенос памяти"
+  },
+  "sample-cyberpunk-074": {
+    "en": "Capsule Hotel",
+    "az": "Kapsul otel",
+    "es": "Hotel cápsula",
+    "ru": "Капсульный отель"
+  },
+  "sample-cyberpunk-067": {
+    "en": "Maglev Express",
+    "az": "Maqnit qatarı",
+    "es": "Tren magnético",
+    "ru": "Маглев"
+  },
+  "sample-cyberpunk-070": {
+    "en": "Synthetic Voice",
+    "az": "Süni səs",
+    "es": "Voz sintética",
+    "ru": "Синтетический голос"
+  },
+  "sample-cyberpunk-077": {
+    "en": "Tidal Turbine",
+    "az": "Axın turbini",
+    "es": "Turbina de mareas",
+    "ru": "Приливная турбина"
+  },
+  "sample-cyberpunk-072": {
+    "en": "Electric Storm",
+    "az": "Elektrik fırtınası",
+    "es": "Tormenta eléctrica",
+    "ru": "Электрическая буря"
+  },
+  "sample-cyberpunk-075": {
+    "en": "Desert Convoy",
+    "az": "Səhra karvanı",
+    "es": "Caravana del desierto",
+    "ru": "Пустынный караван"
+  },
+  "sample-cyberpunk-068": {
+    "en": "Underwater District",
+    "az": "Sualtı məhəllə",
+    "es": "Barrio submarino",
+    "ru": "Подводный квартал"
+  },
+  "sample-cyberpunk-069": {
+    "en": "Flame Foundry",
+    "az": "Alov emalatxanası",
+    "es": "Fundición de fuego",
+    "ru": "Огненная литейная"
+  },
+  "sample-cyberpunk-076": {
+    "en": "Artificial Lungs",
+    "az": "Süni ağciyərlər",
+    "es": "Pulmones artificiales",
+    "ru": "Искусственные лёгкие"
+  },
+  "sample-cyberpunk-066": {
+    "en": "Sky Night Market",
+    "az": "Səma gecə bazarı",
+    "es": "Mercado nocturno aéreo",
+    "ru": "Небесный ночной рынок"
+  },
+  "sample-cyberpunk-071": {
+    "en": "Memory Archive",
+    "az": "Yaddaş arxivi",
+    "es": "Archivo de recuerdos",
+    "ru": "Архив памяти"
+  },
+  "sample-cyberpunk-091": {
+    "en": "Strait at Night",
+    "az": "Gecə boğazı",
+    "es": "Estrecho nocturno",
+    "ru": "Ночной пролив"
+  },
+  "sample-cyberpunk-089": {
+    "en": "Above the Smog",
+    "az": "Dumanın üstündə",
+    "es": "Sobre el esmog",
+    "ru": "Над смогом"
+  },
+  "sample-cyberpunk-082": {
+    "en": "Orbital Elevator",
+    "az": "Orbit lifti",
+    "es": "Ascensor orbital",
+    "ru": "Орбитальный лифт"
+  },
+  "sample-cyberpunk-088": {
+    "en": "Canyon Rally",
+    "az": "Kanyon yarışı",
+    "es": "Rally del cañón",
+    "ru": "Гонка в каньоне"
+  },
+  "sample-cyberpunk-086": {
+    "en": "Coral City",
+    "az": "Mərcan şəhəri",
+    "es": "Ciudad de coral",
+    "ru": "Коралловый город"
+  },
+  "sample-cyberpunk-090": {
+    "en": "Zero Gravity",
+    "az": "Sıfır cazibə",
+    "es": "Gravedad cero",
+    "ru": "Невесомость"
+  },
+  "sample-cyberpunk-083": {
+    "en": "Rain Metropolis",
+    "az": "Yağış metropolu",
+    "es": "Metrópolis lluviosa",
+    "ru": "Дождливый мегаполис"
+  },
+  "sample-cyberpunk-085": {
+    "en": "Sky Shipyard",
+    "az": "Səma tərsanəsi",
+    "es": "Astillero aéreo",
+    "ru": "Небесная верфь"
+  },
+  "sample-cyberpunk-087": {
+    "en": "Time Station",
+    "az": "Zaman stansiyası",
+    "es": "Estación del tiempo",
+    "ru": "Станция времени"
+  },
+  "sample-cyberpunk-084": {
+    "en": "Graveyard of Giants",
+    "az": "Nəhənglərin qəbirstanlığı",
+    "es": "Cementerio de gigantes",
+    "ru": "Кладбище гигантов"
+  },
+  "sample-cyberpunk-079": {
+    "en": "Steel Dragon",
+    "az": "Polad əjdaha",
+    "es": "Dragón de acero",
+    "ru": "Стальной дракон"
+  },
+  "sample-cyberpunk-080": {
+    "en": "Heart of the City",
+    "az": "Şəhərin ürəyi",
+    "es": "Corazón de la ciudad",
+    "ru": "Сердце города"
+  },
+  "sample-cyberpunk-081": {
+    "en": "The Last Tree",
+    "az": "Son ağac",
+    "es": "El último árbol",
+    "ru": "Последнее дерево"
   }
 }
