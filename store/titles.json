@@ -10312,5 +10312,551 @@
     "az": "Bərpaçı",
     "es": "Restauradora de arte",
     "ru": "Реставратор"
+  },
+  "sample-bayraklarveharitalar-004": {
+    "en": "France",
+    "az": "Fransa",
+    "es": "Francia",
+    "ru": "Франция"
+  },
+  "sample-bayraklarveharitalar-013": {
+    "en": "Palau",
+    "az": "Palau",
+    "es": "Palaos",
+    "ru": "Палау"
+  },
+  "sample-bayraklarveharitalar-007": {
+    "en": "Bahrain",
+    "az": "Bəhreyn",
+    "es": "Baréin",
+    "ru": "Бахрейн"
+  },
+  "sample-bayraklarveharitalar-010": {
+    "en": "Germany",
+    "az": "Almaniya",
+    "es": "Alemania",
+    "ru": "Германия"
+  },
+  "sample-bayraklarveharitalar-001": {
+    "en": "Japan",
+    "az": "Yaponiya",
+    "es": "Japón",
+    "ru": "Япония"
+  },
+  "sample-bayraklarveharitalar-005": {
+    "en": "Bangladesh",
+    "az": "Banqladeş",
+    "es": "Bangladés",
+    "ru": "Бангладеш"
+  },
+  "sample-bayraklarveharitalar-011": {
+    "en": "Finland",
+    "az": "Finlandiya",
+    "es": "Finlandia",
+    "ru": "Финляндия"
+  },
+  "sample-bayraklarveharitalar-012": {
+    "en": "Guinea",
+    "az": "Qvineya",
+    "es": "Guinea",
+    "ru": "Гвинея"
+  },
+  "sample-bayraklarveharitalar-006": {
+    "en": "Sweden",
+    "az": "İsveç",
+    "es": "Suecia",
+    "ru": "Швеция"
+  },
+  "sample-bayraklarveharitalar-009": {
+    "en": "Somalia",
+    "az": "Somali",
+    "es": "Somalia",
+    "ru": "Сомали"
+  },
+  "sample-bayraklarveharitalar-008": {
+    "en": "Italy",
+    "az": "İtaliya",
+    "es": "Italia",
+    "ru": "Италия"
+  },
+  "sample-bayraklarveharitalar-002": {
+    "en": "Switzerland",
+    "az": "İsveçrə",
+    "es": "Suiza",
+    "ru": "Швейцария"
+  },
+  "sample-bayraklarveharitalar-003": {
+    "en": "Ukraine",
+    "az": "Ukrayna",
+    "es": "Ucrania",
+    "ru": "Украина"
+  },
+  "sample-bayraklarveharitalar-020": {
+    "en": "Poland",
+    "az": "Polşa",
+    "es": "Polonia",
+    "ru": "Польша"
+  },
+  "sample-bayraklarveharitalar-015": {
+    "en": "Denmark",
+    "az": "Danimarka",
+    "es": "Dinamarca",
+    "ru": "Дания"
+  },
+  "sample-bayraklarveharitalar-021": {
+    "en": "Indonesia",
+    "az": "İndoneziya",
+    "es": "Indonesia",
+    "ru": "Индонезия"
+  },
+  "sample-bayraklarveharitalar-019": {
+    "en": "Botswana",
+    "az": "Botsvana",
+    "es": "Botsuana",
+    "ru": "Ботсвана"
+  },
+  "sample-bayraklarveharitalar-017": {
+    "en": "Ireland",
+    "az": "İrlandiya",
+    "es": "Irlanda",
+    "ru": "Ирландия"
+  },
+  "sample-bayraklarveharitalar-023": {
+    "en": "Estonia",
+    "az": "Estoniya",
+    "es": "Estonia",
+    "ru": "Эстония"
+  },
+  "sample-bayraklarveharitalar-022": {
+    "en": "Nigeria",
+    "az": "Nigeriya",
+    "es": "Nigeria",
+    "ru": "Нигерия"
+  },
+  "sample-bayraklarveharitalar-026": {
+    "en": "Cuba",
+    "az": "Kuba",
+    "es": "Cuba",
+    "ru": "Куба"
+  },
+  "sample-bayraklarveharitalar-016": {
+    "en": "Vietnam",
+    "az": "Vyetnam",
+    "es": "Vietnam",
+    "ru": "Вьетнам"
+  },
+  "sample-bayraklarveharitalar-024": {
+    "en": "Pakistan",
+    "az": "Pakistan",
+    "es": "Pakistán",
+    "ru": "Пакистан"
+  },
+  "sample-bayraklarveharitalar-014": {
+    "en": "Canada",
+    "az": "Kanada",
+    "es": "Canadá",
+    "ru": "Канада"
+  },
+  "sample-bayraklarveharitalar-025": {
+    "en": "Ivory Coast",
+    "az": "Fil Dişi Sahili",
+    "es": "Costa de Marfil",
+    "ru": "Кот-д’Ивуар"
+  },
+  "sample-bayraklarveharitalar-018": {
+    "en": "Austria",
+    "az": "Avstriya",
+    "es": "Austria",
+    "ru": "Австрия"
+  },
+  "sample-bayraklarveharitalar-029": {
+    "en": "Chile",
+    "az": "Çili",
+    "es": "Chile",
+    "ru": "Чили"
+  },
+  "sample-bayraklarveharitalar-034": {
+    "en": "Ghana",
+    "az": "Qana",
+    "es": "Ghana",
+    "ru": "Гана"
+  },
+  "sample-bayraklarveharitalar-035": {
+    "en": "Mongolia",
+    "az": "Monqolustan",
+    "es": "Mongolia",
+    "ru": "Монголия"
+  },
+  "sample-bayraklarveharitalar-032": {
+    "en": "Iceland",
+    "az": "İslandiya",
+    "es": "Islandia",
+    "ru": "Исландия"
+  },
+  "sample-bayraklarveharitalar-033": {
+    "en": "North Macedonia",
+    "az": "Şimali Makedoniya",
+    "es": "Macedonia del Norte",
+    "ru": "Северная Македония"
+  },
+  "sample-bayraklarveharitalar-037": {
+    "en": "Nepal",
+    "az": "Nepal",
+    "es": "Nepal",
+    "ru": "Непал"
+  },
+  "sample-bayraklarveharitalar-030": {
+    "en": "Georgia",
+    "az": "Gürcüstan",
+    "es": "Georgia",
+    "ru": "Грузия"
+  },
+  "sample-bayraklarveharitalar-038": {
+    "en": "Azerbaijan",
+    "az": "Azərbaycan",
+    "es": "Azerbaiyán",
+    "ru": "Азербайджан"
+  },
+  "sample-bayraklarveharitalar-039": {
+    "en": "South Africa",
+    "az": "Cənubi Afrika",
+    "es": "Sudáfrica",
+    "ru": "ЮАР"
+  },
+  "sample-bayraklarveharitalar-031": {
+    "en": "Tunisia",
+    "az": "Tunis",
+    "es": "Túnez",
+    "ru": "Тунис"
+  },
+  "sample-bayraklarveharitalar-028": {
+    "en": "Lebanon",
+    "az": "Livan",
+    "es": "Líbano",
+    "ru": "Ливан"
+  },
+  "sample-bayraklarveharitalar-036": {
+    "en": "Kazakhstan",
+    "az": "Qazaxıstan",
+    "es": "Kazajistán",
+    "ru": "Казахстан"
+  },
+  "sample-bayraklarveharitalar-027": {
+    "en": "Norway",
+    "az": "Norveç",
+    "es": "Noruega",
+    "ru": "Норвегия"
+  },
+  "sample-bayraklarveharitalar-044": {
+    "en": "Great Britain",
+    "az": "Böyük Britaniya",
+    "es": "Gran Bretaña",
+    "ru": "Великобритания"
+  },
+  "sample-bayraklarveharitalar-040": {
+    "en": "Sicily",
+    "az": "Siciliya",
+    "es": "Sicilia",
+    "ru": "Сицилия"
+  },
+  "sample-bayraklarveharitalar-045": {
+    "en": "Greenland",
+    "az": "Qrenlandiya",
+    "es": "Groenlandia",
+    "ru": "Гренландия"
+  },
+  "sample-bayraklarveharitalar-043": {
+    "en": "Sri Lanka",
+    "az": "Şri-Lanka",
+    "es": "Sri Lanka",
+    "ru": "Шри-Ланка"
+  },
+  "sample-bayraklarveharitalar-050": {
+    "en": "Hokkaido",
+    "az": "Hokkaydo",
+    "es": "Hokkaido",
+    "ru": "Хоккайдо"
+  },
+  "sample-bayraklarveharitalar-052": {
+    "en": "New Zealand",
+    "az": "Yeni Zelandiya",
+    "es": "Nueva Zelanda",
+    "ru": "Новая Зеландия"
+  },
+  "sample-bayraklarveharitalar-041": {
+    "en": "Madagascar",
+    "az": "Madaqaskar",
+    "es": "Madagascar",
+    "ru": "Мадагаскар"
+  },
+  "sample-bayraklarveharitalar-051": {
+    "en": "Island of Hawaii",
+    "az": "Havay adası",
+    "es": "Isla de Hawái",
+    "ru": "Остров Гавайи"
+  },
+  "sample-bayraklarveharitalar-048": {
+    "en": "Tasmania",
+    "az": "Tasmaniya",
+    "es": "Tasmania",
+    "ru": "Тасмания"
+  },
+  "sample-bayraklarveharitalar-046": {
+    "en": "Corsica",
+    "az": "Korsika",
+    "es": "Córcega",
+    "ru": "Корсика"
+  },
+  "sample-bayraklarveharitalar-047": {
+    "en": "Sumatra",
+    "az": "Sumatra",
+    "es": "Sumatra",
+    "ru": "Суматра"
+  },
+  "sample-bayraklarveharitalar-049": {
+    "en": "Borneo",
+    "az": "Borneo",
+    "es": "Borneo",
+    "ru": "Борнео"
+  },
+  "sample-bayraklarveharitalar-042": {
+    "en": "Crete",
+    "az": "Krit",
+    "es": "Creta",
+    "ru": "Крит"
+  },
+  "sample-bayraklarveharitalar-057": {
+    "en": "Coral Reef",
+    "az": "Mərcan rifi",
+    "es": "Arrecife de coral",
+    "ru": "Коралловый риф"
+  },
+  "sample-bayraklarveharitalar-054": {
+    "en": "Nile Valley",
+    "az": "Nil vadisi",
+    "es": "Valle del Nilo",
+    "ru": "Долина Нила"
+  },
+  "sample-bayraklarveharitalar-065": {
+    "en": "Antarctica",
+    "az": "Antarktida",
+    "es": "Antártida",
+    "ru": "Антарктида"
+  },
+  "sample-bayraklarveharitalar-055": {
+    "en": "Polar Route",
+    "az": "Qütb marşrutu",
+    "es": "Ruta polar",
+    "ru": "Полярный маршрут"
+  },
+  "sample-bayraklarveharitalar-064": {
+    "en": "Venice Canals",
+    "az": "Venesiya kanalları",
+    "es": "Canales de Venecia",
+    "ru": "Каналы Венеции"
+  },
+  "sample-bayraklarveharitalar-059": {
+    "en": "Fortress Plan",
+    "az": "Qala planı",
+    "es": "Plano de la fortaleza",
+    "ru": "План крепости"
+  },
+  "sample-bayraklarveharitalar-062": {
+    "en": "Amazon Basin",
+    "az": "Amazon hövzəsi",
+    "es": "Cuenca del Amazonas",
+    "ru": "Бассейн Амазонки"
+  },
+  "sample-bayraklarveharitalar-061": {
+    "en": "Alpine Passes",
+    "az": "Alp aşırımları",
+    "es": "Pasos alpinos",
+    "ru": "Альпийские перевалы"
+  },
+  "sample-bayraklarveharitalar-060": {
+    "en": "Galápagos",
+    "az": "Qalapaqos",
+    "es": "Galápagos",
+    "ru": "Галапагосские острова"
+  },
+  "sample-bayraklarveharitalar-056": {
+    "en": "Metro Network",
+    "az": "Metro şəbəkəsi",
+    "es": "Red de metro",
+    "ru": "Схема метро"
+  },
+  "sample-bayraklarveharitalar-058": {
+    "en": "Silk Road",
+    "az": "İpək yolu",
+    "es": "Ruta de la Seda",
+    "ru": "Шёлковый путь"
+  },
+  "sample-bayraklarveharitalar-063": {
+    "en": "Star Atlas",
+    "az": "Ulduz atlası",
+    "es": "Atlas estelar",
+    "ru": "Звёздный атлас"
+  },
+  "sample-bayraklarveharitalar-053": {
+    "en": "Treasure Island",
+    "az": "Xəzinə adası",
+    "es": "Isla del tesoro",
+    "ru": "Остров сокровищ"
+  },
+  "sample-bayraklarveharitalar-075": {
+    "en": "Kenya",
+    "az": "Keniya",
+    "es": "Kenia",
+    "ru": "Кения"
+  },
+  "sample-bayraklarveharitalar-074": {
+    "en": "Greece",
+    "az": "Yunanıstan",
+    "es": "Grecia",
+    "ru": "Греция"
+  },
+  "sample-bayraklarveharitalar-077": {
+    "en": "Brazil",
+    "az": "Braziliya",
+    "es": "Brasil",
+    "ru": "Бразилия"
+  },
+  "sample-bayraklarveharitalar-069": {
+    "en": "Jamaica",
+    "az": "Yamayka",
+    "es": "Jamaica",
+    "ru": "Ямайка"
+  },
+  "sample-bayraklarveharitalar-068": {
+    "en": "India",
+    "az": "Hindistan",
+    "es": "India",
+    "ru": "Индия"
+  },
+  "sample-bayraklarveharitalar-078": {
+    "en": "Mexico",
+    "az": "Meksika",
+    "es": "México",
+    "ru": "Мексика"
+  },
+  "sample-bayraklarveharitalar-072": {
+    "en": "Argentina",
+    "az": "Argentina",
+    "es": "Argentina",
+    "ru": "Аргентина"
+  },
+  "sample-bayraklarveharitalar-071": {
+    "en": "Spain",
+    "az": "İspaniya",
+    "es": "España",
+    "ru": "Испания"
+  },
+  "sample-bayraklarveharitalar-067": {
+    "en": "South Korea",
+    "az": "Cənubi Koreya",
+    "es": "Corea del Sur",
+    "ru": "Южная Корея"
+  },
+  "sample-bayraklarveharitalar-070": {
+    "en": "Bhutan",
+    "az": "Butan",
+    "es": "Bután",
+    "ru": "Бутан"
+  },
+  "sample-bayraklarveharitalar-076": {
+    "en": "Wales",
+    "az": "Uels",
+    "es": "Gales",
+    "ru": "Уэльс"
+  },
+  "sample-bayraklarveharitalar-073": {
+    "en": "Morocco",
+    "az": "Mərakeş",
+    "es": "Marruecos",
+    "ru": "Марокко"
+  },
+  "sample-bayraklarveharitalar-066": {
+    "en": "Portugal",
+    "az": "Portuqaliya",
+    "es": "Portugal",
+    "ru": "Португалия"
+  },
+  "sample-bayraklarveharitalar-091": {
+    "en": "Anıtkabir and the Turkish Flag",
+    "az": "Anıtqəbir və Türkiyə bayrağı",
+    "es": "Anıtkabir y la bandera turca",
+    "ru": "Аныткабир и флаг Турции"
+  },
+  "sample-bayraklarveharitalar-089": {
+    "en": "Dardanelles",
+    "az": "Çanaqqala boğazı",
+    "es": "Dardanelos",
+    "ru": "Дарданеллы"
+  },
+  "sample-bayraklarveharitalar-083": {
+    "en": "Rhine River",
+    "az": "Reyn çayı",
+    "es": "Río Rin",
+    "ru": "Рейн"
+  },
+  "sample-bayraklarveharitalar-088": {
+    "en": "Eastern Express Route",
+    "az": "Şərq Ekspresinin marşrutu",
+    "es": "Ruta del Expreso de Oriente de Anatolia",
+    "ru": "Маршрут Восточного экспресса"
+  },
+  "sample-bayraklarveharitalar-085": {
+    "en": "Africa",
+    "az": "Afrika",
+    "es": "África",
+    "ru": "Африка"
+  },
+  "sample-bayraklarveharitalar-090": {
+    "en": "Bosphorus",
+    "az": "İstanbul boğazı",
+    "es": "Bósforo",
+    "ru": "Босфор"
+  },
+  "sample-bayraklarveharitalar-086": {
+    "en": "Australia",
+    "az": "Avstraliya",
+    "es": "Australia",
+    "ru": "Австралия"
+  },
+  "sample-bayraklarveharitalar-084": {
+    "en": "Lunar Map",
+    "az": "Ay xəritəsi",
+    "es": "Mapa lunar",
+    "ru": "Карта Луны"
+  },
+  "sample-bayraklarveharitalar-081": {
+    "en": "Cappadocia Balloon Route",
+    "az": "Kapadokiya hava şarı marşrutu",
+    "es": "Ruta en globo por Capadocia",
+    "ru": "Маршрут над Каппадокией"
+  },
+  "sample-bayraklarveharitalar-082": {
+    "en": "Inca Trail",
+    "az": "İnka yolu",
+    "es": "Camino Inca",
+    "ru": "Тропа инков"
+  },
+  "sample-bayraklarveharitalar-080": {
+    "en": "Caribbean",
+    "az": "Karib hövzəsi",
+    "es": "Caribe",
+    "ru": "Карибский бассейн"
+  },
+  "sample-bayraklarveharitalar-087": {
+    "en": "World Oceans",
+    "az": "Dünya okeanları",
+    "es": "Océanos del mundo",
+    "ru": "Мировой океан"
+  },
+  "sample-bayraklarveharitalar-079": {
+    "en": "Scandinavia",
+    "az": "Skandinaviya",
+    "es": "Escandinavia",
+    "ru": "Скандинавия"
   }
 }
