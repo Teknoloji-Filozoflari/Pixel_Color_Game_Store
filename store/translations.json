@@ -238,5 +238,17 @@
     "az": "Dünya bayraqlarını, ada xəritələrini və Türkiyə mənzərələrini rənglə.",
     "es": "Colorea banderas del mundo, mapas de islas y paisajes de Turquía.",
     "ru": "Раскрась флаги стран мира, карты островов и пейзажи Турции."
+  },
+  "Dünya Mimarisi": {
+    "en": "World Architecture",
+    "az": "Dünya memarlığı",
+    "es": "Arquitectura del mundo",
+    "ru": "Архитектура мира"
+  },
+  "Dünyanın dört bir yanından geleneksel evleri ve ünlü yapıları renklendir.": {
+    "en": "Color traditional homes and famous buildings from around the world.",
+    "az": "Dünyanın hər yerindən ənənəvi evləri və məşhur tikililəri rənglə.",
+    "es": "Colorea casas tradicionales y edificios famosos de todo el mundo.",
+    "ru": "Раскрась традиционные дома и знаменитые здания со всего мира."
   }
 }

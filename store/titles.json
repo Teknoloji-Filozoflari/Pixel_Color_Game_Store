@@ -10858,5 +10858,551 @@
     "az": "Skandinaviya",
     "es": "Escandinavia",
     "ru": "Скандинавия"
+  },
+  "sample-dunyamimarisi-007": {
+    "en": "Lighthouse",
+    "az": "Mayak",
+    "es": "Faro",
+    "ru": "Маяк"
+  },
+  "sample-dunyamimarisi-005": {
+    "en": "Dutch Windmill",
+    "az": "Holland yel dəyirmanı",
+    "es": "Molino neerlandés",
+    "ru": "Голландская мельница"
+  },
+  "sample-dunyamimarisi-002": {
+    "en": "Torii Gate",
+    "az": "Torii qapısı",
+    "es": "Puerta torii",
+    "ru": "Ворота тории"
+  },
+  "sample-dunyamimarisi-003": {
+    "en": "Egyptian Pyramid",
+    "az": "Misir piramidası",
+    "es": "Pirámide egipcia",
+    "ru": "Египетская пирамида"
+  },
+  "sample-dunyamimarisi-010": {
+    "en": "Adobe Tower",
+    "az": "Çiy kərpic qüllə",
+    "es": "Torre de adobe",
+    "ru": "Глинобитная башня"
+  },
+  "sample-dunyamimarisi-009": {
+    "en": "A-frame Cabin",
+    "az": "Üçbucaq dağ evi",
+    "es": "Cabaña triangular",
+    "ru": "А-образный домик"
+  },
+  "sample-dunyamimarisi-006": {
+    "en": "Trullo House",
+    "az": "Trullo evi",
+    "es": "Casa trullo",
+    "ru": "Дом трулло"
+  },
+  "sample-dunyamimarisi-001": {
+    "en": "Igloo",
+    "az": "İqlu",
+    "es": "Iglú",
+    "ru": "Иглу"
+  },
+  "sample-dunyamimarisi-004": {
+    "en": "Mongolian Yurt",
+    "az": "Monqol yurdu",
+    "es": "Yurta mongola",
+    "ru": "Монгольская юрта"
+  },
+  "sample-dunyamimarisi-013": {
+    "en": "Greek Column",
+    "az": "Yunan sütunu",
+    "es": "Columna griega",
+    "ru": "Греческая колонна"
+  },
+  "sample-dunyamimarisi-011": {
+    "en": "Stone Arch Bridge",
+    "az": "Daş tağlı körpü",
+    "es": "Puente de piedra",
+    "ru": "Каменный мост"
+  },
+  "sample-dunyamimarisi-008": {
+    "en": "Maya Temple",
+    "az": "Maya məbədi",
+    "es": "Templo maya",
+    "ru": "Храм майя"
+  },
+  "sample-dunyamimarisi-012": {
+    "en": "Bamboo Hut",
+    "az": "Bambuk daxma",
+    "es": "Cabaña de bambú",
+    "ru": "Бамбуковая хижина"
+  },
+  "sample-dunyamimarisi-023": {
+    "en": "Tibetan Stupa",
+    "az": "Tibet stupası",
+    "es": "Estupa tibetana",
+    "ru": "Тибетская ступа"
+  },
+  "sample-dunyamimarisi-015": {
+    "en": "Santorini Chapel",
+    "az": "Santorini kilsəsi",
+    "es": "Capilla de Santorini",
+    "ru": "Часовня Санторини"
+  },
+  "sample-dunyamimarisi-024": {
+    "en": "Desert Windcatcher",
+    "az": "Səhra külək qülləsi",
+    "es": "Captador de viento",
+    "ru": "Ветроуловитель пустыни"
+  },
+  "sample-dunyamimarisi-020": {
+    "en": "Harran Beehive House",
+    "az": "Harran günbəzli evi",
+    "es": "Casa colmena de Harrán",
+    "ru": "Купольный дом Харрана"
+  },
+  "sample-dunyamimarisi-025": {
+    "en": "Amsterdam Canal House",
+    "az": "Amsterdam kanal evi",
+    "es": "Casa de canal de Ámsterdam",
+    "ru": "Дом у канала в Амстердаме"
+  },
+  "sample-dunyamimarisi-014": {
+    "en": "Leaning Tower of Pisa",
+    "az": "Piza qülləsi",
+    "es": "Torre de Pisa",
+    "ru": "Пизанская башня"
+  },
+  "sample-dunyamimarisi-016": {
+    "en": "Norwegian Fisherman’s Cabin",
+    "az": "Norveç balıqçı evi",
+    "es": "Cabaña de pescador noruega",
+    "ru": "Норвежский рыбацкий домик"
+  },
+  "sample-dunyamimarisi-026": {
+    "en": "Galician Granary",
+    "az": "Qalisiya taxıl anbarı",
+    "es": "Hórreo gallego",
+    "ru": "Галисийский амбар"
+  },
+  "sample-dunyamimarisi-022": {
+    "en": "Roman Aqueduct",
+    "az": "Roma su kəməri",
+    "es": "Acueducto romano",
+    "ru": "Римский акведук"
+  },
+  "sample-dunyamimarisi-017": {
+    "en": "Sahara Tent",
+    "az": "Səhra çadırı",
+    "es": "Tienda del Sáhara",
+    "ru": "Шатёр Сахары"
+  },
+  "sample-dunyamimarisi-019": {
+    "en": "Arc de Triomphe",
+    "az": "Zəfər tağı",
+    "es": "Arco de Triunfo",
+    "ru": "Триумфальная арка"
+  },
+  "sample-dunyamimarisi-021": {
+    "en": "Bavarian Chalet",
+    "az": "Bavariya dağ evi",
+    "es": "Chalé bávaro",
+    "ru": "Баварское шале"
+  },
+  "sample-dunyamimarisi-018": {
+    "en": "Korean Hanok",
+    "az": "Kore hanoku",
+    "es": "Hanok coreano",
+    "ru": "Корейский ханок"
+  },
+  "sample-dunyamimarisi-028": {
+    "en": "Sydney Opera House",
+    "az": "Sidney Opera Teatrı",
+    "es": "Ópera de Sídney",
+    "ru": "Сиднейская опера"
+  },
+  "sample-dunyamimarisi-033": {
+    "en": "Taos Pueblo",
+    "az": "Taos Pueblo",
+    "es": "Pueblo de Taos",
+    "ru": "Таос-Пуэбло"
+  },
+  "sample-dunyamimarisi-031": {
+    "en": "Eiffel Tower",
+    "az": "Eyfel qülləsi",
+    "es": "Torre Eiffel",
+    "ru": "Эйфелева башня"
+  },
+  "sample-dunyamimarisi-037": {
+    "en": "Bo-Kaap Houses",
+    "az": "Bo-Kaap evləri",
+    "es": "Casas de Bo-Kaap",
+    "ru": "Дома Бо-Каапа"
+  },
+  "sample-dunyamimarisi-027": {
+    "en": "Galata Tower",
+    "az": "Qalata qülləsi",
+    "es": "Torre de Gálata",
+    "ru": "Галатская башня"
+  },
+  "sample-dunyamimarisi-035": {
+    "en": "Maiden’s Tower",
+    "az": "Qız qülləsi",
+    "es": "Torre de la Doncella",
+    "ru": "Девичья башня"
+  },
+  "sample-dunyamimarisi-039": {
+    "en": "Golden Gate Bridge",
+    "az": "Qızıl Qapı körpüsü",
+    "es": "Puente Golden Gate",
+    "ru": "Мост Золотые Ворота"
+  },
+  "sample-dunyamimarisi-029": {
+    "en": "Stonehenge",
+    "az": "Stounhenc",
+    "es": "Stonehenge",
+    "ru": "Стоунхендж"
+  },
+  "sample-dunyamimarisi-038": {
+    "en": "Pisa Baptistery",
+    "az": "Piza vəftizxanası",
+    "es": "Baptisterio de Pisa",
+    "ru": "Пизанский баптистерий"
+  },
+  "sample-dunyamimarisi-030": {
+    "en": "Shiraz Garden Pavilion",
+    "az": "Şiraz bağ köşkü",
+    "es": "Pabellón de Shiraz",
+    "ru": "Садовый павильон Шираза"
+  },
+  "sample-dunyamimarisi-034": {
+    "en": "Balinese Gate",
+    "az": "Bali qapısı",
+    "es": "Puerta balinesa",
+    "ru": "Балийские ворота"
+  },
+  "sample-dunyamimarisi-036": {
+    "en": "Great Zimbabwe",
+    "az": "Böyük Zimbabve",
+    "es": "Gran Zimbabue",
+    "ru": "Большой Зимбабве"
+  },
+  "sample-dunyamimarisi-032": {
+    "en": "Japanese Tea House",
+    "az": "Yapon çay evi",
+    "es": "Casa de té japonesa",
+    "ru": "Японский чайный домик"
+  },
+  "sample-dunyamimarisi-048": {
+    "en": "Burj Al Arab",
+    "az": "Bürc əl-Ərəb",
+    "es": "Burj Al Arab",
+    "ru": "Бурдж-эль-Араб"
+  },
+  "sample-dunyamimarisi-044": {
+    "en": "Elizabeth Tower",
+    "az": "Elizabet qülləsi",
+    "es": "Torre de Isabel",
+    "ru": "Башня Елизаветы"
+  },
+  "sample-dunyamimarisi-052": {
+    "en": "Barcelona Pavilion",
+    "az": "Barselona pavilyonu",
+    "es": "Pabellón de Barcelona",
+    "ru": "Павильон Барселоны"
+  },
+  "sample-dunyamimarisi-041": {
+    "en": "Great Wall of China",
+    "az": "Böyük Çin səddi",
+    "es": "Gran Muralla China",
+    "ru": "Великая Китайская стена"
+  },
+  "sample-dunyamimarisi-051": {
+    "en": "Fujian Tulou",
+    "az": "Futszyan tulou",
+    "es": "Tulou de Fujian",
+    "ru": "Тулоу Фуцзяни"
+  },
+  "sample-dunyamimarisi-050": {
+    "en": "Louvre Pyramid",
+    "az": "Luvr piramidası",
+    "es": "Pirámide del Louvre",
+    "ru": "Пирамида Лувра"
+  },
+  "sample-dunyamimarisi-045": {
+    "en": "Fallingwater",
+    "az": "Şəlalə evi",
+    "es": "Casa de la Cascada",
+    "ru": "Дом над водопадом"
+  },
+  "sample-dunyamimarisi-046": {
+    "en": "Fisherman’s Bastion",
+    "az": "Balıqçı qalası",
+    "es": "Bastión de los Pescadores",
+    "ru": "Рыбацкий бастион"
+  },
+  "sample-dunyamimarisi-040": {
+    "en": "Colosseum",
+    "az": "Kolizey",
+    "es": "Coliseo",
+    "ru": "Колизей"
+  },
+  "sample-dunyamimarisi-047": {
+    "en": "Inca Terraces",
+    "az": "İnka terrasları",
+    "es": "Terrazas incas",
+    "ru": "Террасы инков"
+  },
+  "sample-dunyamimarisi-043": {
+    "en": "Petra Treasury",
+    "az": "Petra xəzinəsi",
+    "es": "Tesoro de Petra",
+    "ru": "Сокровищница Петры"
+  },
+  "sample-dunyamimarisi-049": {
+    "en": "Safranbolu Houses",
+    "az": "Safranbolu evləri",
+    "es": "Casas de Safranbolu",
+    "ru": "Дома Сафранболу"
+  },
+  "sample-dunyamimarisi-042": {
+    "en": "Moroccan Riad",
+    "az": "Mərakeş riadı",
+    "es": "Riad marroquí",
+    "ru": "Марокканский риад"
+  },
+  "sample-dunyamimarisi-063": {
+    "en": "La Boca Houses",
+    "az": "La Boka evləri",
+    "es": "Casas de La Boca",
+    "ru": "Дома Ла-Боки"
+  },
+  "sample-dunyamimarisi-057": {
+    "en": "Osaka Castle",
+    "az": "Osaka qalası",
+    "es": "Castillo de Osaka",
+    "ru": "Замок Осака"
+  },
+  "sample-dunyamimarisi-064": {
+    "en": "Guggenheim Bilbao",
+    "az": "Bilbao Quqgenhaym Muzeyi",
+    "es": "Guggenheim Bilbao",
+    "ru": "Музей Гуггенхайма в Бильбао"
+  },
+  "sample-dunyamimarisi-062": {
+    "en": "Durbar Square",
+    "az": "Durbar meydanı",
+    "es": "Plaza Durbar",
+    "ru": "Площадь Дурбар"
+  },
+  "sample-dunyamimarisi-055": {
+    "en": "Bibi-Khanym Mosque",
+    "az": "Bibi Xanım məscidi",
+    "es": "Mezquita de Bibi Janum",
+    "ru": "Мечеть Биби-Ханым"
+  },
+  "sample-dunyamimarisi-065": {
+    "en": "Ishak Pasha Palace",
+    "az": "İshaq Paşa sarayı",
+    "es": "Palacio de Ishak Pachá",
+    "ru": "Дворец Исхак-паши"
+  },
+  "sample-dunyamimarisi-060": {
+    "en": "Neuschwanstein Castle",
+    "az": "Noyşvanştayn qəsri",
+    "es": "Castillo de Neuschwanstein",
+    "ru": "Замок Нойшванштайн"
+  },
+  "sample-dunyamimarisi-056": {
+    "en": "Lalibela Rock Church",
+    "az": "Lalibela qaya kilsəsi",
+    "es": "Iglesia rupestre de Lalibela",
+    "ru": "Скальная церковь Лалибэлы"
+  },
+  "sample-dunyamimarisi-053": {
+    "en": "Parthenon",
+    "az": "Parfenon",
+    "es": "Partenón",
+    "ru": "Парфенон"
+  },
+  "sample-dunyamimarisi-054": {
+    "en": "Notre-Dame de Paris",
+    "az": "Paris Notr-Dam kilsəsi",
+    "es": "Notre Dame de París",
+    "ru": "Собор Парижской Богоматери"
+  },
+  "sample-dunyamimarisi-061": {
+    "en": "Chand Baori",
+    "az": "Çand Baori",
+    "es": "Chand Baori",
+    "ru": "Чанд Баори"
+  },
+  "sample-dunyamimarisi-059": {
+    "en": "Sarajevo City Hall",
+    "az": "Sarayevo şəhər zalı",
+    "es": "Ayuntamiento de Sarajevo",
+    "ru": "Ратуша Сараева"
+  },
+  "sample-dunyamimarisi-058": {
+    "en": "Grand Bazaar",
+    "az": "Qapalıçarşı",
+    "es": "Gran Bazar de Estambul",
+    "ru": "Гранд-базар"
+  },
+  "sample-dunyamimarisi-069": {
+    "en": "Borgund Stave Church",
+    "az": "Borqund taxta kilsəsi",
+    "es": "Iglesia de Borgund",
+    "ru": "Ставкирка в Боргунне"
+  },
+  "sample-dunyamimarisi-073": {
+    "en": "Florence Cathedral",
+    "az": "Florensiya kafedralı",
+    "es": "Catedral de Florencia",
+    "ru": "Флорентийский собор"
+  },
+  "sample-dunyamimarisi-066": {
+    "en": "Saint Basil’s Cathedral",
+    "az": "Müqəddəs Vasili kilsəsi",
+    "es": "Catedral de San Basilio",
+    "ru": "Собор Василия Блаженного"
+  },
+  "sample-dunyamimarisi-076": {
+    "en": "Great Mosque of Djenné",
+    "az": "Cenne Ulu məscidi",
+    "es": "Gran Mezquita de Djenné",
+    "ru": "Большая мечеть Дженне"
+  },
+  "sample-dunyamimarisi-072": {
+    "en": "Tower Bridge",
+    "az": "Tauer körpüsü",
+    "es": "Puente de la Torre",
+    "ru": "Тауэрский мост"
+  },
+  "sample-dunyamimarisi-074": {
+    "en": "Meteora Monasteries",
+    "az": "Meteora monastırları",
+    "es": "Monasterios de Meteora",
+    "ru": "Монастыри Метеоры"
+  },
+  "sample-dunyamimarisi-078": {
+    "en": "Potala Palace",
+    "az": "Potala sarayı",
+    "es": "Palacio de Potala",
+    "ru": "Дворец Потала"
+  },
+  "sample-dunyamimarisi-071": {
+    "en": "Süleymaniye Courtyard",
+    "az": "Süleymaniyə həyəti",
+    "es": "Patio de Süleymaniye",
+    "ru": "Двор мечети Сулеймание"
+  },
+  "sample-dunyamimarisi-075": {
+    "en": "Casa Batlló",
+    "az": "Casa Batlló",
+    "es": "Casa Batlló",
+    "ru": "Дом Бальо"
+  },
+  "sample-dunyamimarisi-077": {
+    "en": "Basilica Cistern",
+    "az": "Yerebatan sisterni",
+    "es": "Cisterna Basílica",
+    "ru": "Цистерна Базилика"
+  },
+  "sample-dunyamimarisi-068": {
+    "en": "Hawa Mahal",
+    "az": "Hava Mahal",
+    "es": "Hawa Mahal",
+    "ru": "Хава-Махал"
+  },
+  "sample-dunyamimarisi-070": {
+    "en": "Angkor Wat",
+    "az": "Anqkor Vat",
+    "es": "Angkor Wat",
+    "ru": "Ангкор-Ват"
+  },
+  "sample-dunyamimarisi-067": {
+    "en": "Córdoba Arches",
+    "az": "Kordova tağları",
+    "es": "Arcos de Córdoba",
+    "ru": "Арки Кордовы"
+  },
+  "sample-dunyamimarisi-091": {
+    "en": "Hagia Sophia",
+    "az": "Ayasofya",
+    "es": "Santa Sofía",
+    "ru": "Айя-София"
+  },
+  "sample-dunyamimarisi-083": {
+    "en": "Forbidden City",
+    "az": "Qadağan olunmuş şəhər",
+    "es": "Ciudad Prohibida",
+    "ru": "Запретный город"
+  },
+  "sample-dunyamimarisi-089": {
+    "en": "Stone Houses of Mardin",
+    "az": "Mardin daş evləri",
+    "es": "Casas de piedra de Mardin",
+    "ru": "Каменные дома Мардина"
+  },
+  "sample-dunyamimarisi-082": {
+    "en": "Mont Saint-Michel",
+    "az": "Mon Sen Mişel",
+    "es": "Mont Saint-Michel",
+    "ru": "Мон-Сен-Мишель"
+  },
+  "sample-dunyamimarisi-087": {
+    "en": "Hungarian Parliament",
+    "az": "Macarıstan parlamenti",
+    "es": "Parlamento húngaro",
+    "ru": "Парламент Венгрии"
+  },
+  "sample-dunyamimarisi-086": {
+    "en": "Naqsh-e Jahan Square",
+    "az": "Nəqşi-Cahan meydanı",
+    "es": "Plaza de Naqsh-e Yahán",
+    "ru": "Площадь Накш-э Джахан"
+  },
+  "sample-dunyamimarisi-079": {
+    "en": "Court of the Lions",
+    "az": "Aslanlar həyəti",
+    "es": "Patio de los Leones",
+    "ru": "Львиный дворик"
+  },
+  "sample-dunyamimarisi-088": {
+    "en": "Sümela Monastery",
+    "az": "Sümela monastırı",
+    "es": "Monasterio de Sumela",
+    "ru": "Монастырь Сумела"
+  },
+  "sample-dunyamimarisi-080": {
+    "en": "Taj Mahal",
+    "az": "Tac Mahal",
+    "es": "Taj Mahal",
+    "ru": "Тадж-Махал"
+  },
+  "sample-dunyamimarisi-085": {
+    "en": "Palace of Westminster",
+    "az": "Vestminster sarayı",
+    "es": "Palacio de Westminster",
+    "ru": "Вестминстерский дворец"
+  },
+  "sample-dunyamimarisi-090": {
+    "en": "Selimiye Mosque",
+    "az": "Səlimiyə məscidi",
+    "es": "Mezquita de Selimiye",
+    "ru": "Мечеть Селимие"
+  },
+  "sample-dunyamimarisi-081": {
+    "en": "Sagrada Família",
+    "az": "Sagrada Familia",
+    "es": "Sagrada Familia",
+    "ru": "Саграда Фамилия"
+  },
+  "sample-dunyamimarisi-084": {
+    "en": "Rani ki Vav",
+    "az": "Rani Ki Vav",
+    "es": "Rani ki Vav",
+    "ru": "Рани-ки-Вав"
   }
 }
