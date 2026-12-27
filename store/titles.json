@@ -11404,5 +11404,551 @@
     "az": "Rani Ki Vav",
     "es": "Rani ki Vav",
     "ru": "Рани-ки-Вав"
+  },
+  "sample-mandala-005": {
+    "en": "Star Mandala",
+    "az": "Ulduz mandalası",
+    "es": "Mandala de estrella",
+    "ru": "Звёздная мандала"
+  },
+  "sample-mandala-004": {
+    "en": "Sun Mandala",
+    "az": "Günəş mandalası",
+    "es": "Mandala del sol",
+    "ru": "Мандала солнца"
+  },
+  "sample-mandala-002": {
+    "en": "Four-Leaf Mandala",
+    "az": "Dördyarpaqlı mandala",
+    "es": "Mandala de cuatro hojas",
+    "ru": "Мандала с четырьмя листьями"
+  },
+  "sample-mandala-003": {
+    "en": "Heart Mandala",
+    "az": "Ürək mandalası",
+    "es": "Mandala de corazones",
+    "ru": "Мандала из сердец"
+  },
+  "sample-mandala-001": {
+    "en": "Pearl",
+    "az": "İnci",
+    "es": "Perla",
+    "ru": "Жемчужина"
+  },
+  "sample-mandala-009": {
+    "en": "Stripes",
+    "az": "Zolaqlı naxış",
+    "es": "Rayas",
+    "ru": "Полоски"
+  },
+  "sample-mandala-013": {
+    "en": "Moon Mandala",
+    "az": "Ay mandalası",
+    "es": "Mandala de la luna",
+    "ru": "Лунная мандала"
+  },
+  "sample-mandala-008": {
+    "en": "Polka Dots",
+    "az": "Xallı naxış",
+    "es": "Lunares",
+    "ru": "Горошек"
+  },
+  "sample-mandala-011": {
+    "en": "Square Spiral",
+    "az": "Kvadrat spiral",
+    "es": "Espiral cuadrada",
+    "ru": "Квадратная спираль"
+  },
+  "sample-mandala-012": {
+    "en": "Leaf Mandala",
+    "az": "Yarpaq mandalası",
+    "es": "Mandala de hojas",
+    "ru": "Мандала из листьев"
+  },
+  "sample-mandala-006": {
+    "en": "Circles in Circles",
+    "az": "Dairə içində dairə",
+    "es": "Círculos dentro de círculos",
+    "ru": "Круги в кругах"
+  },
+  "sample-mandala-010": {
+    "en": "Triangle Mosaic",
+    "az": "Üçbucaq mozaikası",
+    "es": "Mosaico de triángulos",
+    "ru": "Мозаика из треугольников"
+  },
+  "sample-mandala-007": {
+    "en": "Checkerboard Pattern",
+    "az": "Şahmat naxışı",
+    "es": "Patrón de damero",
+    "ru": "Шахматный узор"
+  },
+  "sample-mandala-014": {
+    "en": "Coral",
+    "az": "Mərcan",
+    "es": "Coral",
+    "ru": "Коралл"
+  },
+  "sample-mandala-025": {
+    "en": "Lotus Mandala",
+    "az": "Lotos mandalası",
+    "es": "Mandala de loto",
+    "ru": "Мандала лотоса"
+  },
+  "sample-mandala-019": {
+    "en": "Fish Scale Pattern",
+    "az": "Balıq pulu naxışı",
+    "es": "Patrón de escamas",
+    "ru": "Узор чешуи"
+  },
+  "sample-mandala-015": {
+    "en": "Rainbow Mandala",
+    "az": "Göy qurşağı mandalası",
+    "es": "Mandala arcoíris",
+    "ru": "Радужная мандала"
+  },
+  "sample-mandala-026": {
+    "en": "Diamond Pattern",
+    "az": "Almaz naxışı",
+    "es": "Patrón de rombos",
+    "ru": "Ромбовидный узор"
+  },
+  "sample-mandala-018": {
+    "en": "Zigzag Pattern",
+    "az": "Ziqzaq naxışı",
+    "es": "Patrón en zigzag",
+    "ru": "Зигзагообразный узор"
+  },
+  "sample-mandala-020": {
+    "en": "Wavy Lines",
+    "az": "Dalğalı xətlər",
+    "es": "Líneas onduladas",
+    "ru": "Волнистые линии"
+  },
+  "sample-mandala-022": {
+    "en": "Tangram Cat",
+    "az": "Tanqram pişiyi",
+    "es": "Gato de tangram",
+    "ru": "Кошка из танграма"
+  },
+  "sample-mandala-021": {
+    "en": "Interlocking Rings",
+    "az": "Halqalar naxışı",
+    "es": "Anillos entrelazados",
+    "ru": "Сплетённые кольца"
+  },
+  "sample-mandala-024": {
+    "en": "Roof Tile Pattern",
+    "az": "Kirəmit naxışı",
+    "es": "Patrón de tejas",
+    "ru": "Узор черепицы"
+  },
+  "sample-mandala-016": {
+    "en": "Butterfly Mandala",
+    "az": "Kəpənək mandalası",
+    "es": "Mandala de mariposa",
+    "ru": "Мандала-бабочка"
+  },
+  "sample-mandala-023": {
+    "en": "Plaid",
+    "az": "Şotland naxışı",
+    "es": "Tela escocesa",
+    "ru": "Клетка"
+  },
+  "sample-mandala-017": {
+    "en": "Snowflake Mandala",
+    "az": "Qar dənəciyi mandalası",
+    "es": "Mandala de copo de nieve",
+    "ru": "Мандала-снежинка"
+  },
+  "sample-mandala-027": {
+    "en": "Tulip",
+    "az": "Lalə",
+    "es": "Tulipán",
+    "ru": "Тюльпан"
+  },
+  "sample-mandala-032": {
+    "en": "Origami Birds",
+    "az": "Origami quşlar",
+    "es": "Pájaros de origami",
+    "ru": "Птицы-оригами"
+  },
+  "sample-mandala-038": {
+    "en": "Honeycomb Mandala",
+    "az": "Pətək mandalası",
+    "es": "Mandala de panal",
+    "ru": "Мандала из сот"
+  },
+  "sample-mandala-030": {
+    "en": "Mosaic Bird",
+    "az": "Mozaika quş",
+    "es": "Pájaro de mosaico",
+    "ru": "Мозаичная птица"
+  },
+  "sample-mandala-028": {
+    "en": "Kaleidoscope",
+    "az": "Kaleydoskop",
+    "es": "Caleidoscopio",
+    "ru": "Калейдоскоп"
+  },
+  "sample-mandala-034": {
+    "en": "Paper-Cut Snowflake",
+    "az": "Kağız kəsmə qar dənəciyi",
+    "es": "Copo de nieve de papel",
+    "ru": "Бумажная снежинка"
+  },
+  "sample-mandala-039": {
+    "en": "Compass Rose Mandala",
+    "az": "Kompas gülü mandalası",
+    "es": "Mandala rosa de los vientos",
+    "ru": "Мандала розы ветров"
+  },
+  "sample-mandala-029": {
+    "en": "Optical Illusion",
+    "az": "Optik illüziya",
+    "es": "Ilusión óptica",
+    "ru": "Оптическая иллюзия"
+  },
+  "sample-mandala-031": {
+    "en": "Spiral Pattern",
+    "az": "Spiral naxış",
+    "es": "Patrón en espiral",
+    "ru": "Спиральный узор"
+  },
+  "sample-mandala-037": {
+    "en": "Basket Weave",
+    "az": "Səbət hörgüsü",
+    "es": "Tejido de cesta",
+    "ru": "Плетение корзины"
+  },
+  "sample-mandala-035": {
+    "en": "Stained Glass Window",
+    "az": "Vitraj pəncərə",
+    "es": "Vidriera",
+    "ru": "Витраж"
+  },
+  "sample-mandala-036": {
+    "en": "Patchwork Quilt",
+    "az": "Yamaq yorğan",
+    "es": "Colcha de retales",
+    "ru": "Лоскутное одеяло"
+  },
+  "sample-mandala-033": {
+    "en": "Fan Pattern",
+    "az": "Yelpik naxışı",
+    "es": "Patrón de abanicos",
+    "ru": "Узор из вееров"
+  },
+  "sample-mandala-047": {
+    "en": "Kaleidoscope Flowers",
+    "az": "Kaleydoskop çiçəkləri",
+    "es": "Flores de caleidoscopio",
+    "ru": "Цветы калейдоскопа"
+  },
+  "sample-mandala-040": {
+    "en": "Amethyst",
+    "az": "Ametist",
+    "es": "Amatista",
+    "ru": "Аметист"
+  },
+  "sample-mandala-050": {
+    "en": "3D Cubes Illusion",
+    "az": "Üçölçülü kublar",
+    "es": "Ilusión de cubos",
+    "ru": "Иллюзия кубов"
+  },
+  "sample-mandala-044": {
+    "en": "Birds Mandala",
+    "az": "Quşlar mandalası",
+    "es": "Mandala de pájaros",
+    "ru": "Мандала птиц"
+  },
+  "sample-mandala-046": {
+    "en": "Twelve-Point Star Pattern",
+    "az": "On iki şüalı ulduz",
+    "es": "Estrella de doce puntas",
+    "ru": "Двенадцатиконечная звезда"
+  },
+  "sample-mandala-041": {
+    "en": "Ocean Mandala",
+    "az": "Okean mandalası",
+    "es": "Mandala del océano",
+    "ru": "Мандала океана"
+  },
+  "sample-mandala-043": {
+    "en": "Seasons Mandala",
+    "az": "Fəsillər mandalası",
+    "es": "Mandala de las estaciones",
+    "ru": "Мандала времён года"
+  },
+  "sample-mandala-045": {
+    "en": "Floral Patchwork",
+    "az": "Çiçəkli yamaq",
+    "es": "Retales de flores",
+    "ru": "Цветочный пэчворк"
+  },
+  "sample-mandala-049": {
+    "en": "Mosaic Fish",
+    "az": "Mozaika balıqlar",
+    "es": "Peces de mosaico",
+    "ru": "Мозаичные рыбы"
+  },
+  "sample-mandala-052": {
+    "en": "Cobblestone Pattern",
+    "az": "Səki naxışı",
+    "es": "Patrón de adoquines",
+    "ru": "Узор брусчатки"
+  },
+  "sample-mandala-042": {
+    "en": "Forest Mandala",
+    "az": "Meşə mandalası",
+    "es": "Mandala del bosque",
+    "ru": "Мандала леса"
+  },
+  "sample-mandala-051": {
+    "en": "Marbled Waves",
+    "az": "Ebru dalğaları",
+    "es": "Ondas marmoladas",
+    "ru": "Мраморные волны"
+  },
+  "sample-mandala-048": {
+    "en": "Rose Window",
+    "az": "Gül pəncərə",
+    "es": "Rosetón",
+    "ru": "Окно-роза"
+  },
+  "sample-mandala-059": {
+    "en": "Stained Glass Birds",
+    "az": "Vitraj quşlar",
+    "es": "Pájaros de vidriera",
+    "ru": "Витражные птицы"
+  },
+  "sample-mandala-053": {
+    "en": "Detailed Flower Mandala",
+    "az": "Ətraflı çiçək mandalası",
+    "es": "Mandala floral detallado",
+    "ru": "Подробная цветочная мандала"
+  },
+  "sample-mandala-056": {
+    "en": "Kaleidoscope Butterflies",
+    "az": "Kaleydoskop kəpənəklər",
+    "es": "Mariposas de caleidoscopio",
+    "ru": "Бабочки калейдоскопа"
+  },
+  "sample-mandala-054": {
+    "en": "Amber",
+    "az": "Kəhrəba",
+    "es": "Ámbar",
+    "ru": "Янтарь"
+  },
+  "sample-mandala-061": {
+    "en": "Marbled Flowers",
+    "az": "Ebru çiçəkləri",
+    "es": "Flores marmoladas",
+    "ru": "Мраморные цветы"
+  },
+  "sample-mandala-055": {
+    "en": "Seashell Mandala",
+    "az": "Dəniz qabığı mandalası",
+    "es": "Mandala de conchas",
+    "ru": "Мандала из ракушек"
+  },
+  "sample-mandala-057": {
+    "en": "Night Sky Mandala",
+    "az": "Gecə səması mandalası",
+    "es": "Mandala del cielo nocturno",
+    "ru": "Мандала ночного неба"
+  },
+  "sample-mandala-063": {
+    "en": "Ice Kaleidoscope",
+    "az": "Buz kaleydoskopu",
+    "es": "Caleidoscopio de hielo",
+    "ru": "Ледяной калейдоскоп"
+  },
+  "sample-mandala-062": {
+    "en": "Fractal Tree",
+    "az": "Fraktal ağac",
+    "es": "Árbol fractal",
+    "ru": "Фрактальное дерево"
+  },
+  "sample-mandala-065": {
+    "en": "Nested Squares",
+    "az": "İç-içə kvadratlar",
+    "es": "Cuadrados anidados",
+    "ru": "Вложенные квадраты"
+  },
+  "sample-mandala-060": {
+    "en": "Patchwork Animals",
+    "az": "Yamaq heyvanlar",
+    "es": "Animales de retales",
+    "ru": "Лоскутные животные"
+  },
+  "sample-mandala-064": {
+    "en": "Lattice Window",
+    "az": "Qəfəs pəncərə",
+    "es": "Ventana de celosía",
+    "ru": "Решётчатое окно"
+  },
+  "sample-mandala-058": {
+    "en": "Mosaic Tree",
+    "az": "Mozaika ağac",
+    "es": "Árbol de mosaico",
+    "ru": "Мозаичное дерево"
+  },
+  "sample-mandala-074": {
+    "en": "Optical Tunnel",
+    "az": "Optik tunel",
+    "es": "Túnel óptico",
+    "ru": "Оптический туннель"
+  },
+  "sample-mandala-073": {
+    "en": "Masterful Quilt",
+    "az": "Ustalıqla tikilmiş yorğan",
+    "es": "Colcha magistral",
+    "ru": "Искусное одеяло"
+  },
+  "sample-mandala-076": {
+    "en": "Day and Night Mandala",
+    "az": "Gecə və gündüz mandalası",
+    "es": "Mandala del día y la noche",
+    "ru": "Мандала дня и ночи"
+  },
+  "sample-mandala-070": {
+    "en": "Stained Glass Forest",
+    "az": "Vitraj meşə",
+    "es": "Bosque de vidriera",
+    "ru": "Витражный лес"
+  },
+  "sample-mandala-072": {
+    "en": "Marbling Board",
+    "az": "Ebru lövhəsi",
+    "es": "Tablero de marmoleado",
+    "ru": "Доска для эбру"
+  },
+  "sample-mandala-078": {
+    "en": "Peacock",
+    "az": "Tovuz quşu",
+    "es": "Pavo real",
+    "ru": "Павлин"
+  },
+  "sample-mandala-066": {
+    "en": "Thousand-Petal Mandala",
+    "az": "Min ləçəkli mandala",
+    "es": "Mandala de mil pétalos",
+    "ru": "Мандала тысячи лепестков"
+  },
+  "sample-mandala-068": {
+    "en": "Sunflower Spiral",
+    "az": "Günəbaxan spiralı",
+    "es": "Espiral de girasol",
+    "ru": "Спираль подсолнуха"
+  },
+  "sample-mandala-069": {
+    "en": "Mosaic City",
+    "az": "Mozaika şəhər",
+    "es": "Ciudad de mosaico",
+    "ru": "Мозаичный город"
+  },
+  "sample-mandala-067": {
+    "en": "Fractal Snowflake",
+    "az": "Fraktal qar dənəciyi",
+    "es": "Copo de nieve fractal",
+    "ru": "Фрактальная снежинка"
+  },
+  "sample-mandala-071": {
+    "en": "Kaleidoscope Garden",
+    "az": "Kaleydoskop bağı",
+    "es": "Jardín de caleidoscopio",
+    "ru": "Сад-калейдоскоп"
+  },
+  "sample-mandala-077": {
+    "en": "Clockwork Mandala",
+    "az": "Çarx mandalası",
+    "es": "Mandala de engranajes",
+    "ru": "Мандала шестерёнок"
+  },
+  "sample-mandala-075": {
+    "en": "Coral Mandala",
+    "az": "Mərcan mandalası",
+    "es": "Mandala de coral",
+    "ru": "Мандала из кораллов"
+  },
+  "sample-mandala-079": {
+    "en": "Palace",
+    "az": "Saray",
+    "es": "Palacio",
+    "ru": "Дворец"
+  },
+  "sample-mandala-082": {
+    "en": "Four Elements Mandala",
+    "az": "Dörd ünsür mandalası",
+    "es": "Mandala de los cuatro elementos",
+    "ru": "Мандала четырёх стихий"
+  },
+  "sample-mandala-085": {
+    "en": "Birds and Flowers Mandala",
+    "az": "Quşlar və çiçəklər mandalası",
+    "es": "Mandala de pájaros y flores",
+    "ru": "Мандала птиц и цветов"
+  },
+  "sample-mandala-084": {
+    "en": "Mosaic World",
+    "az": "Mozaika dünya",
+    "es": "Mundo de mosaico",
+    "ru": "Мозаичный мир"
+  },
+  "sample-mandala-080": {
+    "en": "Fractal World",
+    "az": "Fraktal dünyası",
+    "es": "Mundo fractal",
+    "ru": "Фрактальный мир"
+  },
+  "sample-mandala-083": {
+    "en": "Great Stained Glass",
+    "az": "Böyük vitraj",
+    "es": "Gran vidriera",
+    "ru": "Большой витраж"
+  },
+  "sample-mandala-091": {
+    "en": "Phoenix",
+    "az": "Simurq",
+    "es": "Fénix",
+    "ru": "Феникс"
+  },
+  "sample-mandala-088": {
+    "en": "Intricate Geometric Star",
+    "az": "Mürəkkəb həndəsi ulduz",
+    "es": "Estrella geométrica intrincada",
+    "ru": "Сложная геометрическая звезда"
+  },
+  "sample-mandala-089": {
+    "en": "Animal Kingdom Mandala",
+    "az": "Heyvanlar aləmi mandalası",
+    "es": "Mandala del reino animal",
+    "ru": "Мандала животного мира"
+  },
+  "sample-mandala-087": {
+    "en": "Night Garden Mandala",
+    "az": "Gecə bağı mandalası",
+    "es": "Mandala del jardín nocturno",
+    "ru": "Мандала ночного сада"
+  },
+  "sample-mandala-081": {
+    "en": "Endless Kaleidoscope",
+    "az": "Sonsuz kaleydoskop",
+    "es": "Caleidoscopio infinito",
+    "ru": "Бесконечный калейдоскоп"
+  },
+  "sample-mandala-086": {
+    "en": "Deep Sea Mandala",
+    "az": "Dərin dəniz mandalası",
+    "es": "Mandala de las profundidades",
+    "ru": "Мандала глубин"
+  },
+  "sample-mandala-090": {
+    "en": "Marbling Mandala",
+    "az": "Ebru mandalası",
+    "es": "Mandala marmoleado",
+    "ru": "Мандала эбру"
   }
 }
