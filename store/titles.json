@@ -11950,5 +11950,551 @@
     "az": "Ebru mandalası",
     "es": "Mandala marmoleado",
     "ru": "Мандала эбру"
+  },
+  "sample-internetkulturu-004": {
+    "en": "Mute Me",
+    "az": "Səsi söndür",
+    "es": "En silencio",
+    "ru": "Без звука"
+  },
+  "sample-internetkulturu-005": {
+    "en": "Click Monster",
+    "az": "Klik canavarı",
+    "es": "Monstruo del clic",
+    "ru": "Монстр кликов"
+  },
+  "sample-internetkulturu-001": {
+    "en": "Stunned Avocado",
+    "az": "Çaşqın avokado",
+    "es": "Aguacate atónito",
+    "ru": "Авокадо в шоке"
+  },
+  "sample-internetkulturu-003": {
+    "en": "Laugh Attack",
+    "az": "Gülüş tutması",
+    "es": "Ataque de risa",
+    "ru": "Приступ смеха"
+  },
+  "sample-internetkulturu-013": {
+    "en": "Loading",
+    "az": "Yüklənir",
+    "es": "Cargando",
+    "ru": "Загрузка"
+  },
+  "sample-internetkulturu-007": {
+    "en": "Like Shower",
+    "az": "Bəyənmə yağışı",
+    "es": "Lluvia de corazones",
+    "ru": "Дождь симпатий"
+  },
+  "sample-internetkulturu-010": {
+    "en": "Popcorn Ready",
+    "az": "Popkorn hazırdır",
+    "es": "Palomitas listas",
+    "ru": "Попкорн готов"
+  },
+  "sample-internetkulturu-006": {
+    "en": "Incognito",
+    "az": "Gizli rejim",
+    "es": "Incógnito",
+    "ru": "Инкогнито"
+  },
+  "sample-internetkulturu-009": {
+    "en": "Inbox",
+    "az": "Gələnlər",
+    "es": "Bandeja de entrada",
+    "ru": "Входящие"
+  },
+  "sample-internetkulturu-012": {
+    "en": "All Eyes",
+    "az": "Bütün gözlər",
+    "es": "Todas las miradas",
+    "ru": "Все взгляды"
+  },
+  "sample-internetkulturu-011": {
+    "en": "Melting Away",
+    "az": "Utancdan əridim",
+    "es": "Me derrito",
+    "ru": "Таю от стыда"
+  },
+  "sample-internetkulturu-002": {
+    "en": "Last Charge",
+    "az": "Son enerji",
+    "es": "Última carga",
+    "ru": "Последний заряд"
+  },
+  "sample-internetkulturu-008": {
+    "en": "Screen Freeze",
+    "az": "Ekran dondu",
+    "es": "Pantalla congelada",
+    "ru": "Экран завис"
+  },
+  "sample-internetkulturu-016": {
+    "en": "Typing…",
+    "az": "Yazır…",
+    "es": "Escribiendo…",
+    "ru": "Печатает…"
+  },
+  "sample-internetkulturu-018": {
+    "en": "Rear Camera",
+    "az": "Arxa kamera",
+    "es": "Cámara trasera",
+    "ru": "Задняя камера"
+  },
+  "sample-internetkulturu-024": {
+    "en": "Signal Hunt",
+    "az": "Siqnal axtarışı",
+    "es": "Buscando señal",
+    "ru": "В поисках сети"
+  },
+  "sample-internetkulturu-020": {
+    "en": "Night Mode",
+    "az": "Gecə rejimi",
+    "es": "Modo nocturno",
+    "ru": "Ночной режим"
+  },
+  "sample-internetkulturu-014": {
+    "en": "Living My Best Life",
+    "az": "Kefim kökdür",
+    "es": "Qué buena vida",
+    "ru": "Жизнь удалась"
+  },
+  "sample-internetkulturu-025": {
+    "en": "Pick Me",
+    "az": "Məni seç",
+    "es": "Elígeme",
+    "ru": "Выбери меня"
+  },
+  "sample-internetkulturu-015": {
+    "en": "Disconnected",
+    "az": "Bağlantı kəsildi",
+    "es": "Sin conexión",
+    "ru": "Связь прервана"
+  },
+  "sample-internetkulturu-023": {
+    "en": "Echo",
+    "az": "Əks-səda",
+    "es": "Eco",
+    "ru": "Эхо"
+  },
+  "sample-internetkulturu-026": {
+    "en": "Accept Cookies",
+    "az": "Kukilərə icazə",
+    "es": "Aceptar cookies",
+    "ru": "Принять файлы cookie"
+  },
+  "sample-internetkulturu-017": {
+    "en": "Filter Glitch",
+    "az": "Filtr qaçdı",
+    "es": "Filtro rebelde",
+    "ru": "Сбой фильтра"
+  },
+  "sample-internetkulturu-022": {
+    "en": "Troll Bridge",
+    "az": "Trol körpüsü",
+    "es": "Puente del trol",
+    "ru": "Мост тролля"
+  },
+  "sample-internetkulturu-021": {
+    "en": "Runaway Password",
+    "az": "Qaçan şifrə",
+    "es": "Contraseña fugitiva",
+    "ru": "Сбежавший пароль"
+  },
+  "sample-internetkulturu-019": {
+    "en": "Silent Follower",
+    "az": "Gizli izləyici",
+    "es": "Espía discreto",
+    "ru": "Тихий подписчик"
+  },
+  "sample-internetkulturu-038": {
+    "en": "Skip Ad",
+    "az": "Reklamı keç",
+    "es": "Saltar anuncio",
+    "ru": "Пропуск рекламы"
+  },
+  "sample-internetkulturu-037": {
+    "en": "Speed Test",
+    "az": "Sürət testi",
+    "es": "Prueba de velocidad",
+    "ru": "Тест скорости"
+  },
+  "sample-internetkulturu-039": {
+    "en": "Undo",
+    "az": "Geri qaytar",
+    "es": "Deshacer",
+    "ru": "Отменить"
+  },
+  "sample-internetkulturu-028": {
+    "en": "One More Video",
+    "az": "Son bir video",
+    "es": "Un vídeo más",
+    "ru": "Ещё одно видео"
+  },
+  "sample-internetkulturu-036": {
+    "en": "Phantom Buzz",
+    "az": "Xəyali bildiriş",
+    "es": "Vibración fantasma",
+    "ru": "Призрачный сигнал"
+  },
+  "sample-internetkulturu-034": {
+    "en": "Comment Battle",
+    "az": "Şərh savaşı",
+    "es": "Guerra de comentarios",
+    "ru": "Битва комментариев"
+  },
+  "sample-internetkulturu-027": {
+    "en": "Keyboard Takeover",
+    "az": "Klaviatura işğalçısı",
+    "es": "Teclado ocupado",
+    "ru": "Захват клавиатуры"
+  },
+  "sample-internetkulturu-029": {
+    "en": "Rage Quit",
+    "az": "Əsəbi çıxış",
+    "es": "Abandono furioso",
+    "ru": "Выход в ярости"
+  },
+  "sample-internetkulturu-031": {
+    "en": "Drag and Drop",
+    "az": "Sürüklə və burax",
+    "es": "Arrastrar y soltar",
+    "ru": "Перетащить"
+  },
+  "sample-internetkulturu-035": {
+    "en": "Virtual Pet",
+    "az": "Virtual heyvan",
+    "es": "Mascota virtual",
+    "ru": "Виртуальный питомец"
+  },
+  "sample-internetkulturu-030": {
+    "en": "On Repeat",
+    "az": "Təkrarda",
+    "es": "En bucle",
+    "ru": "На повторе"
+  },
+  "sample-internetkulturu-032": {
+    "en": "Profile Pose",
+    "az": "Profil pozası",
+    "es": "Foto de perfil",
+    "ru": "Фото профиля"
+  },
+  "sample-internetkulturu-033": {
+    "en": "Spam Wave",
+    "az": "Spam dalğası",
+    "es": "Ola de spam",
+    "ru": "Волна спама"
+  },
+  "sample-internetkulturu-052": {
+    "en": "Anyone Online",
+    "az": "Kimsə var",
+    "es": "¿Hay alguien?",
+    "ru": "Кто-нибудь здесь"
+  },
+  "sample-internetkulturu-044": {
+    "en": "Delivery Day",
+    "az": "Bağlama gəldi",
+    "es": "Llegó el pedido",
+    "ru": "Заказ прибыл"
+  },
+  "sample-internetkulturu-049": {
+    "en": "Copy and Paste",
+    "az": "Köçür və yapışdır",
+    "es": "Copiar y pegar",
+    "ru": "Копировать и вставить"
+  },
+  "sample-internetkulturu-041": {
+    "en": "Unboxing",
+    "az": "Qutu açılışı",
+    "es": "Desembalaje",
+    "ru": "Распаковка"
+  },
+  "sample-internetkulturu-042": {
+    "en": "Still Recording",
+    "az": "Yazı davam edir",
+    "es": "Sigue grabando",
+    "ru": "Запись идёт"
+  },
+  "sample-internetkulturu-045": {
+    "en": "Lurker",
+    "az": "Səssiz izləyici",
+    "es": "Espectador oculto",
+    "ru": "Тайный зритель"
+  },
+  "sample-internetkulturu-050": {
+    "en": "Photobomb",
+    "az": "Çağırılmamış qonaq",
+    "es": "Intruso en la foto",
+    "ru": "Незваный гость"
+  },
+  "sample-internetkulturu-047": {
+    "en": "Storage Full",
+    "az": "Disk doludur",
+    "es": "Disco lleno",
+    "ru": "Диск заполнен"
+  },
+  "sample-internetkulturu-040": {
+    "en": "Video Meeting",
+    "az": "Onlayn görüş",
+    "es": "Reunión virtual",
+    "ru": "Видеовстреча"
+  },
+  "sample-internetkulturu-046": {
+    "en": "Router Watch",
+    "az": "Modem növbəsi",
+    "es": "Guardia del rúter",
+    "ru": "Дежурство у роутера"
+  },
+  "sample-internetkulturu-048": {
+    "en": "Update Time",
+    "az": "Yeniləmə vaxtı",
+    "es": "Hora de actualizar",
+    "ru": "Время обновления"
+  },
+  "sample-internetkulturu-043": {
+    "en": "Camera Eats First",
+    "az": "Əvvəlcə şəkil",
+    "es": "Primero la foto",
+    "ru": "Сначала фото"
+  },
+  "sample-internetkulturu-051": {
+    "en": "Weather App",
+    "az": "Hava tətbiqi",
+    "es": "El pronóstico",
+    "ru": "Прогноз погоды"
+  },
+  "sample-internetkulturu-065": {
+    "en": "Invisible Player",
+    "az": "Görünməz oyunçu",
+    "es": "Jugador invisible",
+    "ru": "Невидимый игрок"
+  },
+  "sample-internetkulturu-060": {
+    "en": "Satellite Seeker",
+    "az": "Peyk axtarışı",
+    "es": "Cazador de satélites",
+    "ru": "Ловец спутников"
+  },
+  "sample-internetkulturu-063": {
+    "en": "Flash Surprise",
+    "az": "Qaranlıqda işıq",
+    "es": "Flash nocturno",
+    "ru": "Ночная вспышка"
+  },
+  "sample-internetkulturu-064": {
+    "en": "Virtual Reality",
+    "az": "Virtual reallıq",
+    "es": "Realidad virtual",
+    "ru": "Виртуальная реальность"
+  },
+  "sample-internetkulturu-061": {
+    "en": "Audio Delay",
+    "az": "Gecikən səs",
+    "es": "Sonido con retraso",
+    "ru": "Задержка звука"
+  },
+  "sample-internetkulturu-058": {
+    "en": "Step Counter",
+    "az": "Addımölçən",
+    "es": "Contador de pasos",
+    "ru": "Шагомер"
+  },
+  "sample-internetkulturu-053": {
+    "en": "One More Subscriber",
+    "az": "Daha bir abunəçi",
+    "es": "Un suscriptor más",
+    "ru": "Ещё подписчик"
+  },
+  "sample-internetkulturu-062": {
+    "en": "Screen Time",
+    "az": "Ekran vaxtı",
+    "es": "Tiempo de pantalla",
+    "ru": "Экранное время"
+  },
+  "sample-internetkulturu-057": {
+    "en": "Cloud Backup",
+    "az": "Bulud ehtiyatı",
+    "es": "Copia en la nube",
+    "ru": "Облачная копия"
+  },
+  "sample-internetkulturu-054": {
+    "en": "Playlist",
+    "az": "Mahnı siyahısı",
+    "es": "Lista de reproducción",
+    "ru": "Плейлист"
+  },
+  "sample-internetkulturu-055": {
+    "en": "Open Tabs",
+    "az": "Açıq vərəqlər",
+    "es": "Pestañas abiertas",
+    "ru": "Открытые вкладки"
+  },
+  "sample-internetkulturu-056": {
+    "en": "Solo Squad",
+    "az": "Tək nəfərlik heyət",
+    "es": "Equipo de uno",
+    "ru": "Отряд из одного"
+  },
+  "sample-internetkulturu-059": {
+    "en": "Such an Easy Recipe",
+    "az": "Asan resept",
+    "es": "Receta facilísima",
+    "ru": "Простой рецепт"
+  },
+  "sample-internetkulturu-069": {
+    "en": "Virtual Background",
+    "az": "Virtual fon",
+    "es": "Fondo virtual",
+    "ru": "Виртуальный фон"
+  },
+  "sample-internetkulturu-076": {
+    "en": "Packet Loss",
+    "az": "Paket itkisi",
+    "es": "Pérdida de paquetes",
+    "ru": "Потеря пакетов"
+  },
+  "sample-internetkulturu-066": {
+    "en": "Live on Air",
+    "az": "Canlı yayım",
+    "es": "En directo",
+    "ru": "В прямом эфире"
+  },
+  "sample-internetkulturu-077": {
+    "en": "Perfect Angle",
+    "az": "Mükəmməl bucaq",
+    "es": "Ángulo perfecto",
+    "ru": "Идеальный ракурс"
+  },
+  "sample-internetkulturu-078": {
+    "en": "Speedrun",
+    "az": "Sürətli keçid",
+    "es": "Partida relámpago",
+    "ru": "Скоростное прохождение"
+  },
+  "sample-internetkulturu-072": {
+    "en": "Game Break",
+    "az": "Oyun fasiləsi",
+    "es": "Pausa de juego",
+    "ru": "Игровой перерыв"
+  },
+  "sample-internetkulturu-075": {
+    "en": "Air Delivery",
+    "az": "Hava çatdırılması",
+    "es": "Entrega aérea",
+    "ru": "Доставка с неба"
+  },
+  "sample-internetkulturu-071": {
+    "en": "Offline Camp",
+    "az": "İnternetsiz düşərgə",
+    "es": "Acampada sin conexión",
+    "ru": "Поход без сети"
+  },
+  "sample-internetkulturu-067": {
+    "en": "Quiet Library",
+    "az": "Sakit kitabxana",
+    "es": "Biblioteca silenciosa",
+    "ru": "Тихая библиотека"
+  },
+  "sample-internetkulturu-068": {
+    "en": "Wrong Turn",
+    "az": "Səhv ünvan",
+    "es": "Dirección equivocada",
+    "ru": "Не тот адрес"
+  },
+  "sample-internetkulturu-070": {
+    "en": "Sleep Stream",
+    "az": "Yuxu yayımı",
+    "es": "Directo durmiendo",
+    "ru": "Сон в эфире"
+  },
+  "sample-internetkulturu-073": {
+    "en": "First Print",
+    "az": "İlk çap",
+    "es": "Primera impresión",
+    "ru": "Первая печать"
+  },
+  "sample-internetkulturu-074": {
+    "en": "Time Lapse",
+    "az": "Sürətli çəkiliş",
+    "es": "Cámara rápida",
+    "ru": "Ускоренная съёмка"
+  },
+  "sample-internetkulturu-084": {
+    "en": "Missing Pixel",
+    "az": "İtkin piksel",
+    "es": "Píxel perdido",
+    "ru": "Пропавший пиксель"
+  },
+  "sample-internetkulturu-089": {
+    "en": "Empty Trash",
+    "az": "Səbəti boşalt",
+    "es": "Vaciar papelera",
+    "ru": "Очистить корзину"
+  },
+  "sample-internetkulturu-090": {
+    "en": "Heart of the Web",
+    "az": "Şəbəkənin ürəyi",
+    "es": "El corazón de la red",
+    "ru": "Сердце сети"
+  },
+  "sample-internetkulturu-080": {
+    "en": "The Tournament",
+    "az": "Böyük turnir",
+    "es": "El torneo",
+    "ru": "Большой турнир"
+  },
+  "sample-internetkulturu-083": {
+    "en": "Night Shift",
+    "az": "Gecə növbəsi",
+    "es": "Turno de noche",
+    "ru": "Ночная смена"
+  },
+  "sample-internetkulturu-088": {
+    "en": "Viral Dance",
+    "az": "Viral rəqs",
+    "es": "Baile viral",
+    "ru": "Вирусный танец"
+  },
+  "sample-internetkulturu-091": {
+    "en": "Connected",
+    "az": "Bağlantı quruldu",
+    "es": "Conexión establecida",
+    "ru": "Связь установлена"
+  },
+  "sample-internetkulturu-085": {
+    "en": "Viral Fashion",
+    "az": "Dəb dalğası",
+    "es": "Moda viral",
+    "ru": "Вирусная мода"
+  },
+  "sample-internetkulturu-086": {
+    "en": "Filter World",
+    "az": "Filtr dünyası",
+    "es": "Mundo de filtros",
+    "ru": "Мир фильтров"
+  },
+  "sample-internetkulturu-087": {
+    "en": "Digital Detox",
+    "az": "Rəqəmsal detoks",
+    "es": "Desconexión digital",
+    "ru": "Цифровой детокс"
+  },
+  "sample-internetkulturu-082": {
+    "en": "Comment Flood",
+    "az": "Şərh seli",
+    "es": "Alud de comentarios",
+    "ru": "Поток комментариев"
+  },
+  "sample-internetkulturu-079": {
+    "en": "Server Room",
+    "az": "Server otağı",
+    "es": "Sala de servidores",
+    "ru": "Серверная"
+  },
+  "sample-internetkulturu-081": {
+    "en": "Online Bazaar",
+    "az": "Onlayn bazar",
+    "es": "Bazar virtual",
+    "ru": "Интернет-базар"
   }
 }
