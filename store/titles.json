@@ -12496,5 +12496,551 @@
     "az": "Onlayn bazar",
     "es": "Bazar virtual",
     "ru": "Интернет-базар"
+  },
+  "sample-sanatinbasyapitlari-011": {
+    "en": "The Lemon",
+    "az": "Limon",
+    "es": "El limón",
+    "ru": "Лимон"
+  },
+  "sample-sanatinbasyapitlari-005": {
+    "en": "Fine Wind, Clear Morning",
+    "az": "Qırmızı Fudzi",
+    "es": "Fuji rojo",
+    "ru": "Красная Фудзи"
+  },
+  "sample-sanatinbasyapitlari-003": {
+    "en": "Girl with a Pearl Earring",
+    "az": "Mirvari sırğalı qız",
+    "es": "La joven de la perla",
+    "ru": "Девушка с жемчужной серёжкой"
+  },
+  "sample-sanatinbasyapitlari-009": {
+    "en": "Still Life with Three Puppies",
+    "az": "Üç küçük",
+    "es": "Tres cachorros",
+    "ru": "Три щенка"
+  },
+  "sample-sanatinbasyapitlari-010": {
+    "en": "Van Gogh’s Chair",
+    "az": "Van Qoqun stulu",
+    "es": "La silla de Van Gogh",
+    "ru": "Стул Ван Гога"
+  },
+  "sample-sanatinbasyapitlari-013": {
+    "en": "The Fighting Temeraire",
+    "az": "Temerer gəmisi",
+    "es": "El Temerario",
+    "ru": "Последний рейс корабля Темерер"
+  },
+  "sample-sanatinbasyapitlari-008": {
+    "en": "Water Lilies",
+    "az": "Su zanbaqları",
+    "es": "Nenúfares",
+    "ru": "Кувшинки"
+  },
+  "sample-sanatinbasyapitlari-002": {
+    "en": "The Fifer",
+    "az": "Fleytaçı",
+    "es": "El pífano",
+    "ru": "Флейтист"
+  },
+  "sample-sanatinbasyapitlari-006": {
+    "en": "The Silver Goblet",
+    "az": "Gümüş qədəh",
+    "es": "La copa de plata",
+    "ru": "Серебряный кубок"
+  },
+  "sample-sanatinbasyapitlari-007": {
+    "en": "Young Hare",
+    "az": "Gənc dovşan",
+    "es": "Liebre joven",
+    "ru": "Молодой заяц"
+  },
+  "sample-sanatinbasyapitlari-001": {
+    "en": "Sunflowers",
+    "az": "Günəbaxanlar",
+    "es": "Girasoles",
+    "ru": "Подсолнухи"
+  },
+  "sample-sanatinbasyapitlari-012": {
+    "en": "The Sleeping Gypsy",
+    "az": "Yatmış qaraçı",
+    "es": "La gitana dormida",
+    "ru": "Спящая цыганка"
+  },
+  "sample-sanatinbasyapitlari-004": {
+    "en": "The Basket of Apples",
+    "az": "Alma səbəti",
+    "es": "La cesta de manzanas",
+    "ru": "Корзина яблок"
+  },
+  "sample-sanatinbasyapitlari-019": {
+    "en": "Arrangement in Grey and Black No. 1",
+    "az": "Boz və qara kompozisiya",
+    "es": "Arreglo en gris y negro",
+    "ru": "Аранжировка в сером и чёрном"
+  },
+  "sample-sanatinbasyapitlari-016": {
+    "en": "Impression, Sunrise",
+    "az": "Təəssürat, günəşin doğuşu",
+    "es": "Impresión, sol naciente",
+    "ru": "Впечатление. Восход солнца"
+  },
+  "sample-sanatinbasyapitlari-017": {
+    "en": "Blue Horse I",
+    "az": "Mavi at",
+    "es": "Caballo azul",
+    "ru": "Синий конь"
+  },
+  "sample-sanatinbasyapitlari-015": {
+    "en": "The Milkmaid",
+    "az": "Süd tökən qadın",
+    "es": "La lechera",
+    "ru": "Молочница"
+  },
+  "sample-sanatinbasyapitlari-024": {
+    "en": "A Cup of Water and a Rose",
+    "az": "Su fincanı və qızılgül",
+    "es": "Taza de agua y rosa",
+    "ru": "Чашка воды и роза"
+  },
+  "sample-sanatinbasyapitlari-022": {
+    "en": "Two Sisters",
+    "az": "İki bacı",
+    "es": "Dos hermanas",
+    "ru": "Две сестры"
+  },
+  "sample-sanatinbasyapitlari-023": {
+    "en": "The Parasol",
+    "az": "Çətir",
+    "es": "El quitasol",
+    "ru": "Зонтик"
+  },
+  "sample-sanatinbasyapitlari-020": {
+    "en": "Plum Garden at Kameido",
+    "az": "Kameidoda gavalı bağı",
+    "es": "Ciruelo de Kameido",
+    "ru": "Сливовый сад в Камэйдо"
+  },
+  "sample-sanatinbasyapitlari-014": {
+    "en": "Irises",
+    "az": "Süsənlər",
+    "es": "Lirios",
+    "ru": "Ирисы"
+  },
+  "sample-sanatinbasyapitlari-025": {
+    "en": "American Flamingo",
+    "az": "Amerika flaminqosu",
+    "es": "Flamenco americano",
+    "ru": "Американский фламинго"
+  },
+  "sample-sanatinbasyapitlari-018": {
+    "en": "Basket of Fruit",
+    "az": "Meyvə səbəti",
+    "es": "Cesta de frutas",
+    "ru": "Корзина с фруктами"
+  },
+  "sample-sanatinbasyapitlari-026": {
+    "en": "The Tree of Life",
+    "az": "Həyat ağacı",
+    "es": "El árbol de la vida",
+    "ru": "Древо жизни"
+  },
+  "sample-sanatinbasyapitlari-021": {
+    "en": "A Pair of Shoes",
+    "az": "Bir cüt ayaqqabı",
+    "es": "Un par de zapatos",
+    "ru": "Пара башмаков"
+  },
+  "sample-sanatinbasyapitlari-034": {
+    "en": "The Yellow Cow",
+    "az": "Sarı inək",
+    "es": "La vaca amarilla",
+    "ru": "Жёлтая корова"
+  },
+  "sample-sanatinbasyapitlari-031": {
+    "en": "The Star",
+    "az": "Ulduz balerina",
+    "es": "La estrella",
+    "ru": "Звезда"
+  },
+  "sample-sanatinbasyapitlari-035": {
+    "en": "Wanderer above the Sea of Fog",
+    "az": "Duman dənizi üzərində səyyah",
+    "es": "El caminante sobre el mar de nubes",
+    "ru": "Странник над морем тумана"
+  },
+  "sample-sanatinbasyapitlari-028": {
+    "en": "Mona Lisa",
+    "az": "Mona Liza",
+    "es": "La Gioconda",
+    "ru": "Мона Лиза"
+  },
+  "sample-sanatinbasyapitlari-038": {
+    "en": "Mont Sainte-Victoire",
+    "az": "Sent-Viktuar dağı",
+    "es": "Montaña Sainte-Victoire",
+    "ru": "Гора Сент-Виктуар"
+  },
+  "sample-sanatinbasyapitlari-029": {
+    "en": "The Scream",
+    "az": "Qışqırıq",
+    "es": "El grito",
+    "ru": "Крик"
+  },
+  "sample-sanatinbasyapitlari-033": {
+    "en": "The Lacemaker",
+    "az": "Krujevaçı",
+    "es": "La encajera",
+    "ru": "Кружевница"
+  },
+  "sample-sanatinbasyapitlari-030": {
+    "en": "Almond Blossom",
+    "az": "Badam çiçəkləri",
+    "es": "Almendro en flor",
+    "ru": "Цветущие ветки миндаля"
+  },
+  "sample-sanatinbasyapitlari-039": {
+    "en": "A Bar at the Folies-Bergère",
+    "az": "Foli-Berjerdə bar",
+    "es": "Un bar del Folies-Bergère",
+    "ru": "Бар в Фоли-Бержер"
+  },
+  "sample-sanatinbasyapitlari-027": {
+    "en": "The Railway",
+    "az": "Dəmir yolu",
+    "es": "El ferrocarril",
+    "ru": "Железная дорога"
+  },
+  "sample-sanatinbasyapitlari-037": {
+    "en": "The Birth of Venus",
+    "az": "Veneranın doğuluşu",
+    "es": "El nacimiento de Venus",
+    "ru": "Рождение Венеры"
+  },
+  "sample-sanatinbasyapitlari-036": {
+    "en": "The Tortoise Trainer",
+    "az": "Tısbağa tərbiyəçisi",
+    "es": "El entrenador de tortugas",
+    "ru": "Дрессировщик черепах"
+  },
+  "sample-sanatinbasyapitlari-032": {
+    "en": "The Great Wave off Kanagawa",
+    "az": "Kanaqavanın böyük dalğası",
+    "es": "La gran ola de Kanagawa",
+    "ru": "Большая волна в Канагаве"
+  },
+  "sample-sanatinbasyapitlari-047": {
+    "en": "The Sower",
+    "az": "Əkinçi",
+    "es": "El sembrador",
+    "ru": "Сеятель"
+  },
+  "sample-sanatinbasyapitlari-048": {
+    "en": "The Ballet Class",
+    "az": "Balet dərsi",
+    "es": "La clase de danza",
+    "ru": "Балетный класс"
+  },
+  "sample-sanatinbasyapitlari-042": {
+    "en": "Woman with a Parasol",
+    "az": "Çətirli qadın",
+    "es": "Mujer con sombrilla",
+    "ru": "Дама с зонтиком"
+  },
+  "sample-sanatinbasyapitlari-041": {
+    "en": "The Bedroom",
+    "az": "Arldakı yataq otağı",
+    "es": "El dormitorio en Arlés",
+    "ru": "Спальня в Арле"
+  },
+  "sample-sanatinbasyapitlari-051": {
+    "en": "Max Schmitt in a Single Scull",
+    "az": "Tək nəfərlik qayıq",
+    "es": "El remero solitario",
+    "ru": "Одиночная гребля"
+  },
+  "sample-sanatinbasyapitlari-049": {
+    "en": "The Art of Painting",
+    "az": "Rəssamlıq sənəti",
+    "es": "El arte de la pintura",
+    "ru": "Искусство живописи"
+  },
+  "sample-sanatinbasyapitlari-052": {
+    "en": "The Wave",
+    "az": "Dalğa",
+    "es": "La ola",
+    "ru": "Волна"
+  },
+  "sample-sanatinbasyapitlari-050": {
+    "en": "Napoleon Crossing the Alps",
+    "az": "Napoleon Alp dağlarını keçir",
+    "es": "Napoleón cruzando los Alpes",
+    "ru": "Наполеон на перевале Сен-Бернар"
+  },
+  "sample-sanatinbasyapitlari-043": {
+    "en": "The Kiss",
+    "az": "Öpüş",
+    "es": "El beso",
+    "ru": "Поцелуй"
+  },
+  "sample-sanatinbasyapitlari-044": {
+    "en": "The Arnolfini Portrait",
+    "az": "Arnolfini portreti",
+    "es": "El retrato de Arnolfini",
+    "ru": "Портрет четы Арнольфини"
+  },
+  "sample-sanatinbasyapitlari-040": {
+    "en": "Sudden Shower over Shin-Ōhashi Bridge",
+    "az": "Körpüdə leysan",
+    "es": "Aguacero sobre el puente",
+    "ru": "Ливень над мостом"
+  },
+  "sample-sanatinbasyapitlari-046": {
+    "en": "Ophelia",
+    "az": "Ofeliya",
+    "es": "Ofelia",
+    "ru": "Офелия"
+  },
+  "sample-sanatinbasyapitlari-045": {
+    "en": "Tiger in a Tropical Storm",
+    "az": "Tropik fırtınada pələng",
+    "es": "Tigre en una tormenta tropical",
+    "ru": "Тигр в тропическую грозу"
+  },
+  "sample-sanatinbasyapitlari-056": {
+    "en": "Composition VIII",
+    "az": "Kompozisiya VIII",
+    "es": "Composición VIII",
+    "ru": "Композиция VIII"
+  },
+  "sample-sanatinbasyapitlari-063": {
+    "en": "Breezing Up",
+    "az": "Yelkən açarkən",
+    "es": "Viento en popa",
+    "ru": "Попутный ветер"
+  },
+  "sample-sanatinbasyapitlari-060": {
+    "en": "Barge Haulers on the Volga",
+    "az": "Volqada burlaklar",
+    "es": "Los sirgadores del Volga",
+    "ru": "Бурлаки на Волге"
+  },
+  "sample-sanatinbasyapitlari-053": {
+    "en": "Arearea",
+    "az": "Sevinc",
+    "es": "Alegría",
+    "ru": "Забава"
+  },
+  "sample-sanatinbasyapitlari-065": {
+    "en": "The Circus",
+    "az": "Sirk",
+    "es": "El circo",
+    "ru": "Цирк"
+  },
+  "sample-sanatinbasyapitlari-061": {
+    "en": "Isle of the Dead",
+    "az": "Ölülər adası",
+    "es": "La isla de los muertos",
+    "ru": "Остров мёртвых"
+  },
+  "sample-sanatinbasyapitlari-057": {
+    "en": "The Sea of Ice",
+    "az": "Buz dənizi",
+    "es": "El mar de hielo",
+    "ru": "Море льда"
+  },
+  "sample-sanatinbasyapitlari-054": {
+    "en": "Café Terrace at Night",
+    "az": "Gecə kafe terrası",
+    "es": "Terraza de café por la noche",
+    "ru": "Ночная терраса кафе"
+  },
+  "sample-sanatinbasyapitlari-059": {
+    "en": "Boulevard Montmartre at Night",
+    "az": "Gecə Monmar bulvarı",
+    "es": "Bulevar Montmartre de noche",
+    "ru": "Бульвар Монмартр ночью"
+  },
+  "sample-sanatinbasyapitlari-058": {
+    "en": "Luncheon of the Boating Party",
+    "az": "Qayıqçıların naharı",
+    "es": "El almuerzo de los remeros",
+    "ru": "Завтрак гребцов"
+  },
+  "sample-sanatinbasyapitlari-062": {
+    "en": "The Carpet Merchant",
+    "az": "Xalça taciri",
+    "es": "El mercader de alfombras",
+    "ru": "Продавец ковров"
+  },
+  "sample-sanatinbasyapitlari-055": {
+    "en": "The Japanese Footbridge",
+    "az": "Yapon körpüsü",
+    "es": "El puente japonés",
+    "ru": "Японский мостик"
+  },
+  "sample-sanatinbasyapitlari-064": {
+    "en": "Girl Reading the Quran",
+    "az": "Quran oxuyan qız",
+    "es": "Joven leyendo el Corán",
+    "ru": "Девушка, читающая Коран"
+  },
+  "sample-sanatinbasyapitlari-071": {
+    "en": "Liberty Leading the People",
+    "az": "Xalqa yol göstərən azadlıq",
+    "es": "La libertad guiando al pueblo",
+    "ru": "Свобода, ведущая народ"
+  },
+  "sample-sanatinbasyapitlari-070": {
+    "en": "The Last Supper",
+    "az": "Sonuncu şam yeməyi",
+    "es": "La última cena",
+    "ru": "Тайная вечеря"
+  },
+  "sample-sanatinbasyapitlari-073": {
+    "en": "The Potato Eaters",
+    "az": "Kartof yeyənlər",
+    "es": "Los comedores de patatas",
+    "ru": "Едоки картофеля"
+  },
+  "sample-sanatinbasyapitlari-076": {
+    "en": "The Park",
+    "az": "Park",
+    "es": "El parque",
+    "ru": "Парк"
+  },
+  "sample-sanatinbasyapitlari-069": {
+    "en": "Rain, Steam and Speed",
+    "az": "Yağış, buxar və sürət",
+    "es": "Lluvia, vapor y velocidad",
+    "ru": "Дождь, пар и скорость"
+  },
+  "sample-sanatinbasyapitlari-078": {
+    "en": "The Ninth Wave",
+    "az": "Doqquzuncu dalğa",
+    "es": "La novena ola",
+    "ru": "Девятый вал"
+  },
+  "sample-sanatinbasyapitlari-066": {
+    "en": "The Starry Night",
+    "az": "Ulduzlu gecə",
+    "es": "La noche estrellada",
+    "ru": "Звёздная ночь"
+  },
+  "sample-sanatinbasyapitlari-074": {
+    "en": "The Football Players",
+    "az": "Futbolçular",
+    "es": "Los jugadores de fútbol",
+    "ru": "Футболисты"
+  },
+  "sample-sanatinbasyapitlari-072": {
+    "en": "Las Meninas",
+    "az": "Saray xanımları",
+    "es": "Las meninas",
+    "ru": "Менины"
+  },
+  "sample-sanatinbasyapitlari-075": {
+    "en": "Ejiri in Suruga Province",
+    "az": "Eciridə külək",
+    "es": "Viento en Ejiri",
+    "ru": "Ветер в Эдзири"
+  },
+  "sample-sanatinbasyapitlari-068": {
+    "en": "The Hay Wain",
+    "az": "Ot arabası",
+    "es": "La carreta de heno",
+    "ru": "Телега для сена"
+  },
+  "sample-sanatinbasyapitlari-077": {
+    "en": "Music in the Tuileries",
+    "az": "Tüilridə musiqi",
+    "es": "Música en las Tullerías",
+    "ru": "Музыка в Тюильри"
+  },
+  "sample-sanatinbasyapitlari-067": {
+    "en": "Hunters in the Snow",
+    "az": "Qarda ovçular",
+    "es": "Los cazadores en la nieve",
+    "ru": "Охотники на снегу"
+  },
+  "sample-sanatinbasyapitlari-081": {
+    "en": "The Garden of Earthly Delights",
+    "az": "Dünyəvi zövqlər bağı",
+    "es": "El jardín de las delicias",
+    "ru": "Сад земных наслаждений"
+  },
+  "sample-sanatinbasyapitlari-085": {
+    "en": "Starry Night over the Rhône",
+    "az": "Rona üzərində ulduzlu gecə",
+    "es": "Noche estrellada sobre el Ródano",
+    "ru": "Звёздная ночь над Роной"
+  },
+  "sample-sanatinbasyapitlari-082": {
+    "en": "A Sunday on La Grande Jatte",
+    "az": "Qrand-Jatt adasında bazar günü",
+    "es": "Tarde de domingo en la isla de la Grande Jatte",
+    "ru": "Воскресный день на острове Гранд-Жатт"
+  },
+  "sample-sanatinbasyapitlari-079": {
+    "en": "The Grand Canal",
+    "az": "Böyük kanal",
+    "es": "El Gran Canal",
+    "ru": "Большой канал"
+  },
+  "sample-sanatinbasyapitlari-080": {
+    "en": "Dance at Le Moulin de la Galette",
+    "az": "Mulen de la Qaletdə rəqs",
+    "es": "Baile en el Moulin de la Galette",
+    "ru": "Бал в Мулен де ла Галетт"
+  },
+  "sample-sanatinbasyapitlari-088": {
+    "en": "Washington Crossing the Delaware",
+    "az": "Delaver çayını keçərkən",
+    "es": "Cruzando el Delaware",
+    "ru": "Переправа через Делавэр"
+  },
+  "sample-sanatinbasyapitlari-087": {
+    "en": "The Peasant Wedding",
+    "az": "Kənd toyu",
+    "es": "La boda campesina",
+    "ru": "Крестьянская свадьба"
+  },
+  "sample-sanatinbasyapitlari-091": {
+    "en": "The Tower of Babel",
+    "az": "Babil qülləsi",
+    "es": "La torre de Babel",
+    "ru": "Вавилонская башня"
+  },
+  "sample-sanatinbasyapitlari-090": {
+    "en": "The Creation of Adam",
+    "az": "Adəmin yaradılışı",
+    "es": "La creación de Adán",
+    "ru": "Сотворение Адама"
+  },
+  "sample-sanatinbasyapitlari-089": {
+    "en": "The School of Athens",
+    "az": "Afina məktəbi",
+    "es": "La escuela de Atenas",
+    "ru": "Афинская школа"
+  },
+  "sample-sanatinbasyapitlari-086": {
+    "en": "The Saint-Lazare Station",
+    "az": "Sen-Lazar vağzalı",
+    "es": "La estación de Saint-Lazare",
+    "ru": "Вокзал Сен-Лазар"
+  },
+  "sample-sanatinbasyapitlari-083": {
+    "en": "The Night Watch",
+    "az": "Gecə keşikçiləri",
+    "es": "La ronda de noche",
+    "ru": "Ночной дозор"
+  },
+  "sample-sanatinbasyapitlari-084": {
+    "en": "Primavera",
+    "az": "Bahar",
+    "es": "La primavera",
+    "ru": "Весна"
   }
 }
