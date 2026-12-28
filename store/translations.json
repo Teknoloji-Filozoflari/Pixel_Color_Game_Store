@@ -310,5 +310,17 @@
     "az": "Türkiyənin 81 vilayətini avtomobil nömrə kodlarına görə gəz və hər birindən yeni bir səhnə rənglə.",
     "es": "Recorre las 81 provincias de Turquía en orden de matrícula y colorea una nueva escena de cada una.",
     "ru": "Посетите 81 провинцию Турции в порядке автомобильных кодов и раскрасьте по новой сцене из каждой."
+  },
+  "Dünya": {
+    "en": "World",
+    "az": "Dünya",
+    "es": "Mundo",
+    "ru": "Мир"
+  },
+  "91 ülkeden doğa, kültür ve günlük yaşam sahnelerini renklendir.": {
+    "en": "Color scenes of nature, culture and everyday life from 91 countries.",
+    "az": "91 ölkənin təbiətini, mədəniyyətini və gündəlik həyatını əks etdirən səhnələri rənglə.",
+    "es": "Colorea escenas de la naturaleza, la cultura y la vida cotidiana de 91 países.",
+    "ru": "Раскрасьте сцены природы, культуры и повседневной жизни 91 страны."
   }
 }

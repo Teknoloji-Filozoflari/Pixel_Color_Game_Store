@@ -14074,5 +14074,551 @@
     "az": "Düzce — Akçakoca balıqçı limanı",
     "es": "Düzce — Puerto pesquero de Akçakoca",
     "ru": "Düzce — Рыбацкая гавань Акчакоджи"
+  },
+  "sample-dunya-001": {
+    "en": "Japan — Kyoto",
+    "az": "Yaponiya — Kyoto",
+    "es": "Japón — Kyoto",
+    "ru": "Япония — Kyoto"
+  },
+  "sample-dunya-002": {
+    "en": "Kenya — Amboseli",
+    "az": "Keniya — Amboseli",
+    "es": "Kenia — Amboseli",
+    "ru": "Кения — Amboseli"
+  },
+  "sample-dunya-003": {
+    "en": "Portugal — Lisboa",
+    "az": "Portuqaliya — Lisboa",
+    "es": "Portugal — Lisboa",
+    "ru": "Португалия — Lisboa"
+  },
+  "sample-dunya-004": {
+    "en": "Peru — Cusco",
+    "az": "Peru — Cusco",
+    "es": "Perú — Cusco",
+    "ru": "Перу — Cusco"
+  },
+  "sample-dunya-005": {
+    "en": "Iceland — Jökulsárlón",
+    "az": "İslandiya — Jökulsárlón",
+    "es": "Islandia — Jökulsárlón",
+    "ru": "Исландия — Jökulsárlón"
+  },
+  "sample-dunya-006": {
+    "en": "India — Kerala",
+    "az": "Hindistan — Kerala",
+    "es": "India — Kerala",
+    "ru": "Индия — Kerala"
+  },
+  "sample-dunya-007": {
+    "en": "Canada — Québec",
+    "az": "Kanada — Québec",
+    "es": "Canadá — Québec",
+    "ru": "Канада — Québec"
+  },
+  "sample-dunya-008": {
+    "en": "Morocco — Chefchaouen",
+    "az": "Mərakeş — Chefchaouen",
+    "es": "Marruecos — Chefchaouen",
+    "ru": "Марокко — Chefchaouen"
+  },
+  "sample-dunya-009": {
+    "en": "New Zealand — Rotorua",
+    "az": "Yeni Zelandiya — Rotorua",
+    "es": "Nueva Zelanda — Rotorua",
+    "ru": "Новая Зеландия — Rotorua"
+  },
+  "sample-dunya-010": {
+    "en": "Italy — Burano",
+    "az": "İtaliya — Burano",
+    "es": "Italia — Burano",
+    "ru": "Италия — Burano"
+  },
+  "sample-dunya-011": {
+    "en": "Vietnam — Hội An",
+    "az": "Vyetnam — Hội An",
+    "es": "Vietnam — Hội An",
+    "ru": "Вьетнам — Hội An"
+  },
+  "sample-dunya-012": {
+    "en": "Brazil — Pantanal",
+    "az": "Braziliya — Pantanal",
+    "es": "Brasil — Pantanal",
+    "ru": "Бразилия — Pantanal"
+  },
+  "sample-dunya-013": {
+    "en": "Switzerland — Landwasser",
+    "az": "İsveçrə — Landwasser",
+    "es": "Suiza — Landwasser",
+    "ru": "Швейцария — Landwasser"
+  },
+  "sample-dunya-014": {
+    "en": "Mexico — Xochimilco",
+    "az": "Meksika — Xochimilco",
+    "es": "México — Xochimilco",
+    "ru": "Мексика — Xochimilco"
+  },
+  "sample-dunya-015": {
+    "en": "Norway — Tromsø",
+    "az": "Norveç — Tromsø",
+    "es": "Noruega — Tromsø",
+    "ru": "Норвегия — Tromsø"
+  },
+  "sample-dunya-016": {
+    "en": "South Africa — Boulders Beach",
+    "az": "Cənub Afrika — Boulders Beach",
+    "es": "Sudáfrica — Boulders Beach",
+    "ru": "Южно-Африканская Республика — Boulders Beach"
+  },
+  "sample-dunya-017": {
+    "en": "China — Guilin",
+    "az": "Çin — Guilin",
+    "es": "China — Guilin",
+    "ru": "Китай — Guilin"
+  },
+  "sample-dunya-018": {
+    "en": "Argentina — Mendoza",
+    "az": "Argentina — Mendoza",
+    "es": "Argentina — Mendoza",
+    "ru": "Аргентина — Mendoza"
+  },
+  "sample-dunya-019": {
+    "en": "Australia — Daintree",
+    "az": "Avstraliya — Daintree",
+    "es": "Australia — Daintree",
+    "ru": "Австралия — Daintree"
+  },
+  "sample-dunya-020": {
+    "en": "Greece — Naxos",
+    "az": "Yunanıstan — Naxos",
+    "es": "Grecia — Naxos",
+    "ru": "Греция — Naxos"
+  },
+  "sample-dunya-021": {
+    "en": "Egypt — Luxor",
+    "az": "Misir — Luxor",
+    "es": "Egipto — Luxor",
+    "ru": "Египет — Luxor"
+  },
+  "sample-dunya-022": {
+    "en": "South Korea — Jeju",
+    "az": "Cənubi Koreya — Jeju",
+    "es": "Corea del Sur — Jeju",
+    "ru": "Республика Корея — Jeju"
+  },
+  "sample-dunya-023": {
+    "en": "Chile — Valparaíso",
+    "az": "Çili — Valparaíso",
+    "es": "Chile — Valparaíso",
+    "ru": "Чили — Valparaíso"
+  },
+  "sample-dunya-024": {
+    "en": "France — Provence",
+    "az": "Fransa — Provence",
+    "es": "Francia — Provence",
+    "ru": "Франция — Provence"
+  },
+  "sample-dunya-025": {
+    "en": "Nepal — Khumbu",
+    "az": "Nepal — Khumbu",
+    "es": "Nepal — Khumbu",
+    "ru": "Непал — Khumbu"
+  },
+  "sample-dunya-026": {
+    "en": "Tanzania — Zanzibar",
+    "az": "Tanzaniya — Zanzibar",
+    "es": "Tanzania — Zanzibar",
+    "ru": "Танзания — Zanzibar"
+  },
+  "sample-dunya-027": {
+    "en": "Netherlands — Lisse",
+    "az": "Niderland — Lisse",
+    "es": "Países Bajos — Lisse",
+    "ru": "Нидерланды — Lisse"
+  },
+  "sample-dunya-028": {
+    "en": "Colombia — Cartagena",
+    "az": "Kolumbiya — Cartagena",
+    "es": "Colombia — Cartagena",
+    "ru": "Колумбия — Cartagena"
+  },
+  "sample-dunya-029": {
+    "en": "Thailand — Bangkok",
+    "az": "Tailand — Bangkok",
+    "es": "Tailandia — Bangkok",
+    "ru": "Таиланд — Bangkok"
+  },
+  "sample-dunya-030": {
+    "en": "Finland — Lapland",
+    "az": "Finlandiya — Lapland",
+    "es": "Finlandia — Lapland",
+    "ru": "Финляндия — Lapland"
+  },
+  "sample-dunya-031": {
+    "en": "Jordan — Wadi Rum",
+    "az": "İordaniya — Wadi Rum",
+    "es": "Jordania — Wadi Rum",
+    "ru": "Иордания — Wadi Rum"
+  },
+  "sample-dunya-032": {
+    "en": "Spain — Sevilla",
+    "az": "İspaniya — Sevilla",
+    "es": "España — Sevilla",
+    "ru": "Испания — Sevilla"
+  },
+  "sample-dunya-033": {
+    "en": "Indonesia — Bali",
+    "az": "İndoneziya — Bali",
+    "es": "Indonesia — Bali",
+    "ru": "Индонезия — Bali"
+  },
+  "sample-dunya-034": {
+    "en": "United States — Arizona",
+    "az": "Amerika Birləşmiş Ştatları — Arizona",
+    "es": "Estados Unidos — Arizona",
+    "ru": "Соединенные Штаты — Arizona"
+  },
+  "sample-dunya-035": {
+    "en": "Madagascar — Tsingy de Bemaraha",
+    "az": "Madaqaskar — Tsingy de Bemaraha",
+    "es": "Madagascar — Tsingy de Bemaraha",
+    "ru": "Мадагаскар — Tsingy de Bemaraha"
+  },
+  "sample-dunya-036": {
+    "en": "Germany — Hamburg",
+    "az": "Almaniya — Hamburg",
+    "es": "Alemania — Hamburg",
+    "ru": "Германия — Hamburg"
+  },
+  "sample-dunya-037": {
+    "en": "Cambodia — Tonlé Sap",
+    "az": "Kamboca — Tonlé Sap",
+    "es": "Camboya — Tonlé Sap",
+    "ru": "Камбоджа — Tonlé Sap"
+  },
+  "sample-dunya-038": {
+    "en": "Uruguay — Montevideo",
+    "az": "Uruqvay — Montevideo",
+    "es": "Uruguay — Montevideo",
+    "ru": "Уругвай — Montevideo"
+  },
+  "sample-dunya-039": {
+    "en": "United Kingdom — Edinburgh",
+    "az": "Birləşmiş Krallıq — Edinburgh",
+    "es": "Reino Unido — Edinburgh",
+    "ru": "Великобритания — Edinburgh"
+  },
+  "sample-dunya-040": {
+    "en": "Sri Lanka — Galle",
+    "az": "Şri-Lanka — Galle",
+    "es": "Sri Lanka — Galle",
+    "ru": "Шри-Ланка — Galle"
+  },
+  "sample-dunya-041": {
+    "en": "Oman — Muscat",
+    "az": "Oman — Muscat",
+    "es": "Omán — Muscat",
+    "ru": "Оман — Muscat"
+  },
+  "sample-dunya-042": {
+    "en": "Botswana — Okavango",
+    "az": "Botsvana — Okavango",
+    "es": "Botsuana — Okavango",
+    "ru": "Ботсвана — Okavango"
+  },
+  "sample-dunya-043": {
+    "en": "Croatia — Rovinj",
+    "az": "Xorvatiya — Rovinj",
+    "es": "Croacia — Rovinj",
+    "ru": "Хорватия — Rovinj"
+  },
+  "sample-dunya-044": {
+    "en": "Philippines — Bohol",
+    "az": "Filippin — Bohol",
+    "es": "Filipinas — Bohol",
+    "ru": "Филиппины — Bohol"
+  },
+  "sample-dunya-045": {
+    "en": "Poland — Kraków",
+    "az": "Polşa — Kraków",
+    "es": "Polonia — Kraków",
+    "ru": "Польша — Kraków"
+  },
+  "sample-dunya-046": {
+    "en": "Cuba — La Habana",
+    "az": "Kuba — La Habana",
+    "es": "Cuba — La Habana",
+    "ru": "Куба — La Habana"
+  },
+  "sample-dunya-047": {
+    "en": "Mongolia — Altai",
+    "az": "Monqolustan — Altai",
+    "es": "Mongolia — Altai",
+    "ru": "Монголия — Altai"
+  },
+  "sample-dunya-048": {
+    "en": "Ireland — Moher",
+    "az": "İrlandiya — Moher",
+    "es": "Irlanda — Moher",
+    "ru": "Ирландия — Moher"
+  },
+  "sample-dunya-049": {
+    "en": "Malaysia — George Town",
+    "az": "Malayziya — George Town",
+    "es": "Malasia — George Town",
+    "ru": "Малайзия — George Town"
+  },
+  "sample-dunya-050": {
+    "en": "Ethiopia — Simien",
+    "az": "Efiopiya — Simien",
+    "es": "Etiopía — Simien",
+    "ru": "Эфиопия — Simien"
+  },
+  "sample-dunya-051": {
+    "en": "Austria — Salzburg",
+    "az": "Avstriya — Salzburg",
+    "es": "Austria — Salzburg",
+    "ru": "Австрия — Salzburg"
+  },
+  "sample-dunya-052": {
+    "en": "Bolivia — La Paz",
+    "az": "Boliviya — La Paz",
+    "es": "Bolivia — La Paz",
+    "ru": "Боливия — La Paz"
+  },
+  "sample-dunya-053": {
+    "en": "Singapore — Marina Bay",
+    "az": "Sinqapur — Marina Bay",
+    "es": "Singapur — Marina Bay",
+    "ru": "Сингапур — Marina Bay"
+  },
+  "sample-dunya-054": {
+    "en": "Sweden — Stockholm",
+    "az": "İsveç — Stockholm",
+    "es": "Suecia — Stockholm",
+    "ru": "Швеция — Stockholm"
+  },
+  "sample-dunya-055": {
+    "en": "Costa Rica — Monteverde",
+    "az": "Kosta Rika — Monteverde",
+    "es": "Costa Rica — Monteverde",
+    "ru": "Коста-Рика — Monteverde"
+  },
+  "sample-dunya-056": {
+    "en": "Uzbekistan — Bukhara",
+    "az": "Özbəkistan — Bukhara",
+    "es": "Uzbekistán — Bukhara",
+    "ru": "Узбекистан — Bukhara"
+  },
+  "sample-dunya-057": {
+    "en": "Namibia — Sossusvlei",
+    "az": "Namibiya — Sossusvlei",
+    "es": "Namibia — Sossusvlei",
+    "ru": "Намибия — Sossusvlei"
+  },
+  "sample-dunya-058": {
+    "en": "Belgium — Brugge",
+    "az": "Belçika — Brugge",
+    "es": "Bélgica — Brugge",
+    "ru": "Бельгия — Brugge"
+  },
+  "sample-dunya-059": {
+    "en": "Bangladesh — Dhaka",
+    "az": "Banqladeş — Dhaka",
+    "es": "Bangladés — Dhaka",
+    "ru": "Бангладеш — Dhaka"
+  },
+  "sample-dunya-060": {
+    "en": "Ecuador — Otavalo",
+    "az": "Ekvador — Otavalo",
+    "es": "Ecuador — Otavalo",
+    "ru": "Эквадор — Otavalo"
+  },
+  "sample-dunya-061": {
+    "en": "Slovenia — Postojna",
+    "az": "Sloveniya — Postojna",
+    "es": "Eslovenia — Postojna",
+    "ru": "Словения — Postojna"
+  },
+  "sample-dunya-062": {
+    "en": "Rwanda — Virunga",
+    "az": "Ruanda — Virunga",
+    "es": "Ruanda — Virunga",
+    "ru": "Руанда — Virunga"
+  },
+  "sample-dunya-063": {
+    "en": "Hungary — Hortobágy",
+    "az": "Macarıstan — Hortobágy",
+    "es": "Hungría — Hortobágy",
+    "ru": "Венгрия — Hortobágy"
+  },
+  "sample-dunya-064": {
+    "en": "Fiji — Yasawa",
+    "az": "Fici — Yasawa",
+    "es": "Fiyi — Yasawa",
+    "ru": "Фиджи — Yasawa"
+  },
+  "sample-dunya-065": {
+    "en": "Czechia — Český Krumlov",
+    "az": "Çexiya — Český Krumlov",
+    "es": "Chequia — Český Krumlov",
+    "ru": "Чехия — Český Krumlov"
+  },
+  "sample-dunya-066": {
+    "en": "Georgia — Kakheti",
+    "az": "Gürcüstan — Kakheti",
+    "es": "Georgia — Kakheti",
+    "ru": "Грузия — Kakheti"
+  },
+  "sample-dunya-067": {
+    "en": "Senegal — Dakar",
+    "az": "Seneqal — Dakar",
+    "es": "Senegal — Dakar",
+    "ru": "Сенегал — Dakar"
+  },
+  "sample-dunya-068": {
+    "en": "Panama — Panamá",
+    "az": "Panama — Panamá",
+    "es": "Panamá — Panamá",
+    "ru": "Панама — Panamá"
+  },
+  "sample-dunya-069": {
+    "en": "Pakistan — Hunza",
+    "az": "Pakistan — Hunza",
+    "es": "Pakistán — Hunza",
+    "ru": "Пакистан — Hunza"
+  },
+  "sample-dunya-070": {
+    "en": "Denmark — København",
+    "az": "Danimarka — København",
+    "es": "Dinamarca — København",
+    "ru": "Дания — København"
+  },
+  "sample-dunya-071": {
+    "en": "Tunisia — El Jem",
+    "az": "Tunis — El Jem",
+    "es": "Túnez — El Jem",
+    "ru": "Тунис — El Jem"
+  },
+  "sample-dunya-072": {
+    "en": "Laos — Luang Prabang",
+    "az": "Laos — Luang Prabang",
+    "es": "Laos — Luang Prabang",
+    "ru": "Лаос — Luang Prabang"
+  },
+  "sample-dunya-073": {
+    "en": "Romania — Maramureș",
+    "az": "Rumıniya — Maramureș",
+    "es": "Rumanía — Maramureș",
+    "ru": "Румыния — Maramureș"
+  },
+  "sample-dunya-074": {
+    "en": "Dominican Republic — Samaná",
+    "az": "Dominikan Respublikası — Samaná",
+    "es": "República Dominicana — Samaná",
+    "ru": "Доминиканская Республика — Samaná"
+  },
+  "sample-dunya-075": {
+    "en": "Azerbaijan — Bakı",
+    "az": "Azərbaycan — Bakı",
+    "es": "Azerbaiyán — Bakı",
+    "ru": "Азербайджан — Bakı"
+  },
+  "sample-dunya-076": {
+    "en": "Bhutan — Paro",
+    "az": "Butan — Paro",
+    "es": "Bután — Paro",
+    "ru": "Бутан — Paro"
+  },
+  "sample-dunya-077": {
+    "en": "Ghana — Accra",
+    "az": "Qana — Accra",
+    "es": "Ghana — Accra",
+    "ru": "Гана — Accra"
+  },
+  "sample-dunya-078": {
+    "en": "Malta — Marsaxlokk",
+    "az": "Malta — Marsaxlokk",
+    "es": "Malta — Marsaxlokk",
+    "ru": "Мальта — Marsaxlokk"
+  },
+  "sample-dunya-079": {
+    "en": "United Arab Emirates — Dubai",
+    "az": "Birləşmiş Ərəb Əmirlikləri — Dubai",
+    "es": "Emiratos Árabes Unidos — Dubai",
+    "ru": "ОАЭ — Dubai"
+  },
+  "sample-dunya-080": {
+    "en": "Guatemala — Antigua Guatemala",
+    "az": "Qvatemala — Antigua Guatemala",
+    "es": "Guatemala — Antigua Guatemala",
+    "ru": "Гватемала — Antigua Guatemala"
+  },
+  "sample-dunya-081": {
+    "en": "Kyrgyzstan — Song-Köl",
+    "az": "Qırğızıstan — Song-Köl",
+    "es": "Kirguistán — Song-Köl",
+    "ru": "Киргизия — Song-Köl"
+  },
+  "sample-dunya-082": {
+    "en": "Zimbabwe — Hwange",
+    "az": "Zimbabve — Hwange",
+    "es": "Zimbabue — Hwange",
+    "ru": "Зимбабве — Hwange"
+  },
+  "sample-dunya-083": {
+    "en": "Estonia — Tallinn",
+    "az": "Estoniya — Tallinn",
+    "es": "Estonia — Tallinn",
+    "ru": "Эстония — Tallinn"
+  },
+  "sample-dunya-084": {
+    "en": "Qatar — Doha",
+    "az": "Qətər — Doha",
+    "es": "Catar — Doha",
+    "ru": "Катар — Doha"
+  },
+  "sample-dunya-085": {
+    "en": "Paraguay — Itauguá",
+    "az": "Paraqvay — Itauguá",
+    "es": "Paraguay — Itauguá",
+    "ru": "Парагвай — Itauguá"
+  },
+  "sample-dunya-086": {
+    "en": "Bulgaria — Kazanlak",
+    "az": "Bolqarıstan — Kazanlak",
+    "es": "Bulgaria — Kazanlak",
+    "ru": "Болгария — Kazanlak"
+  },
+  "sample-dunya-087": {
+    "en": "Maldives — Malé",
+    "az": "Maldiv adaları — Malé",
+    "es": "Maldivas — Malé",
+    "ru": "Мальдивы — Malé"
+  },
+  "sample-dunya-088": {
+    "en": "Serbia — Beograd",
+    "az": "Serbiya — Beograd",
+    "es": "Serbia — Beograd",
+    "ru": "Сербия — Beograd"
+  },
+  "sample-dunya-089": {
+    "en": "Mauritius — Le Morne",
+    "az": "Mavriki — Le Morne",
+    "es": "Mauricio — Le Morne",
+    "ru": "Маврикий — Le Morne"
+  },
+  "sample-dunya-090": {
+    "en": "Türkiye — Rize",
+    "az": "Türkiyə — Rize",
+    "es": "Turquía — Rize",
+    "ru": "Турция — Rize"
+  },
+  "sample-dunya-091": {
+    "en": "Samoa — Lalomanu",
+    "az": "Samoa — Lalomanu",
+    "es": "Samoa — Lalomanu",
+    "ru": "Самоа — Lalomanu"
   }
 }
