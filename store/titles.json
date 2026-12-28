@@ -13588,5 +13588,491 @@
     "az": "Köklərin altında",
     "es": "Bajo las raíces",
     "ru": "Под корнями"
+  },
+  "sample-turkiyeii-001": {
+    "en": "Adana — Varda Viaduct",
+    "az": "Adana — Varda körpüsü",
+    "es": "Adana — Viaducto de Varda",
+    "ru": "Adana — Виадук Варда"
+  },
+  "sample-turkiyeii-002": {
+    "en": "Adıyaman — Cendere Bridge",
+    "az": "Adıyaman — Cəndərə körpüsü",
+    "es": "Adıyaman — Puente de Cendere",
+    "ru": "Adıyaman — Мост Джендере"
+  },
+  "sample-turkiyeii-003": {
+    "en": "Afyonkarahisar — Phrygian Valley",
+    "az": "Afyonkarahisar — Frigiya vadisi",
+    "es": "Afyonkarahisar — Valle frigio",
+    "ru": "Afyonkarahisar — Фригийская долина"
+  },
+  "sample-turkiyeii-004": {
+    "en": "Ağrı — Meteor Crater",
+    "az": "Ağrı — Meteor çuxuru",
+    "es": "Ağrı — Cráter del meteorito",
+    "ru": "Ağrı — Метеорный кратер"
+  },
+  "sample-turkiyeii-005": {
+    "en": "Amasya — Lake Borabay",
+    "az": "Amasya — Borabay gölü",
+    "es": "Amasya — Lago Borabay",
+    "ru": "Amasya — Озеро Борабай"
+  },
+  "sample-turkiyeii-006": {
+    "en": "Ankara — Swan Park",
+    "az": "Ankara — Qu quşları parkı",
+    "es": "Ankara — Parque de los Cisnes",
+    "ru": "Ankara — Лебединый парк"
+  },
+  "sample-turkiyeii-007": {
+    "en": "Antalya — Köprülü Canyon",
+    "az": "Antalya — Köprülü kanyonu",
+    "es": "Antalya — Cañón de Köprülü",
+    "ru": "Antalya — Каньон Кёпрюлю"
+  },
+  "sample-turkiyeii-008": {
+    "en": "Artvin — Mençuna Falls",
+    "az": "Artvin — Mençuna şəlaləsi",
+    "es": "Artvin — Cascada de Mençuna",
+    "ru": "Artvin — Водопад Менчуна"
+  },
+  "sample-turkiyeii-009": {
+    "en": "Aydın — Fig Harvest",
+    "az": "Aydın — Əncir yığımı",
+    "es": "Aydın — Cosecha de higos",
+    "ru": "Aydın — Сбор инжира"
+  },
+  "sample-turkiyeii-010": {
+    "en": "Balıkesir — Manyas Bird Sanctuary",
+    "az": "Balıkesir — Manyas quş cənnəti",
+    "es": "Balıkesir — Santuario de aves de Manyas",
+    "ru": "Balıkesir — Птичий заповедник Маньяс"
+  },
+  "sample-turkiyeii-011": {
+    "en": "Bilecik — Potters of Pazaryeri",
+    "az": "Bilecik — Pazaryeri dulusçuları",
+    "es": "Bilecik — Alfareros de Pazaryeri",
+    "ru": "Bilecik — Гончары Пазарьери"
+  },
+  "sample-turkiyeii-012": {
+    "en": "Bingöl — Winter on Hesarek",
+    "az": "Bingöl — Hesarekdə qış",
+    "es": "Bingöl — Invierno en Hesarek",
+    "ru": "Bingöl — Зима на Хесареке"
+  },
+  "sample-turkiyeii-013": {
+    "en": "Bitlis — Nemrut Crater Lake",
+    "az": "Bitlis — Nemrut krater gölü",
+    "es": "Bitlis — Lago del cráter Nemrut",
+    "ru": "Bitlis — Кратерное озеро Немрут"
+  },
+  "sample-turkiyeii-014": {
+    "en": "Bolu — Houses of Göynük",
+    "az": "Bolu — Göynük evləri",
+    "es": "Bolu — Casas de Göynük",
+    "ru": "Bolu — Дома Гёйнюка"
+  },
+  "sample-turkiyeii-015": {
+    "en": "Burdur — Fountain of Sagalassos",
+    "az": "Burdur — Sagalassos fəvvarəsi",
+    "es": "Burdur — Fuente de Sagalaso",
+    "ru": "Burdur — Фонтан Сагалассоса"
+  },
+  "sample-turkiyeii-016": {
+    "en": "Bursa — Uludağ Cable Car",
+    "az": "Bursa — Uludağ kanat yolu",
+    "es": "Bursa — Teleférico de Uludağ",
+    "ru": "Bursa — Канатная дорога Улудага"
+  },
+  "sample-turkiyeii-017": {
+    "en": "Çanakkale — Windmills of Bozcaada",
+    "az": "Çanakkale — Bozcaada yel dəyirmanları",
+    "es": "Çanakkale — Molinos de Bozcaada",
+    "ru": "Çanakkale — Мельницы Бозджаады"
+  },
+  "sample-turkiyeii-018": {
+    "en": "Çankırı — Salt Cave",
+    "az": "Çankırı — Duz mağarası",
+    "es": "Çankırı — Cueva de sal",
+    "ru": "Çankırı — Соляная пещера"
+  },
+  "sample-turkiyeii-019": {
+    "en": "Çorum — Evening in İskilip",
+    "az": "Çorum — İskilipdə axşam",
+    "es": "Çorum — Atardecer en İskilip",
+    "ru": "Çorum — Вечер в Искилипе"
+  },
+  "sample-turkiyeii-020": {
+    "en": "Denizli — Buldan Loom",
+    "az": "Denizli — Buldan dəzgahı",
+    "es": "Denizli — Telar de Buldan",
+    "ru": "Denizli — Ткацкий станок Булдана"
+  },
+  "sample-turkiyeii-021": {
+    "en": "Diyarbakır — Hasan Pasha Inn",
+    "az": "Diyarbakır — Həsən Paşa karvansarası",
+    "es": "Diyarbakır — Posada de Hasan Pachá",
+    "ru": "Diyarbakır — Хан Хасана-паши"
+  },
+  "sample-turkiyeii-022": {
+    "en": "Edirne — Kırkpınar Wrestling Field",
+    "az": "Edirne — Kırkpınar güləş meydanı",
+    "es": "Edirne — Lucha en Kırkpınar",
+    "ru": "Edirne — Борьба в Кыркпынаре"
+  },
+  "sample-turkiyeii-023": {
+    "en": "Elazığ — Lake Hazar",
+    "az": "Elazığ — Hazar gölü",
+    "es": "Elazığ — Lago Hazar",
+    "ru": "Elazığ — Озеро Хазар"
+  },
+  "sample-turkiyeii-024": {
+    "en": "Erzincan — Kemaliye Dark Canyon",
+    "az": "Erzincan — Kemaliye Qaranlıq kanyonu",
+    "es": "Erzincan — Cañón Oscuro de Kemaliye",
+    "ru": "Erzincan — Тёмный каньон Кемалие"
+  },
+  "sample-turkiyeii-025": {
+    "en": "Erzurum — Oltu Stone Artisan",
+    "az": "Erzurum — Oltu daşı ustası",
+    "es": "Erzurum — Artesano del azabache de Oltu",
+    "ru": "Erzurum — Мастер гагата из Олту"
+  },
+  "sample-turkiyeii-026": {
+    "en": "Eskişehir — Gondola on the Porsuk",
+    "az": "Eskişehir — Porsukda qondola",
+    "es": "Eskişehir — Góndola en el Porsuk",
+    "ru": "Eskişehir — Гондола на Порсуке"
+  },
+  "sample-turkiyeii-027": {
+    "en": "Gaziantep — Pistachio Season",
+    "az": "Gaziantep — Püstə mövsümü",
+    "es": "Gaziantep — Temporada de pistachos",
+    "ru": "Gaziantep — Сезон фисташек"
+  },
+  "sample-turkiyeii-028": {
+    "en": "Giresun — Giresun Island",
+    "az": "Giresun — Giresun adası",
+    "es": "Giresun — Isla de Giresun",
+    "ru": "Giresun — Остров Гиресун"
+  },
+  "sample-turkiyeii-029": {
+    "en": "Gümüşhane — Ruins of Santa",
+    "az": "Gümüşhane — Santa xarabalıqları",
+    "es": "Gümüşhane — Ruinas de Santa",
+    "ru": "Gümüşhane — Руины Санты"
+  },
+  "sample-turkiyeii-030": {
+    "en": "Hakkâri — Crown Imperials",
+    "az": "Hakkâri — Tərs lalələr",
+    "es": "Hakkâri — Coronas imperiales",
+    "ru": "Hakkâri — Императорские рябчики"
+  },
+  "sample-turkiyeii-031": {
+    "en": "Hatay — Sunset at Samandağ",
+    "az": "Hatay — Samandağda gün batımı",
+    "es": "Hatay — Ocaso en Samandağ",
+    "ru": "Hatay — Закат в Самандаге"
+  },
+  "sample-turkiyeii-032": {
+    "en": "Isparta — Lake Eğirdir",
+    "az": "Isparta — Əyirdir gölü",
+    "es": "Isparta — Lago Eğirdir",
+    "ru": "Isparta — Озеро Эгирдир"
+  },
+  "sample-turkiyeii-033": {
+    "en": "Mersin — Yerköprü Falls",
+    "az": "Mersin — Yerköprü şəlaləsi",
+    "es": "Mersin — Cascada de Yerköprü",
+    "ru": "Mersin — Водопад Йеркёпрю"
+  },
+  "sample-turkiyeii-034": {
+    "en": "İstanbul — Morning in Galata",
+    "az": "İstanbul — Qalatada səhər",
+    "es": "İstanbul — Mañana en Gálata",
+    "ru": "İstanbul — Утро в Галате"
+  },
+  "sample-turkiyeii-035": {
+    "en": "İzmir — Library of Ephesus",
+    "az": "İzmir — Efes kitabxanası",
+    "es": "İzmir — Biblioteca de Éfeso",
+    "ru": "İzmir — Библиотека Эфеса"
+  },
+  "sample-turkiyeii-036": {
+    "en": "Kars — Ice Fishing on Çıldır",
+    "az": "Kars — Çıldırda buz balıqçılığı",
+    "es": "Kars — Pesca en el hielo de Çıldır",
+    "ru": "Kars — Подлёдная рыбалка на Чылдыре"
+  },
+  "sample-turkiyeii-037": {
+    "en": "Kastamonu — Streets of İnebolu",
+    "az": "Kastamonu — İnebolu küçələri",
+    "es": "Kastamonu — Calles de İnebolu",
+    "ru": "Kastamonu — Улицы Инеболу"
+  },
+  "sample-turkiyeii-038": {
+    "en": "Kayseri — Sultan Marshes",
+    "az": "Kayseri — Sultan bataqlığı",
+    "es": "Kayseri — Humedales del Sultán",
+    "ru": "Kayseri — Султанские болота"
+  },
+  "sample-turkiyeii-039": {
+    "en": "Kırklareli — Dupnisa Cave",
+    "az": "Kırklareli — Dupnisa mağarası",
+    "es": "Kırklareli — Cueva de Dupnisa",
+    "ru": "Kırklareli — Пещера Дупниса"
+  },
+  "sample-turkiyeii-040": {
+    "en": "Kırşehir — Voice of the Steppe",
+    "az": "Kırşehir — Bozqırın səsi",
+    "es": "Kırşehir — La voz de la estepa",
+    "ru": "Kırşehir — Голос степи"
+  },
+  "sample-turkiyeii-041": {
+    "en": "Kocaeli — Autumn on Kartepe",
+    "az": "Kocaeli — Kartepedə payız",
+    "es": "Kocaeli — Otoño en Kartepe",
+    "ru": "Kocaeli — Осень в Картепе"
+  },
+  "sample-turkiyeii-042": {
+    "en": "Konya — Lake Meke",
+    "az": "Konya — Meke gölü",
+    "es": "Konya — Lago Meke",
+    "ru": "Konya — Озеро Меке"
+  },
+  "sample-turkiyeii-043": {
+    "en": "Kütahya — Temple of Aizanoi",
+    "az": "Kütahya — Aizanoi məbədi",
+    "es": "Kütahya — Templo de Aizanoi",
+    "ru": "Kütahya — Храм Айзаноя"
+  },
+  "sample-turkiyeii-044": {
+    "en": "Malatya — Levent Valley",
+    "az": "Malatya — Levent vadisi",
+    "es": "Malatya — Valle de Levent",
+    "ru": "Malatya — Долина Левент"
+  },
+  "sample-turkiyeii-045": {
+    "en": "Manisa — Volcanoes of Kula",
+    "az": "Manisa — Kula vulkanları",
+    "es": "Manisa — Volcanes de Kula",
+    "ru": "Manisa — Вулканы Кулы"
+  },
+  "sample-turkiyeii-046": {
+    "en": "Kahramanmaraş — Maraş Ice Cream",
+    "az": "Kahramanmaraş — Maraş dondurması",
+    "es": "Kahramanmaraş — Helado de Maraş",
+    "ru": "Kahramanmaraş — Мороженое Мараш"
+  },
+  "sample-turkiyeii-047": {
+    "en": "Mardin — Cisterns of Dara",
+    "az": "Mardin — Dara su anbarları",
+    "es": "Mardin — Cisternas de Dara",
+    "ru": "Mardin — Цистерны Дары"
+  },
+  "sample-turkiyeii-048": {
+    "en": "Muğla — Bends of Dalyan",
+    "az": "Muğla — Dalyanın döngələri",
+    "es": "Muğla — Meandros del Dalyan",
+    "ru": "Muğla — Излучины Дальяна"
+  },
+  "sample-turkiyeii-049": {
+    "en": "Muş — Murat Bridge",
+    "az": "Muş — Murat körpüsü",
+    "es": "Muş — Puente de Murat",
+    "ru": "Muş — Мост Мурат"
+  },
+  "sample-turkiyeii-050": {
+    "en": "Nevşehir — Derinkuyu Underground City",
+    "az": "Nevşehir — Derinkuyu yeraltı şəhəri",
+    "es": "Nevşehir — Ciudad subterránea de Derinkuyu",
+    "ru": "Nevşehir — Подземный город Деринкую"
+  },
+  "sample-turkiyeii-051": {
+    "en": "Niğde — Gümüşler Monastery",
+    "az": "Niğde — Gümüşlər monastırı",
+    "es": "Niğde — Monasterio de Gümüşler",
+    "ru": "Niğde — Монастырь Гюмюшлер"
+  },
+  "sample-turkiyeii-052": {
+    "en": "Ordu — Hazelnut Harvest",
+    "az": "Ordu — Fındıq yığımı",
+    "es": "Ordu — Cosecha de avellanas",
+    "ru": "Ordu — Сбор фундука"
+  },
+  "sample-turkiyeii-053": {
+    "en": "Rize — Pokut Highlands",
+    "az": "Rize — Pokut yaylası",
+    "es": "Rize — Meseta de Pokut",
+    "ru": "Rize — Плато Покут"
+  },
+  "sample-turkiyeii-054": {
+    "en": "Sakarya — Taraklı Market",
+    "az": "Sakarya — Taraklı bazarı",
+    "es": "Sakarya — Mercado de Taraklı",
+    "ru": "Sakarya — Базар Тараклы"
+  },
+  "sample-turkiyeii-055": {
+    "en": "Samsun — Şahinkaya Canyon",
+    "az": "Samsun — Şahinkaya kanyonu",
+    "es": "Samsun — Cañón de Şahinkaya",
+    "ru": "Samsun — Каньон Шахинкая"
+  },
+  "sample-turkiyeii-056": {
+    "en": "Siirt — Mohair Blanket",
+    "az": "Siirt — Tiftik yorğanı",
+    "es": "Siirt — Manta de mohair",
+    "ru": "Siirt — Одеяло из мохера"
+  },
+  "sample-turkiyeii-057": {
+    "en": "Sinop — Hamsilos Bay",
+    "az": "Sinop — Hamsilos körfəzi",
+    "es": "Sinop — Bahía de Hamsilos",
+    "ru": "Sinop — Бухта Хамсилос"
+  },
+  "sample-turkiyeii-058": {
+    "en": "Sivas — Kangal and Flock",
+    "az": "Sivas — Kanqal və sürü",
+    "es": "Sivas — El kangal y el rebaño",
+    "ru": "Sivas — Кангал и стадо"
+  },
+  "sample-turkiyeii-059": {
+    "en": "Tekirdağ — Sunflower Fields",
+    "az": "Tekirdağ — Günəbaxan tarlaları",
+    "es": "Tekirdağ — Campos de girasoles",
+    "ru": "Tekirdağ — Поля подсолнухов"
+  },
+  "sample-turkiyeii-060": {
+    "en": "Tokat — Block Printing",
+    "az": "Tokat — Basma sənəti",
+    "es": "Tokat — Estampado con bloques",
+    "ru": "Tokat — Набойка на ткани"
+  },
+  "sample-turkiyeii-061": {
+    "en": "Trabzon — Sürmene Boatyard",
+    "az": "Trabzon — Sürmene tərsanəsi",
+    "es": "Trabzon — Astillero de Sürmene",
+    "ru": "Trabzon — Верфь Сюрмене"
+  },
+  "sample-turkiyeii-062": {
+    "en": "Tunceli — Pertek Castle",
+    "az": "Tunceli — Pertek qalası",
+    "es": "Tunceli — Castillo de Pertek",
+    "ru": "Tunceli — Крепость Пертек"
+  },
+  "sample-turkiyeii-063": {
+    "en": "Şanlıurfa — Harran Beehive Houses",
+    "az": "Şanlıurfa — Harran günbəzli evləri",
+    "es": "Şanlıurfa — Casas colmena de Harrán",
+    "ru": "Şanlıurfa — Купольные дома Харрана"
+  },
+  "sample-turkiyeii-064": {
+    "en": "Uşak — Mounted Javelin",
+    "az": "Uşak — Atüstü cirit",
+    "es": "Uşak — Jabalina ecuestre",
+    "ru": "Uşak — Конный джирит"
+  },
+  "sample-turkiyeii-065": {
+    "en": "Van — Van Cat",
+    "az": "Van — Van pişiyi",
+    "es": "Van — Gato de Van",
+    "ru": "Van — Ванская кошка"
+  },
+  "sample-turkiyeii-066": {
+    "en": "Yozgat — First Snow in Çamlık",
+    "az": "Yozgat — Çamlıqda ilk qar",
+    "es": "Yozgat — Primera nieve en Çamlık",
+    "ru": "Yozgat — Первый снег в Чамлыке"
+  },
+  "sample-turkiyeii-067": {
+    "en": "Zonguldak — End of the Shift",
+    "az": "Zonguldak — Mədəndən dönüş",
+    "es": "Zonguldak — Fin del turno minero",
+    "ru": "Zonguldak — Конец шахтёрской смены"
+  },
+  "sample-turkiyeii-068": {
+    "en": "Aksaray — Sultanhanı Portal",
+    "az": "Aksaray — Sultanhanı portalı",
+    "es": "Aksaray — Portal de Sultanhanı",
+    "ru": "Aksaray — Портал Султанханы"
+  },
+  "sample-turkiyeii-069": {
+    "en": "Bayburt — Baksı Museum",
+    "az": "Bayburt — Baksı muzeyi",
+    "es": "Bayburt — Museo Baksı",
+    "ru": "Bayburt — Музей Баксы"
+  },
+  "sample-turkiyeii-070": {
+    "en": "Karaman — Taşkale Granaries",
+    "az": "Karaman — Taşkale taxıl anbarları",
+    "es": "Karaman — Graneros de Taşkale",
+    "ru": "Karaman — Зернохранилища Ташкале"
+  },
+  "sample-turkiyeii-071": {
+    "en": "Kırıkkale — Fishing at Karaahmetli",
+    "az": "Kırıkkale — Karaahmetlidə balıqçı",
+    "es": "Kırıkkale — Pesca en Karaahmetli",
+    "ru": "Kırıkkale — Рыбалка в Караахметли"
+  },
+  "sample-turkiyeii-072": {
+    "en": "Batman — Facing Malabadi",
+    "az": "Batman — Malabadiyə baxan sahil",
+    "es": "Batman — Frente a Malabadi",
+    "ru": "Batman — Вид на Малабади"
+  },
+  "sample-turkiyeii-073": {
+    "en": "Şırnak — Faraşin Plateau",
+    "az": "Şırnak — Faraşin yaylası",
+    "es": "Şırnak — Meseta de Faraşin",
+    "ru": "Şırnak — Плато Фарашин"
+  },
+  "sample-turkiyeii-074": {
+    "en": "Bartın — Güzelcehisar Lava Columns",
+    "az": "Bartın — Gözəlcəhisar lava sütunları",
+    "es": "Bartın — Columnas de lava de Güzelcehisar",
+    "ru": "Bartın — Лавовые колонны Гюзельджихисара"
+  },
+  "sample-turkiyeii-075": {
+    "en": "Ardahan — Şeytan Castle",
+    "az": "Ardahan — Şeytan qalası",
+    "es": "Ardahan — Castillo de Şeytan",
+    "ru": "Ardahan — Крепость Шейтан"
+  },
+  "sample-turkiyeii-076": {
+    "en": "Iğdır — Rainbow Hills",
+    "az": "Iğdır — Göyqurşağı təpələri",
+    "es": "Iğdır — Colinas arcoíris",
+    "ru": "Iğdır — Радужные холмы"
+  },
+  "sample-turkiyeii-077": {
+    "en": "Yalova — Walking Mansion",
+    "az": "Yalova — Yeriyən köşk",
+    "es": "Yalova — La mansión que camina",
+    "ru": "Yalova — Движущийся особняк"
+  },
+  "sample-turkiyeii-078": {
+    "en": "Karabük — Yenice Forests",
+    "az": "Karabük — Yenice meşələri",
+    "es": "Karabük — Bosques de Yenice",
+    "ru": "Karabük — Леса Енидже"
+  },
+  "sample-turkiyeii-079": {
+    "en": "Kilis — Olive Harvest",
+    "az": "Kilis — Zeytun yığımı",
+    "es": "Kilis — Cosecha de aceitunas",
+    "ru": "Kilis — Сбор оливок"
+  },
+  "sample-turkiyeii-080": {
+    "en": "Osmaniye — Colonnade of Kastabala",
+    "az": "Osmaniye — Kastabala sütunlu yolu",
+    "es": "Osmaniye — Calzada de Kastabala",
+    "ru": "Osmaniye — Колоннада Кастабалы"
+  },
+  "sample-turkiyeii-081": {
+    "en": "Düzce — Akçakoca Fishing Harbor",
+    "az": "Düzce — Akçakoca balıqçı limanı",
+    "es": "Düzce — Puerto pesquero de Akçakoca",
+    "ru": "Düzce — Рыбацкая гавань Акчакоджи"
   }
 }
