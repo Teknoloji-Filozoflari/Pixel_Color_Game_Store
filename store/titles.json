@@ -13042,5 +13042,551 @@
     "az": "Bahar",
     "es": "La primavera",
     "ru": "Весна"
+  },
+  "sample-retrodunyalar-008": {
+    "en": "Thunder Pear",
+    "az": "Şimşək armudu",
+    "es": "Pera relámpago",
+    "ru": "Груша-молния"
+  },
+  "sample-retrodunyalar-012": {
+    "en": "Wind Bell",
+    "az": "Külək zınqırovu",
+    "es": "Campana de viento",
+    "ru": "Колокольчик ветра"
+  },
+  "sample-retrodunyalar-003": {
+    "en": "Moon Key",
+    "az": "Ay açarı",
+    "es": "Llave lunar",
+    "ru": "Лунный ключ"
+  },
+  "sample-retrodunyalar-005": {
+    "en": "Geode Egg",
+    "az": "Daş yumurta",
+    "es": "Huevo de geoda",
+    "ru": "Яйцо жеоды"
+  },
+  "sample-retrodunyalar-001": {
+    "en": "Spring Boot",
+    "az": "Yaylı çəkmə",
+    "es": "Bota con resorte",
+    "ru": "Сапог на пружине"
+  },
+  "sample-retrodunyalar-009": {
+    "en": "Pirate Compass",
+    "az": "Pirat kompası",
+    "es": "Brújula pirata",
+    "ru": "Пиратский компас"
+  },
+  "sample-retrodunyalar-010": {
+    "en": "Happy Volcano",
+    "az": "Gülən vulkan",
+    "es": "Volcán sonriente",
+    "ru": "Весёлый вулкан"
+  },
+  "sample-retrodunyalar-002": {
+    "en": "Cloudfish",
+    "az": "Bulud balığı",
+    "es": "Pez nube",
+    "ru": "Облачная рыбка"
+  },
+  "sample-retrodunyalar-006": {
+    "en": "Jet Snail",
+    "az": "Reaktiv ilbiz",
+    "es": "Caracol a reacción",
+    "ru": "Реактивная улитка"
+  },
+  "sample-retrodunyalar-007": {
+    "en": "Polar Gauntlet",
+    "az": "Qütb əlcəyi",
+    "es": "Guante polar",
+    "ru": "Полярная рукавица"
+  },
+  "sample-retrodunyalar-013": {
+    "en": "Shield Seed",
+    "az": "Qalxan toxumu",
+    "es": "Semilla escudo",
+    "ru": "Семя-щит"
+  },
+  "sample-retrodunyalar-004": {
+    "en": "Lantern Beetle",
+    "az": "Fənər böcəyi",
+    "es": "Escarabajo farol",
+    "ru": "Жук-фонарик"
+  },
+  "sample-retrodunyalar-011": {
+    "en": "Periscope Crab",
+    "az": "Periskoplu yengəc",
+    "es": "Cangrejo periscopio",
+    "ru": "Краб с перископом"
+  },
+  "sample-retrodunyalar-015": {
+    "en": "Balloon Frog",
+    "az": "Şarlı qurbağa",
+    "es": "Rana con globo",
+    "ru": "Лягушка с шаром"
+  },
+  "sample-retrodunyalar-017": {
+    "en": "Jar Ghost",
+    "az": "Bankadakı ruh",
+    "es": "Fantasma en un frasco",
+    "ru": "Призрак в банке"
+  },
+  "sample-retrodunyalar-021": {
+    "en": "Cactus Drummer",
+    "az": "Nağaraçı kaktus",
+    "es": "Cactus tamborilero",
+    "ru": "Кактус-барабанщик"
+  },
+  "sample-retrodunyalar-018": {
+    "en": "Leaf Boat",
+    "az": "Yarpaq qayığı",
+    "es": "Barca de hoja",
+    "ru": "Лодка из листа"
+  },
+  "sample-retrodunyalar-026": {
+    "en": "Hourglass Cat",
+    "az": "Qum saatı pişiyi",
+    "es": "Gato del reloj de arena",
+    "ru": "Кот и песочные часы"
+  },
+  "sample-retrodunyalar-019": {
+    "en": "Magnetic Pull",
+    "az": "Maqnit qüvvəsi",
+    "es": "Atracción magnética",
+    "ru": "Магнитное притяжение"
+  },
+  "sample-retrodunyalar-016": {
+    "en": "Miner Mole",
+    "az": "Mədənçi köstəbək",
+    "es": "Topo minero",
+    "ru": "Крот-шахтёр"
+  },
+  "sample-retrodunyalar-020": {
+    "en": "Ice Diver",
+    "az": "Buz dalğıcı",
+    "es": "Buzo polar",
+    "ru": "Полярный водолаз"
+  },
+  "sample-retrodunyalar-023": {
+    "en": "Night Sled",
+    "az": "Gecə kirşəsi",
+    "es": "Trineo nocturno",
+    "ru": "Ночные сани"
+  },
+  "sample-retrodunyalar-014": {
+    "en": "Sand Surfer",
+    "az": "Qum sörfçüsü",
+    "es": "Surfista de arena",
+    "ru": "Сёрфер на песке"
+  },
+  "sample-retrodunyalar-025": {
+    "en": "Cherry Copter",
+    "az": "Gilas helikopteri",
+    "es": "Helicóptero cereza",
+    "ru": "Вишнелёт"
+  },
+  "sample-retrodunyalar-022": {
+    "en": "Clockwork Owl",
+    "az": "Mexaniki bayquş",
+    "es": "Búho mecánico",
+    "ru": "Заводная сова"
+  },
+  "sample-retrodunyalar-024": {
+    "en": "Candle Knight",
+    "az": "Şam cəngavəri",
+    "es": "Caballero vela",
+    "ru": "Свечной рыцарь"
+  },
+  "sample-retrodunyalar-035": {
+    "en": "Sky Falls",
+    "az": "Göydəki şəlalə",
+    "es": "Cascada celeste",
+    "ru": "Небесный водопад"
+  },
+  "sample-retrodunyalar-036": {
+    "en": "Paper Pilot",
+    "az": "Kağız pilot",
+    "es": "Piloto de papel",
+    "ru": "Бумажный пилот"
+  },
+  "sample-retrodunyalar-034": {
+    "en": "Bubble Tunnel",
+    "az": "Köpük tuneli",
+    "es": "Túnel de burbujas",
+    "ru": "Тоннель пузырей"
+  },
+  "sample-retrodunyalar-028": {
+    "en": "Lemonade Stop",
+    "az": "Limonad dayanacağı",
+    "es": "Parada de limonada",
+    "ru": "Лимонадная станция"
+  },
+  "sample-retrodunyalar-032": {
+    "en": "Lava Leap",
+    "az": "Lava sıçrayışı",
+    "es": "Salto sobre lava",
+    "ru": "Прыжок над лавой"
+  },
+  "sample-retrodunyalar-027": {
+    "en": "Reed Crossing",
+    "az": "Qamışlıq keçidi",
+    "es": "Paso de los juncos",
+    "ru": "Переход в камышах"
+  },
+  "sample-retrodunyalar-039": {
+    "en": "Frost Crystal Cave",
+    "az": "Buz kristalı mağarası",
+    "es": "Cueva de cristales helados",
+    "ru": "Ледяная пещера"
+  },
+  "sample-retrodunyalar-037": {
+    "en": "Strawberry Fort",
+    "az": "Çiyələk qalası",
+    "es": "Fuerte de fresa",
+    "ru": "Земляничная крепость"
+  },
+  "sample-retrodunyalar-031": {
+    "en": "Comet Mail",
+    "az": "Kometa poçtu",
+    "es": "Correo cometa",
+    "ru": "Кометная почта"
+  },
+  "sample-retrodunyalar-030": {
+    "en": "Mushroom Lift",
+    "az": "Göbələk lifti",
+    "es": "Ascensor de setas",
+    "ru": "Грибной лифт"
+  },
+  "sample-retrodunyalar-038": {
+    "en": "Rooftop Dash",
+    "az": "Damda qaçış",
+    "es": "Carrera por los tejados",
+    "ru": "Бег по крышам"
+  },
+  "sample-retrodunyalar-029": {
+    "en": "Moss Sentinel",
+    "az": "Mamır keşikçisi",
+    "es": "Guardián del musgo",
+    "ru": "Страж мха"
+  },
+  "sample-retrodunyalar-033": {
+    "en": "Watchmaker Mouse",
+    "az": "Saatsaz siçan",
+    "es": "Ratón relojero",
+    "ru": "Мышь-часовщик"
+  },
+  "sample-retrodunyalar-047": {
+    "en": "Storm Rider",
+    "az": "Fırtına sörfü",
+    "es": "Surf en la tormenta",
+    "ru": "На гребне бури"
+  },
+  "sample-retrodunyalar-046": {
+    "en": "The Stolen Carrot",
+    "az": "Oğurlanmış kök",
+    "es": "La zanahoria robada",
+    "ru": "Похищенная морковь"
+  },
+  "sample-retrodunyalar-040": {
+    "en": "Orbital Mechanic",
+    "az": "Orbit ustası",
+    "es": "Mecánica orbital",
+    "ru": "Орбитальный механик"
+  },
+  "sample-retrodunyalar-042": {
+    "en": "Canyon Express",
+    "az": "Kanyon ekspresi",
+    "es": "Expreso del cañón",
+    "ru": "Каньонный экспресс"
+  },
+  "sample-retrodunyalar-048": {
+    "en": "Tower Cartographer",
+    "az": "Qüllədəki xəritəçi",
+    "es": "Cartógrafa de la torre",
+    "ru": "Картограф в башне"
+  },
+  "sample-retrodunyalar-051": {
+    "en": "Moonlight Archery",
+    "az": "Ay işığında oxatma",
+    "es": "Tiro con arco lunar",
+    "ru": "Стрельба при луне"
+  },
+  "sample-retrodunyalar-052": {
+    "en": "Sand Maze",
+    "az": "Qum labirinti",
+    "es": "Laberinto de arena",
+    "ru": "Песчаный лабиринт"
+  },
+  "sample-retrodunyalar-049": {
+    "en": "Scrapyard Arena",
+    "az": "Metal qırıntıları arenası",
+    "es": "Arena de chatarra",
+    "ru": "Арена металлолома"
+  },
+  "sample-retrodunyalar-045": {
+    "en": "Night Market",
+    "az": "Gecə bazarı",
+    "es": "Mercado nocturno",
+    "ru": "Ночной рынок"
+  },
+  "sample-retrodunyalar-043": {
+    "en": "Seahorse Joust",
+    "az": "Dəniz atı turniri",
+    "es": "Justa de caballitos de mar",
+    "ru": "Турнир морских коньков"
+  },
+  "sample-retrodunyalar-044": {
+    "en": "Pixel Tailor",
+    "az": "Piksel dərzisi",
+    "es": "Sastre de píxeles",
+    "ru": "Пиксельный портной"
+  },
+  "sample-retrodunyalar-041": {
+    "en": "Windmill Race",
+    "az": "Yel dəyirmanı yarışı",
+    "es": "Carrera de molinos",
+    "ru": "Гонка у мельницы"
+  },
+  "sample-retrodunyalar-050": {
+    "en": "Teapot Harbor",
+    "az": "Çaydan limanı",
+    "es": "Puerto de la tetera",
+    "ru": "Чайная гавань"
+  },
+  "sample-retrodunyalar-055": {
+    "en": "Red Planet Rally",
+    "az": "Qırmızı planet rallisi",
+    "es": "Rally del planeta rojo",
+    "ru": "Ралли на красной планете"
+  },
+  "sample-retrodunyalar-062": {
+    "en": "Bamboo Wind",
+    "az": "Bambuk küləyi",
+    "es": "Viento de bambú",
+    "ru": "Бамбуковый ветер"
+  },
+  "sample-retrodunyalar-053": {
+    "en": "Cloud Smith",
+    "az": "Bulud dəmirçisi",
+    "es": "Herrero de nubes",
+    "ru": "Облачный кузнец"
+  },
+  "sample-retrodunyalar-056": {
+    "en": "Coral Organ",
+    "az": "Mərcan orqanı",
+    "es": "Órgano de coral",
+    "ru": "Коралловый орган"
+  },
+  "sample-retrodunyalar-065": {
+    "en": "Carnival Train",
+    "az": "Karnaval qatarı",
+    "es": "Tren de carnaval",
+    "ru": "Карнавальный поезд"
+  },
+  "sample-retrodunyalar-061": {
+    "en": "Giant Library",
+    "az": "Nəhəng kitabxana",
+    "es": "Biblioteca gigante",
+    "ru": "Огромная библиотека"
+  },
+  "sample-retrodunyalar-058": {
+    "en": "Clock Tower Duel",
+    "az": "Saat qülləsində duel",
+    "es": "Duelo en el reloj",
+    "ru": "Дуэль на часовой башне"
+  },
+  "sample-retrodunyalar-060": {
+    "en": "Minecart Escape",
+    "az": "Relslərdə qaçış",
+    "es": "Fuga en vagoneta",
+    "ru": "Побег в вагонетке"
+  },
+  "sample-retrodunyalar-054": {
+    "en": "Lost Floppy Disk",
+    "az": "İtmiş disket",
+    "es": "Disquete perdido",
+    "ru": "Потерянная дискета"
+  },
+  "sample-retrodunyalar-064": {
+    "en": "Sleeping Giant",
+    "az": "Yatan nəhəng",
+    "es": "Gigante dormido",
+    "ru": "Спящий великан"
+  },
+  "sample-retrodunyalar-063": {
+    "en": "Polar Beacon",
+    "az": "Qütb mayakı",
+    "es": "Faro polar",
+    "ru": "Полярный маяк"
+  },
+  "sample-retrodunyalar-059": {
+    "en": "Volcanic Kitchen",
+    "az": "Vulkan mətbəxi",
+    "es": "Cocina volcánica",
+    "ru": "Вулканическая кухня"
+  },
+  "sample-retrodunyalar-057": {
+    "en": "Pirate Hideout",
+    "az": "Pirat sığınacağı",
+    "es": "Refugio pirata",
+    "ru": "Пиратское убежище"
+  },
+  "sample-retrodunyalar-072": {
+    "en": "Crystal Cascade",
+    "az": "Kristal şəlalə",
+    "es": "Cascada de cristal",
+    "ru": "Кристальный каскад"
+  },
+  "sample-retrodunyalar-076": {
+    "en": "Lava Guardian",
+    "az": "Lava mühafizəçisi",
+    "es": "Guardián de lava",
+    "ru": "Лавовый страж"
+  },
+  "sample-retrodunyalar-069": {
+    "en": "Starlight Dock",
+    "az": "Ulduz körpüsü",
+    "es": "Muelle estelar",
+    "ru": "Звёздный причал"
+  },
+  "sample-retrodunyalar-075": {
+    "en": "Windup Town",
+    "az": "Qurmalı şəhər",
+    "es": "Ciudad de cuerda",
+    "ru": "Заводной город"
+  },
+  "sample-retrodunyalar-068": {
+    "en": "Dragon Caravan",
+    "az": "Əjdaha karvanı",
+    "es": "Caravana de dragones",
+    "ru": "Караван драконов"
+  },
+  "sample-retrodunyalar-066": {
+    "en": "Floating Gardens",
+    "az": "Üzən bağlar",
+    "es": "Jardines flotantes",
+    "ru": "Парящие сады"
+  },
+  "sample-retrodunyalar-078": {
+    "en": "Last Treasure Map",
+    "az": "Son xəzinənin xəritəsi",
+    "es": "Mapa del último tesoro",
+    "ru": "Карта последнего сокровища"
+  },
+  "sample-retrodunyalar-074": {
+    "en": "Storm Chasers",
+    "az": "Fırtına ovçuları",
+    "es": "Cazatormentas",
+    "ru": "Охотники за бурями"
+  },
+  "sample-retrodunyalar-067": {
+    "en": "Sunken Theater",
+    "az": "Batmış teatr",
+    "es": "Teatro hundido",
+    "ru": "Затонувший театр"
+  },
+  "sample-retrodunyalar-073": {
+    "en": "Shadow Ball",
+    "az": "Kölgələr balı",
+    "es": "Baile de sombras",
+    "ru": "Бал теней"
+  },
+  "sample-retrodunyalar-070": {
+    "en": "Pirate Radio",
+    "az": "Pirat radiosu",
+    "es": "Radio pirata",
+    "ru": "Пиратское радио"
+  },
+  "sample-retrodunyalar-077": {
+    "en": "Ice Palace Gate",
+    "az": "Buz sarayının qapısı",
+    "es": "Puerta del palacio de hielo",
+    "ru": "Врата ледяного дворца"
+  },
+  "sample-retrodunyalar-071": {
+    "en": "Clockwork Greenhouses",
+    "az": "Mexaniki istixanalar",
+    "es": "Invernaderos mecánicos",
+    "ru": "Заводные оранжереи"
+  },
+  "sample-retrodunyalar-090": {
+    "en": "The Last Gate",
+    "az": "Son qapı",
+    "es": "La última puerta",
+    "ru": "Последние врата"
+  },
+  "sample-retrodunyalar-085": {
+    "en": "Sky Grand Prix",
+    "az": "Səma Qran Prisi",
+    "es": "Gran Premio del cielo",
+    "ru": "Небесный Гран-при"
+  },
+  "sample-retrodunyalar-084": {
+    "en": "City of the Deep",
+    "az": "Dərinliklər şəhəri",
+    "es": "Ciudad de las profundidades",
+    "ru": "Город глубин"
+  },
+  "sample-retrodunyalar-087": {
+    "en": "Fortress of Seven Seas",
+    "az": "Yeddi dəniz qalası",
+    "es": "Fortaleza de los siete mares",
+    "ru": "Крепость семи морей"
+  },
+  "sample-retrodunyalar-080": {
+    "en": "Hourglass Kingdom",
+    "az": "Qum saatı krallığı",
+    "es": "Reino del reloj de arena",
+    "ru": "Королевство песочных часов"
+  },
+  "sample-retrodunyalar-083": {
+    "en": "Chessboard of Giants",
+    "az": "Nəhənglərin şahmat taxtası",
+    "es": "Ajedrez de gigantes",
+    "ru": "Шахматы великанов"
+  },
+  "sample-retrodunyalar-088": {
+    "en": "Endless Pinball",
+    "az": "Sonsuz pinbol",
+    "es": "Pinball infinito",
+    "ru": "Бесконечный пинбол"
+  },
+  "sample-retrodunyalar-082": {
+    "en": "Steam Capital",
+    "az": "Buxar paytaxtı",
+    "es": "Capital de vapor",
+    "ru": "Паровая столица"
+  },
+  "sample-retrodunyalar-091": {
+    "en": "Dawn of Victory",
+    "az": "Qələbə şəfəqi",
+    "es": "Amanecer de la victoria",
+    "ru": "Рассвет победы"
+  },
+  "sample-retrodunyalar-079": {
+    "en": "The Lost Arcade",
+    "az": "İtmiş oyun zalı",
+    "es": "La sala de juegos perdida",
+    "ru": "Забытый зал автоматов"
+  },
+  "sample-retrodunyalar-089": {
+    "en": "Midnight Parade",
+    "az": "Gecə yarısı yürüşü",
+    "es": "Desfile de medianoche",
+    "ru": "Полуночное шествие"
+  },
+  "sample-retrodunyalar-081": {
+    "en": "Star Whale",
+    "az": "Ulduz balinası",
+    "es": "Ballena estelar",
+    "ru": "Звёздный кит"
+  },
+  "sample-retrodunyalar-086": {
+    "en": "Beneath the Roots",
+    "az": "Köklərin altında",
+    "es": "Bajo las raíces",
+    "ru": "Под корнями"
   }
 }
