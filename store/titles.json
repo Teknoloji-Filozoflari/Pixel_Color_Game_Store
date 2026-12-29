@@ -14620,5 +14620,551 @@
     "az": "Samoa — Lalomanu",
     "es": "Samoa — Lalomanu",
     "ru": "Самоа — Lalomanu"
+  },
+  "sample-oyundunyasi-001": {
+    "en": "Save Crystal",
+    "az": "Yaddaş kristalı",
+    "es": "Cristal de guardado",
+    "ru": "Кристалл сохранения"
+  },
+  "sample-oyundunyasi-002": {
+    "en": "Health Potion",
+    "az": "Can iksiri",
+    "es": "Poción de vida",
+    "ru": "Зелье здоровья"
+  },
+  "sample-oyundunyasi-003": {
+    "en": "Scout Helm",
+    "az": "Kəşfiyyatçı dəbilqəsi",
+    "es": "Yelmo de explorador",
+    "ru": "Шлем разведчика"
+  },
+  "sample-oyundunyasi-004": {
+    "en": "Loot Pouch",
+    "az": "Qənimət kisəsi",
+    "es": "Bolsa de botín",
+    "ru": "Мешочек с добычей"
+  },
+  "sample-oyundunyasi-005": {
+    "en": "Final Move",
+    "az": "Son gediş",
+    "es": "Última jugada",
+    "ru": "Последний ход"
+  },
+  "sample-oyundunyasi-006": {
+    "en": "Rocket Paddle",
+    "az": "Raket mühərrikli raketka",
+    "es": "Pala cohete",
+    "ru": "Ракетка с ракетным двигателем"
+  },
+  "sample-oyundunyasi-007": {
+    "en": "Magic Die",
+    "az": "Sehrli zər",
+    "es": "Dado mágico",
+    "ru": "Волшебная кость"
+  },
+  "sample-oyundunyasi-008": {
+    "en": "Little Mechanic",
+    "az": "Balaca mexanik",
+    "es": "Pequeño mecánico",
+    "ru": "Маленький механик"
+  },
+  "sample-oyundunyasi-009": {
+    "en": "Quest Letter",
+    "az": "Tapşırıq məktubu",
+    "es": "Carta de misión",
+    "ru": "Письмо с заданием"
+  },
+  "sample-oyundunyasi-010": {
+    "en": "Star Mace",
+    "az": "Ulduzlu gürz",
+    "es": "Maza estelar",
+    "ru": "Звёздная булава"
+  },
+  "sample-oyundunyasi-011": {
+    "en": "Grappling Hook",
+    "az": "Qarmaq atışı",
+    "es": "Garfio",
+    "ru": "Абордажный крюк"
+  },
+  "sample-oyundunyasi-012": {
+    "en": "Ice Skate",
+    "az": "Buz konkisi",
+    "es": "Patín de hielo",
+    "ru": "Конёк"
+  },
+  "sample-oyundunyasi-013": {
+    "en": "Victory Cup",
+    "az": "Qələbə kuboku",
+    "es": "Copa de la victoria",
+    "ru": "Кубок победы"
+  },
+  "sample-oyundunyasi-014": {
+    "en": "Tower Watch",
+    "az": "Qüllə keşikçisi",
+    "es": "Guardia de la torre",
+    "ru": "Дозор на башне"
+  },
+  "sample-oyundunyasi-015": {
+    "en": "Dune Buggy",
+    "az": "Qum maşını",
+    "es": "Buggy de dunas",
+    "ru": "Багги в пустыне"
+  },
+  "sample-oyundunyasi-016": {
+    "en": "Locksmith",
+    "az": "Çilingər",
+    "es": "Cerrajero",
+    "ru": "Взломщик замков"
+  },
+  "sample-oyundunyasi-017": {
+    "en": "Chef’s Pan",
+    "az": "Aşpazın tavası",
+    "es": "Sartén del chef",
+    "ru": "Сковорода повара"
+  },
+  "sample-oyundunyasi-018": {
+    "en": "Angler Duck",
+    "az": "Balıqçı ördək",
+    "es": "Pato pescador",
+    "ru": "Утка-рыболов"
+  },
+  "sample-oyundunyasi-019": {
+    "en": "Spellbook",
+    "az": "Sehr kitabı",
+    "es": "Libro de hechizos",
+    "ru": "Книга заклинаний"
+  },
+  "sample-oyundunyasi-020": {
+    "en": "Red Glider",
+    "az": "Qırmızı planer",
+    "es": "Planeador rojo",
+    "ru": "Красный планер"
+  },
+  "sample-oyundunyasi-021": {
+    "en": "Underwater Probe",
+    "az": "Sualtı zond",
+    "es": "Sonda submarina",
+    "ru": "Подводный зонд"
+  },
+  "sample-oyundunyasi-022": {
+    "en": "Speed Ring",
+    "az": "Sürət halqası",
+    "es": "Aro de velocidad",
+    "ru": "Кольцо скорости"
+  },
+  "sample-oyundunyasi-023": {
+    "en": "Patchwork Golem",
+    "az": "Yamaqlı qolem",
+    "es": "Gólem de retales",
+    "ru": "Лоскутный голем"
+  },
+  "sample-oyundunyasi-024": {
+    "en": "Beehive",
+    "az": "Arı pətəyi",
+    "es": "Colmena",
+    "ru": "Улей"
+  },
+  "sample-oyundunyasi-025": {
+    "en": "Show Jumping",
+    "az": "Maneədən tullanma",
+    "es": "Salto ecuestre",
+    "ru": "Конкур"
+  },
+  "sample-oyundunyasi-026": {
+    "en": "Moon Rover",
+    "az": "Ay maşını",
+    "es": "Vehículo lunar",
+    "ru": "Луноход"
+  },
+  "sample-oyundunyasi-027": {
+    "en": "Shadow Gate",
+    "az": "Kölgə keçidi",
+    "es": "Portal de sombras",
+    "ru": "Врата теней"
+  },
+  "sample-oyundunyasi-028": {
+    "en": "Tower Defense",
+    "az": "Qüllə müdafiəsi",
+    "es": "Defensa de torres",
+    "ru": "Защита башен"
+  },
+  "sample-oyundunyasi-029": {
+    "en": "Ice Circuit",
+    "az": "Buz yarışı",
+    "es": "Circuito de hielo",
+    "ru": "Ледовая трасса"
+  },
+  "sample-oyundunyasi-030": {
+    "en": "Mushroom Hunt",
+    "az": "Göbələk yığımı",
+    "es": "Recolecta de setas",
+    "ru": "По грибы"
+  },
+  "sample-oyundunyasi-031": {
+    "en": "Fire Dance",
+    "az": "Od rəqsi",
+    "es": "Danza del fuego",
+    "ru": "Танец огня"
+  },
+  "sample-oyundunyasi-032": {
+    "en": "Crate Puzzle",
+    "az": "Yeşik tapmacası",
+    "es": "Puzle de cajas",
+    "ru": "Загадка с ящиком"
+  },
+  "sample-oyundunyasi-033": {
+    "en": "First Flight",
+    "az": "İlk uçuş",
+    "es": "Primer vuelo",
+    "ru": "Первый полёт"
+  },
+  "sample-oyundunyasi-034": {
+    "en": "Mountain Bike",
+    "az": "Dağ velosipedi",
+    "es": "Bicicleta de montaña",
+    "ru": "Горный велосипед"
+  },
+  "sample-oyundunyasi-035": {
+    "en": "Space Greenhouse",
+    "az": "Kosmik istixana",
+    "es": "Invernadero espacial",
+    "ru": "Космическая теплица"
+  },
+  "sample-oyundunyasi-036": {
+    "en": "Forest Camp",
+    "az": "Meşə düşərgəsi",
+    "es": "Campamento del bosque",
+    "ru": "Лесной лагерь"
+  },
+  "sample-oyundunyasi-037": {
+    "en": "Wild Bowling",
+    "az": "Çılğın boulinq",
+    "es": "Bolos locos",
+    "ru": "Безумный боулинг"
+  },
+  "sample-oyundunyasi-038": {
+    "en": "Coral Explorer",
+    "az": "Mərcan kəşfiyyatçısı",
+    "es": "Explorador de corales",
+    "ru": "Исследователь рифов"
+  },
+  "sample-oyundunyasi-039": {
+    "en": "Enchanted Bakery",
+    "az": "Sehrli çörəkxana",
+    "es": "Panadería encantada",
+    "ru": "Волшебная пекарня"
+  },
+  "sample-oyundunyasi-040": {
+    "en": "Bridge Builder",
+    "az": "Körpü ustası",
+    "es": "Constructor de puentes",
+    "ru": "Строитель мостов"
+  },
+  "sample-oyundunyasi-041": {
+    "en": "Echo Cave",
+    "az": "Əks-səda mağarası",
+    "es": "Cueva del eco",
+    "ru": "Пещера эха"
+  },
+  "sample-oyundunyasi-042": {
+    "en": "Steam Engine",
+    "az": "Buxar lokomotivi",
+    "es": "Locomotora de vapor",
+    "ru": "Паровоз"
+  },
+  "sample-oyundunyasi-043": {
+    "en": "Pirate Duel",
+    "az": "Pirat dueli",
+    "es": "Duelo pirata",
+    "ru": "Пиратская дуэль"
+  },
+  "sample-oyundunyasi-044": {
+    "en": "Cottage Garden",
+    "az": "Kənd bağı",
+    "es": "Jardín de campo",
+    "ru": "Сельский сад"
+  },
+  "sample-oyundunyasi-045": {
+    "en": "Crystal Billiards",
+    "az": "Kristal bilyard",
+    "es": "Billar de cristal",
+    "ru": "Хрустальный бильярд"
+  },
+  "sample-oyundunyasi-046": {
+    "en": "Night Courier",
+    "az": "Gecə kuryeri",
+    "es": "Mensajero nocturno",
+    "ru": "Ночной курьер"
+  },
+  "sample-oyundunyasi-047": {
+    "en": "Sandcastle",
+    "az": "Qum qalası",
+    "es": "Castillo de arena",
+    "ru": "Песчаный замок"
+  },
+  "sample-oyundunyasi-048": {
+    "en": "Wind Rider",
+    "az": "Külək süvarisi",
+    "es": "Jinete del viento",
+    "ru": "Всадник ветра"
+  },
+  "sample-oyundunyasi-049": {
+    "en": "Mine Shift",
+    "az": "Mədən növbəsi",
+    "es": "Turno en la mina",
+    "ru": "Смена в шахте"
+  },
+  "sample-oyundunyasi-050": {
+    "en": "Mage Apprentice",
+    "az": "Sehrbaz şagirdi",
+    "es": "Aprendiz de magia",
+    "ru": "Ученик мага"
+  },
+  "sample-oyundunyasi-051": {
+    "en": "Street Basketball",
+    "az": "Küçə basketbolu",
+    "es": "Baloncesto callejero",
+    "ru": "Уличный баскетбол"
+  },
+  "sample-oyundunyasi-052": {
+    "en": "Great Escape",
+    "az": "Böyük qaçış",
+    "es": "Gran fuga",
+    "ru": "Большой побег"
+  },
+  "sample-oyundunyasi-053": {
+    "en": "Satellite Rescue",
+    "az": "Peykin xilası",
+    "es": "Rescate del satélite",
+    "ru": "Спасение спутника"
+  },
+  "sample-oyundunyasi-054": {
+    "en": "Reed Race",
+    "az": "Qamışlıq yarışı",
+    "es": "Carrera entre juncos",
+    "ru": "Гонка в камышах"
+  },
+  "sample-oyundunyasi-055": {
+    "en": "Lost Tracks",
+    "az": "İtmiş izlər",
+    "es": "Huellas perdidas",
+    "ru": "Потерянные следы"
+  },
+  "sample-oyundunyasi-056": {
+    "en": "Puppet Stage",
+    "az": "Kukla səhnəsi",
+    "es": "Teatro de títeres",
+    "ru": "Кукольная сцена"
+  },
+  "sample-oyundunyasi-057": {
+    "en": "Glacier Climb",
+    "az": "Buzlağa dırmanış",
+    "es": "Ascenso al glaciar",
+    "ru": "Подъём на ледник"
+  },
+  "sample-oyundunyasi-058": {
+    "en": "Storm Beacon",
+    "az": "Fırtına mayakı",
+    "es": "Faro en la tormenta",
+    "ru": "Маяк в шторм"
+  },
+  "sample-oyundunyasi-059": {
+    "en": "Caravan Road",
+    "az": "Karvan yolu",
+    "es": "Ruta de caravanas",
+    "ru": "Караванный путь"
+  },
+  "sample-oyundunyasi-060": {
+    "en": "Beneath the Waves",
+    "az": "Dalğaların altında",
+    "es": "Bajo las olas",
+    "ru": "Под волнами"
+  },
+  "sample-oyundunyasi-061": {
+    "en": "Spice Market",
+    "az": "Ədviyyat bazarı",
+    "es": "Mercado de especias",
+    "ru": "Рынок пряностей"
+  },
+  "sample-oyundunyasi-062": {
+    "en": "Secret Lab",
+    "az": "Gizli laboratoriya",
+    "es": "Laboratorio secreto",
+    "ru": "Тайная лаборатория"
+  },
+  "sample-oyundunyasi-063": {
+    "en": "Camper Repairs",
+    "az": "Karavan təmiri",
+    "es": "Reparación de caravana",
+    "ru": "Ремонт автодома"
+  },
+  "sample-oyundunyasi-064": {
+    "en": "Dragon Egg",
+    "az": "Əjdaha yumurtası",
+    "es": "Huevo de dragón",
+    "ru": "Яйцо дракона"
+  },
+  "sample-oyundunyasi-065": {
+    "en": "Bamboo Duel",
+    "az": "Bambuk dueli",
+    "es": "Duelo entre bambúes",
+    "ru": "Дуэль в бамбуковой роще"
+  },
+  "sample-oyundunyasi-066": {
+    "en": "Planet Miner",
+    "az": "Planet mədənçisi",
+    "es": "Minero planetario",
+    "ru": "Планетарный шахтёр"
+  },
+  "sample-oyundunyasi-067": {
+    "en": "Candy Factory",
+    "az": "Şirniyyat fabriki",
+    "es": "Fábrica de dulces",
+    "ru": "Фабрика конфет"
+  },
+  "sample-oyundunyasi-068": {
+    "en": "City Planner",
+    "az": "Şəhər planlayıcısı",
+    "es": "Urbanista",
+    "ru": "Градостроитель"
+  },
+  "sample-oyundunyasi-069": {
+    "en": "Travelers’ Inn",
+    "az": "Səyyahlar mehmanxanası",
+    "es": "Posada de viajeros",
+    "ru": "Постоялый двор"
+  },
+  "sample-oyundunyasi-070": {
+    "en": "Space Pursuit",
+    "az": "Kosmik təqib",
+    "es": "Persecución espacial",
+    "ru": "Космическая погоня"
+  },
+  "sample-oyundunyasi-071": {
+    "en": "Snow Rally",
+    "az": "Qar rallisi",
+    "es": "Rali sobre nieve",
+    "ru": "Снежное ралли"
+  },
+  "sample-oyundunyasi-072": {
+    "en": "Ancient Puzzle",
+    "az": "Qədim tapmaca",
+    "es": "Puzle antiguo",
+    "ru": "Древняя головоломка"
+  },
+  "sample-oyundunyasi-073": {
+    "en": "Lake Secret",
+    "az": "Gölün sirri",
+    "es": "Secreto del lago",
+    "ru": "Тайна озера"
+  },
+  "sample-oyundunyasi-074": {
+    "en": "Castle Siege",
+    "az": "Qalanın mühasirəsi",
+    "es": "Asedio al castillo",
+    "ru": "Осада замка"
+  },
+  "sample-oyundunyasi-075": {
+    "en": "Ghost Hotel",
+    "az": "Kabus oteli",
+    "es": "Hotel fantasma",
+    "ru": "Отель призраков"
+  },
+  "sample-oyundunyasi-076": {
+    "en": "Volcano Evacuation",
+    "az": "Vulkandan təxliyə",
+    "es": "Evacuación volcánica",
+    "ru": "Эвакуация у вулкана"
+  },
+  "sample-oyundunyasi-077": {
+    "en": "Sky Garden",
+    "az": "Səma bağı",
+    "es": "Jardín del cielo",
+    "ru": "Небесный сад"
+  },
+  "sample-oyundunyasi-078": {
+    "en": "Pirate Harbor",
+    "az": "Pirat limanı",
+    "es": "Puerto pirata",
+    "ru": "Пиратская гавань"
+  },
+  "sample-oyundunyasi-079": {
+    "en": "Robot Arena",
+    "az": "Robot arenası",
+    "es": "Arena robótica",
+    "ru": "Арена роботов"
+  },
+  "sample-oyundunyasi-080": {
+    "en": "Star Chart",
+    "az": "Ulduz xəritəsi",
+    "es": "Mapa estelar",
+    "ru": "Звёздная карта"
+  },
+  "sample-oyundunyasi-081": {
+    "en": "Tunnel Works",
+    "az": "Tunel tikintisi",
+    "es": "Construcción del túnel",
+    "ru": "Строительство тоннеля"
+  },
+  "sample-oyundunyasi-082": {
+    "en": "Forest Guardian",
+    "az": "Meşə keşikçisi",
+    "es": "Guardián del bosque",
+    "ru": "Страж леса"
+  },
+  "sample-oyundunyasi-083": {
+    "en": "Deep Space Base",
+    "az": "Kosmik baza",
+    "es": "Base en el espacio profundo",
+    "ru": "База в дальнем космосе"
+  },
+  "sample-oyundunyasi-084": {
+    "en": "Clockwork Puzzle",
+    "az": "Saat mexanizmi",
+    "es": "Mecanismo de reloj",
+    "ru": "Часовой механизм"
+  },
+  "sample-oyundunyasi-085": {
+    "en": "Desert Metropolis",
+    "az": "Səhra meqapolisi",
+    "es": "Metrópolis del desierto",
+    "ru": "Мегаполис в пустыне"
+  },
+  "sample-oyundunyasi-086": {
+    "en": "Winter Supplies",
+    "az": "Qışa hazırlıq",
+    "es": "Preparativos de invierno",
+    "ru": "Подготовка к зиме"
+  },
+  "sample-oyundunyasi-087": {
+    "en": "Last Sentinel",
+    "az": "Son keşikçi",
+    "es": "Último centinela",
+    "ru": "Последний страж"
+  },
+  "sample-oyundunyasi-088": {
+    "en": "Island Kingdom",
+    "az": "Ada krallığı",
+    "es": "Reino insular",
+    "ru": "Островное королевство"
+  },
+  "sample-oyundunyasi-089": {
+    "en": "Coastal Race",
+    "az": "Sahil yarışı",
+    "es": "Carrera costera",
+    "ru": "Гонка на побережье"
+  },
+  "sample-oyundunyasi-090": {
+    "en": "Lost Temple",
+    "az": "İtmiş məbəd",
+    "es": "Templo perdido",
+    "ru": "Затерянный храм"
+  },
+  "sample-oyundunyasi-091": {
+    "en": "Peaceful Farm",
+    "az": "Sakit ferma",
+    "es": "Granja tranquila",
+    "ru": "Тихая ферма"
   }
 }
